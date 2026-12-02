@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（453）
+## 全部精读卡（454）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -227,6 +227,7 @@
 | 2023 | `SKEEWQ9V` | [Portal Analysis Approach Used for the Efficient Electromagnetic Transient (EMT) Simulation of Power Electronic Systems](papers/SKEEWQ9V-gao-portal-analysis-approach2023.md) | — |
 | 2023 | `WZD5RAVE` | [Power System Recovery from Momentary Cessation with Transient Stability Improvement](papers/WZD5RAVE-savastianov-2023-power-system-recovery-from-momentary-cessation-transient-stability.md) | — |
 | 2023 | `CKMGIXXY` | [Real-Time HIL Emulation of DRM With Machine Learning Accelerated WBG Device Models](papers/CKMGIXXY-zhang-real-time-hilemulation2023.md) | — |
+| 2023 | `V3WCSDRH` | [Recurrent Equilibrium Networks: Flexible Dynamic Models with Guaranteed Stability and Robustness](papers/V3WCSDRH-revay-2024-recurrent-equilibrium-networks.md) | 10.1109/TAC.2023.3294101 |
 | 2023 | `V6Z6HNCB` | [Recursive Multi-Channel Prony for PMU](papers/V6Z6HNCB-khodaparast-2023-recursive-multi-channel-prony-pmu.md) | 10.1109/TPWRD.2023.3335999 |
 | 2023 | `6GGQ3HNF` | [Revisiting Power Systems Time-Domain Simulation Methods and Models](papers/6GGQ3HNF-lara-2023-revisiting-power-systems-time-domain-simulation-methods-and-models.md) | 10.1109/TPWRS.2023.3303291 |
 | 2023 | `NIXIUIRE` | [SEER: Super-Optimization Explorer for HLS using E-graph Rewriting with MLIR](papers/NIXIUIRE-seer-egraph-hls.md) | 10.1145/3620665.3640392 |
