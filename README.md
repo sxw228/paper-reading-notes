@@ -419,7 +419,7 @@
 | 2013 | `QHCBGXCQ` | [Kron Reduction of Graphs With Applications to Electrical Networks](papers/QHCBGXCQ-dorfler-2013-kron-reduction.md) | 10.1109/TCSI.2012.2215780 |
 | 2013 | `JCK2ZZKM` | [Multi-FPGA digital hardware design for detailed large-scale real-time electromagnetic transient simulation of power systems](papers/JCK2ZZKM-chen-multi-fpgadigital-hardware2013.md) | 10.1049/iet-gtd.2012.0374 |
 | 2013 | `CTQUEIHA` | [Real-Time Simulation of MMCs Using CPU and FPGA](papers/CTQUEIHA-saad-real-time-simulation-mmcs2013a.md) | — |
-| 2011 | `PHUPVIVA` | [A Combined State-Space Nodal Method for the Simulation of Power System Transients](papers/PHUPVIVA-dufour-2011-state-space-nodal.md) | — |
+| 2011 | `PHUPVIVA` | [A Combined State-Space Nodal Method for the Simulation of Power System Transients](papers/PHUPVIVA-dufour-2011-state-space-nodal.md) | 10.1109/TPWRD.2010.2090364 |
 | 2011 | `HDU7A3A9` | [Ultralow-Latency Hardware-in-the-Loop Platform for Rapid Validation of Power Electronics Designs](papers/HDU7A3A9-majstorovic-ultralow-latency-hardwareinthe-loop-platform2011.md) | 10.1109/TIE.2011.2112318 |
 | 2010 | `P37EV2TG` | [A Megawatt-Scale Power Hardware-in-the-Loop Simulation Setup for Motor Drives](papers/P37EV2TG-steurer-megawatt-scale-power-hardwareinthe-loop2009.md) | 10.1109/TIE.2009.2036639 |
 | 2010 | `NK7GZT2W` | [Efficient Modeling of Modular Multilevel HVDC Converters (MMC) on Electromagnetic Transient Simulation Programs](papers/NK7GZT2W-gnanarathna-efficient-modeling-modular2010.md) | — |
