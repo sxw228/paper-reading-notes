@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（457）
+## 全部精读卡（458）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -296,6 +296,7 @@
 | 2022 | `RUEIE6M9` | [电力电子设备及含电力电子设备电力系统实时仿真研究综述](papers/RUEIE6M9-xu-jin-dian-li-dian-zi-she-bei-ji-han-dian-li-dian-zi-she-bei-dian-li-xi-tong-shi-shi-fang-zhen-yan-jiu-zong-shu2022.md) | — |
 | 2022 | `6ZEYBA3W` | [直驱风力发电单元的电磁暂态半隐式延迟解耦与仿真方法](papers/6ZEYBA3W-yao-shu-jun-zhi-qu-feng-li-fa-dian-dan-yuan-de-dian-ci-zan-tai-ban-yin-shi-yan-chi-jie-ou-yu-fang-zhen-fang-fa2022.md) | — |
 | 2021 | `8BIZE27F` | [A Direct Mapped Method for Accurate Modeling and Real-Time Simulation of High Switching Frequency Resonant Converters](papers/8BIZE27F-chalangar-direct-mapped-method2021.md) | — |
+| 2021 | `X94X5Q8F` | [A Low Latency Parallel Bus Interface for High-Speed multi-FPGA RT-Simulations](papers/X94X5Q8F-difronzo-2021-low-latency-parallel-bus-multi-fpga.md) | 10.1109/ESTS49166.2021.9512344 |
 | 2021 | `UU5787M5` | [A Multiport DC Solid-State Transformer for MVDC Integration Interface of Multiple Distributed Energy Sources and DC Loads in Distribution Network](papers/UU5787M5-zhuang-2021-a-multi-port-dc-solid-state-transformer-for-mvdc-integration-interface-of.md) | 10.1109/TPEL.2021.3105528 |
 | 2021 | `8ZJNQ5IW` | [A Novel Decoupling Control Approach for Improving Dynamic Performance and Stability of Multiple Grid-Connected Converters](papers/8ZJNQ5IW-zhang-2021-a-novel-decoupling-control-approach-for-improving-dynamic-performance-and.md) | 10.1109/TIE.2021.3116556 |
 | 2021 | `AMTY4M96` | [Accurate and Stable Hardware-in-the-Loop (HIL) Real-Time Simulation of Integrated Power Electronics and Power Systems](papers/AMTY4M96-lauss-accurate-stable-hardwareinthe-loop2021.md) | — |
