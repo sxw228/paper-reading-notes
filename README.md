@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（456）
+## 全部精读卡（457）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -242,6 +242,7 @@
 | 2023 | `3E2NUM8I` | [Using Dynamic Phasors To Model and Analyze Selective Harmonic Compensated Single-Phase Grid-Forming Inverter Connected to Nonlinear and Resistive Loads](papers/3E2NUM8I-nwaneto-2023-using-dynamic-phasors-to-model-and-analyze-selective-harmonic-compensated.md) | 10.1109/TIA.2023.3282925 |
 | 2023 | `F2HU8FFA` | [从图论到图神经网络：GNN 在电力电子中的机会](papers/F2HU8FFA-li-2023-gnn-opportunities-power-electronics.md) | 10.1109/ACCESS.2023.3345795 |
 | 2023 | `3PWIK7BV` | [基于 FPGA 的电力电子系统电磁暂态实时仿真通用解算器](papers/3PWIK7BV-zhou-bin-ji-yu-fpgade-dian-li-dian-zi-xi-tong-dian-ci-zan-tai-shi-shi-fang-zhen-tong-yong-jie-suan-qi2023.md) | 10.19595/j.cnki.1000-6753.tces.220918 |
+| 2023 | `EIT34EP6` | [面向多FPGA实时仿真器的资源优化配置方法](papers/EIT34EP6-fu-2023-multi-fpga-resource-optimization.md) | 10.7500/AEPS20221031016 |
 | 2022 | `CTE2V4RE` | [A Deep Learning-Based Modeling of a 270 V-to-28 V DC-DC Converter Used in More Electric Aircrafts](papers/CTE2V4RE-duenas-2022-a-deep-learning-based-modeling-of-a-270-v-to-28-v-dc-dc-converter-used-in.md) | 10.1109/TPEL.2021.3098468 |
 | 2022 | `G8FRSHQ9` | [A Discrete Small-Step Synthesis Real-Time Simulation Method for Power Converters](papers/G8FRSHQ9-li-discrete-small-step-synthesis2022a.md) | — |
 | 2022 | `FMFFDIHC` | [A Full-Feedforward Technique to Mitigate the Grid Distortion Effect on Parallel Grid-Tied Inverters](papers/FMFFDIHC-khajeh-2022-a-full-feedforward-technique-to-mitigate-the-grid-distortion-effect-on.md) | 10.1109/TPEL.2022.3146235 |
