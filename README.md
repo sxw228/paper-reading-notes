@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（463）
+## 全部精读卡（464）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -431,6 +431,7 @@
 | 2011 | `HDU7A3A9` | [Ultralow-Latency Hardware-in-the-Loop Platform for Rapid Validation of Power Electronics Designs](papers/HDU7A3A9-majstorovic-ultralow-latency-hardwareinthe-loop-platform2011.md) | 10.1109/TIE.2011.2112318 |
 | 2010 | `P37EV2TG` | [A Megawatt-Scale Power Hardware-in-the-Loop Simulation Setup for Motor Drives](papers/P37EV2TG-steurer-megawatt-scale-power-hardwareinthe-loop2009.md) | 10.1109/TIE.2009.2036639 |
 | 2010 | `NK7GZT2W` | [Efficient Modeling of Modular Multilevel HVDC Converters (MMC) on Electromagnetic Transient Simulation Programs](papers/NK7GZT2W-gnanarathna-efficient-modeling-modular2010.md) | — |
+| 2010 | `8AHVSHLR` | [FPGA Implementation of the Power Electronic Converter Model for Real-Time Simulation of Electromagnetic Transients](papers/8AHVSHLR-matar-2010-fpga-power-electronic-converter-emt.md) | 10.1109/TPWRD.2009.2033603 |
 | 2010 | `4WXTWIBC` | [Hardware-in-the-Loop Simulation of Power Electronic Systems Using Adaptive Discretization](papers/4WXTWIBC-faruque-hardwareinthe-loop-simulation-power2009.md) | 10.1109/TIE.2009.2036647 |
 | 2010 | `IQ3FF3TB` | [Massively Parallel Implementation of AC Machine Models for FPGA-Based Real-Time Simulation of Electromagnetic Transients](papers/IQ3FF3TB-matar-massively-parallel-implementation2010.md) | — |
 | 2010 | `2H38QFKG` | [MATE Network Tearing Techniques for Multiprocessor Solution of Large Power System Networks](papers/2H38QFKG-tomim-2010-mate-network-tearing.md) | 10.1109/pes.2010.5590110 |
