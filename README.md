@@ -52,7 +52,7 @@
 | 2026 | `AUH78FB2` | [Harmonic-Preserved Average-Value Model for Converters in Electromagnetic Transient Simulation](papers/AUH78FB2-cao-2026-harmonic-preserved-avm.md) | — |
 | 2026 | `XBMXWRW2` | [High-Fidelity Real-Time Simulation of Power Electronics Converters via FPGA-Accelerated Dynamic Connectionist Neural Network](papers/XBMXWRW2-weng-2026-fpga-dynamic-connectivity.md) | — |
 | 2026 | `N6AAUW8Z` | [HLSRewriter: Efficient Refactoring and Optimization of C/C++ Code with LLMs for High-Level Synthesis](papers/N6AAUW8Z-xu-2026-hlsrewriter-c-to-hls.md) | 10.1145/3749986 |
-| 2026 | `4XBSVW9U` | [Hybrid Data-Physics-Driven Modeling Method for Real-Time Simulation of Cascaded Power Electronics Systems](papers/4XBSVW9U-gao-2026-hybrid-data-physics-driven-modeling-method.md) | — |
+| 2026 | `4XBSVW9U` | [Hybrid Data-Physics-Driven Modeling Method for Real-Time Simulation of Cascaded Power Electronics Systems](papers/4XBSVW9U-gao-2026-hybrid-data-physics-driven-modeling-method.md) | 10.1109/TPEL.2025.3597458 |
 | 2026 | `6U2FKKJD` | [Hybrid Modeling Approach Combining Analytical and Neural Ordinary Differential Equations for Accelerated Simulation of Grid-Tied Inverter｜论文精读证据卡](papers/6U2FKKJD-liang-2026-hybrid-modeling.md) | — |
 | 2026 | `Z2I58IU8` | [Integrating Multi-Neural DAE Experts Into Power System Dynamic Component Modeling for EMTP-Type Simulation](papers/Z2I58IU8-zhou-2026-multi-neural-dae-emtp.md) | 10.1109/TPWRS.2026.3685924 |
 | 2026 | `6BPQ9TJX` | [Interpolation-Free Hybrid Bergeron–π Line Model with Accurate Zero-Sequence Impedance](papers/6BPQ9TJX-zou-2026-hybrid-bergeron-pi-zim.md) | 10.3390/en19051164 |
