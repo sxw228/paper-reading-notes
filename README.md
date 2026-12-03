@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（459）
+## 全部精读卡（460）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -364,6 +364,7 @@
 | 2019 | `Y9DDITL4` | [FPGA-Based Device-Level Electro-Thermal Modeling of Floating Interleaved Boost Converter for Fuel Cell Hardware-in-the-Loop Applications](papers/Y9DDITL4-bai-fpgabased-device-level-electro-thermal2019.md) | 10.1109/TIA.2019.2918048 |
 | 2019 | `MZ9JHCQ7` | [FPGA-Based Real-Time Simulation of High-Power Electronic System With Nonlinear IGBT Characteristics](papers/MZ9JHCQ7-liu-fpgabased-real-time-simulation2019.md) | — |
 | 2019 | `8XNG85E3` | [Harmonic Stability in Power Electronic-Based Power Systems: Concept, Modeling, and Analysis](papers/8XNG85E3-wang-2019-harmonic-stability-power-electronic-power-systems.md) | 10.1109/TSG.2018.2812712 |
+| 2019 | `TDASIRP2` | [Multi-FPGA Solution for Large Power Systems and Microgrids Real Time Simulation](papers/TDASIRP2-yamane-2019-multi-fpga-solution-large-power-systems.md) | 10.1109/CPERE45374.2019.8980066 |
 | 2019 | `3PPP5QMG` | [PHIL多速率分区接口：用靠近硬件的快速数字网络扩大可观测动态带宽](papers/3PPP5QMG-2019-multirate-partitioning-interface-for-enhanced-stability-of-power-hardware-in-the-loop-real-time.md) | 10.1109/TIE.2018.2826482 |
 | 2019 | `MVM9WQ5V` | [Real-Time Multi-FPGA Simulation of Energy Conversion Systems](papers/MVM9WQ5V-milton-2019-lb-lmc-multi-fpga.md) | — |
 | 2019 | `DESMS3TW` | [Real-time simulation of large-scale HTS systems: multi-scale and homogeneous models using the T–A formulation](papers/DESMS3TW-berrospe-juarez-realtime-simulation-largescale2019a.md) | 10.1088/1361-6668/ab0d66 |
