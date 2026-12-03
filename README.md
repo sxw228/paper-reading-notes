@@ -142,7 +142,7 @@
 | 2025 | `UP2RVZ23` | [Research on Acceleration Methods for Electromagnetic Transient Simulation of Large-scale Photovoltaic Power Plants](papers/UP2RVZ23-large-scale-pv-emt-acceleration.md) | 10.1109/ACFPE67232.2025.11451161 |
 | 2025 | `S3ZJ4442` | [Resilient Control of Networked Microgrids Using Vertical Federated Reinforcement Learning: Designs and Real-Time Test-Bed Validations](papers/S3ZJ4442-mukherjee-2025-resilient-control-networked-microgrids-vertical-federated.md) | — |
 | 2025 | `SUV9VFSH` | [Resource and Phase Awareness for Dynamically Scheduled High-Level Synthesis](papers/SUV9VFSH-resource-phase-aware-hls.md) | 10.1145/3728179.3728194 |
-| 2025 | `AD4UYL5V` | [Scalable and Real-Time Power System Simulation Based on Heterogeneous CPU-FPGA Co-operation](papers/AD4UYL5V-yang-scalable-real-time-power2025.md) | — |
+| 2025 | `AD4UYL5V` | [Scalable and Real-Time Power System Simulation Based on Heterogeneous CPU-FPGA Co-operation](papers/AD4UYL5V-yang-scalable-real-time-power2025.md) | 10.1109/ISCAS56072.2025.11043656 |
 | 2025 | `TDUBN6HS` | [SkyEgg: Joint Implementation Selection and Scheduling for Hardware Synthesis using E-graphs](papers/TDUBN6HS-skyegg-joint-implementation-scheduling.md) | — |
 | 2025 | `P93T3JQ8` | [Splitting State-Space Method for Converter-Integrated Power Systems EMT Simulations](papers/P93T3JQ8-fu-2025-splitting-state-space-method-converter-integrated.md) | — |
 | 2025 | `35GUSIX4` | [Stardust: Compiling Sparse Tensor Algebra to a Reconfigurable Dataflow Architecture](papers/35GUSIX4-hsu-2025-stardust.md) | 10.1145/3696443.3708918 |
