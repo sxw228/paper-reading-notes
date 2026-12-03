@@ -81,7 +81,7 @@
 | 2025 | `QQSHW2CW` | [A Fine-Grained Decoupling Method for High-Efficiency Electromagnetic Transient Simulation of Power Electronic Transformers](papers/QQSHW2CW-liaozou-2025-fine-grained-decoupling-pet.md) | — |
 | 2025 | `9Y7KA9KJ` | [A General Interface-Free Delayed Real-Time Simulation Method with A-Stability for Power Electronic Converters](papers/9Y7KA9KJ-xu-2025-interface-free-delayed-rt-sim.md) | — |
 | 2025 | `RI6H4AE3` | [A Generic Modeling Approach for Dual-Active-Bridge Converter Family via Topology Transferrable Networks](papers/RI6H4AE3-li-2025-generic-modeling-dab-family.md) | 10.1109/TIE.2024.3406858 |
-| 2025 | `6AXZCAXB` | [A Hierarchical Multiarea Hybrid Equivalent for Efficient Simulation of Scalable Power Electronics Systems](papers/6AXZCAXB-jin-2025-hierarchical-multiarea-hybrid-equivalent-efficient-simulation.md) | — |
+| 2025 | `6AXZCAXB` | [A Hierarchical Multiarea Hybrid Equivalent for Efficient Simulation of Scalable Power Electronics Systems](papers/6AXZCAXB-jin-2025-hierarchical-multiarea-hybrid-equivalent-efficient-simulation.md) | 10.1109/TPEL.2025.3586035 |
 | 2025 | `5GC6TK97` | [A Large Language Model-Based Framework for Generating Simulation Models of Power Systems](papers/5GC6TK97-llm-power-system-model-generation.md) | 10.1109/GTDAsia60461.2025.11313242 |
 | 2025 | `S2N95R33` | [A Real-Time Simulation Model with Constant Admittance Matrix for Multiple Grid-Connected Converters System](papers/S2N95R33-constant-admittance-multi-converter-rts.md) | 10.1109/TPEL.2025.3576605 |
 | 2025 | `X98GS3IY` | [A State Variables Elimination-Based EMTP-Type Constant Admittance Equivalent Modeling Method for Power Electronic Converters](papers/X98GS3IY-xu-state-variables-elimination-based2025.md) | 10.1109/TPWRD.2025.3539334 |
