@@ -314,6 +314,7 @@
 | 2021 | `N9E5UDFK` | [Hardware-in-the-Loop and Digital Control Techniques Applied to Single-Phase PFC Converters](papers/N9E5UDFK-lamo-2021.md) | 10.3390/electronics10131563 |
 | 2021 | `E8QGIU3S` | [Hierarchical Linking-Domain Extraction Decomposition Method for Fast and Parallel Power System Electromagnetic Transient Simulation](papers/E8QGIU3S-duan-2021-hierarchical-linking-domain-extraction.md) | 10.1109/OJIA.2021.3096518 |
 | 2021 | `99CGN9AF` | [Hierarchical Modeling Scheme for High-Speed Electromagnetic Transient Simulations of Power Electronic Transformers](papers/99CGN9AF-feng-2021-hierarchical-modeling-power-electronic-transformers.md) | 10.1109/TPEL.2021.3061421 |
+| 2021 | `H945MNEB` | [High-Speed Electromagnetic Transient (EMT) Equivalent Modelling of Power Electronic Transformers](papers/H945MNEB-xu-high-speed-electromagnetic-transient2020a.md) | 10.1109/TPWRD.2020.2998498 |
 | 2021 | `C6M2RQVP` | [High-Throughput FPGA Implementation of Matrix Inversion for Control Systems](papers/C6M2RQVP-zhang-2021-high-throughput-fpga-implementation-of-matrix-inversion-for-control-systems.md) | 10.1109/TIE.2020.2994865 |
 | 2021 | `HMTDNJN5` | [Hybrid Average-Value/Detailed Modeling of Line-Commutated AC–DC Converters With Internal Faults For Electromagnetic Transient Simulations](papers/HMTDNJN5-ebrahimi-hybrid-average-value-detailed2021.md) | — |
 | 2021 | `KM5UI4TW` | [Hyper-optimized tensor network contraction](papers/KM5UI4TW-hyperoptimized-tensor-network-contraction.md) | 10.22331/q-2021-03-15-410 |
@@ -335,7 +336,6 @@
 | 2020 | `82D4M8TI` | [FPGA-Based Real-Time Simulation for Multiple Energy Storage Systems](papers/82D4M8TI-tang-2020-multiple-energy-storage-systems.md) | — |
 | 2020 | `WNRAZ79Z` | [FPGA-Based Sub-Microsecond-Level Real-Time Simulation for Microgrids With a Network-Decoupled Algorithm](papers/WNRAZ79Z-xu-fpgabased-sub-microsecond-level-real-time2020.md) | — |
 | 2020 | `2JDC4NQ2` | [FPGA-Based Submicrosecond-Level Real-Time Simulation of Solid-State Transformer With a Switching Frequency of 50 kHz](papers/2JDC4NQ2-xu-fpgabased-submicrosecond-level-real-time2020b.md) | 10.1109/JESTPE.2020.3037233 |
-| 2020 | `H945MNEB` | [High-Speed Electromagnetic Transient (EMT) Equivalent Modelling of Power Electronic Transformers](papers/H945MNEB-xu-high-speed-electromagnetic-transient2020a.md) | — |
 | 2020 | `W45NEA75` | [Interfacing of Parametric Average-Value Models of LCR Systems in Fixed-Time-Step Real-Time EMT Simulations](papers/W45NEA75-ebrahimi-interfacing-parametric-average-value2020.md) | — |
 | 2020 | `J6Z2HH73` | [Machine Learning Building Blocks for Real-Time Emulation of Advanced Transport Power Systems](papers/J6Z2HH73-zhang-machine-learning-building2020.md) | — |
 | 2020 | `WSWEB4XQ` | [Multi-Rate Real-Time Simulation Method Based on the Norton Equivalent](papers/WSWEB4XQ-zhu-multi-rate-real-time-simulation2020b.md) | — |
