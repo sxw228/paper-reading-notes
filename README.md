@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（458）
+## 全部精读卡（459）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -341,6 +341,7 @@
 | 2020 | `2JDC4NQ2` | [FPGA-Based Submicrosecond-Level Real-Time Simulation of Solid-State Transformer With a Switching Frequency of 50 kHz](papers/2JDC4NQ2-xu-fpgabased-submicrosecond-level-real-time2020b.md) | 10.1109/JESTPE.2020.3037233 |
 | 2020 | `W45NEA75` | [Interfacing of Parametric Average-Value Models of LCR Systems in Fixed-Time-Step Real-Time EMT Simulations](papers/W45NEA75-ebrahimi-interfacing-parametric-average-value2020.md) | — |
 | 2020 | `J6Z2HH73` | [Machine Learning Building Blocks for Real-Time Emulation of Advanced Transport Power Systems](papers/J6Z2HH73-zhang-machine-learning-building2020.md) | — |
+| 2020 | `ML85K3RJ` | [Multi-FPGA Communication Interface for Electric Circuit Co-Simulation](papers/ML85K3RJ-lemaire-2020-multi-fpga-communication-interface.md) | 10.1109/EPEC48502.2020.9319909 |
 | 2020 | `WSWEB4XQ` | [Multi-Rate Real-Time Simulation Method Based on the Norton Equivalent](papers/WSWEB4XQ-zhu-multi-rate-real-time-simulation2020b.md) | — |
 | 2020 | `GFMQBWWJ` | [Parallel-in-Time Object-Oriented Electromagnetic Transient Simulation of Power Systems](papers/GFMQBWWJ-cheng-parallelin-time-object-oriented-electromagnetic2020.md) | 10.1109/OAJPE.2020.3012636 |
 | 2020 | `4FG4XQ9E` | [Power Electronic Converter Based Flexible Transmission Line Emulation](papers/4FG4XQ9E-dutta-power-electronic-converter2020.md) | 10.1109/TIE.2019.2922940 |
