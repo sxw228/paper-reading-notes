@@ -31,7 +31,7 @@
 | 2026 | `WGUS4P5R` | [A General FPGA-Based Accelerated Solver for Electromagnetic Transient Simulations](papers/WGUS4P5R-liang-2026-general-fpga-solver.md) | 10.3390/electronics15030606 |
 | 2026 | `6EN6SEVB` | [A Generalized Fixed-Admittance ADC Model for Two-Level Converters in EMT Simulation](papers/6EN6SEVB-cao-2026-generalized-fixed-admittance-adc.md) | — |
 | 2026 | `NNSBT8RA` | [A High-Speed and High-Precision Real-Time Simulation Method for Power Electronic Converters With Low FPGA Resource Consumption](papers/NNSBT8RA-sun-2026-high-speed-high-precision-real-time-simulation-power-electronic-converters.md) | 10.1109/TPEL.2026.3705740 |
-| 2026 | `PWUVQHDI` | [A Knowledge-Grounded Agent for Real-Time Electromagnetic Transient Simulation Engineering](papers/PWUVQHDI-liang-2026-knowledge-grounded-rt-emtse-agent.md) | — |
+| 2026 | `PWUVQHDI` | [A Knowledge-Grounded Agent for Real-Time Electromagnetic Transient Simulation Engineering](papers/PWUVQHDI-liang-2026-knowledge-grounded-rt-emtse-agent.md) | 10.1109/TPEL.2026.3746657 |
 | 2026 | `JID4F5KH` | [A Numerically Efficient and Accurate Model for Real-Time Simulation of Solid-State Transformer Using Implicit-Explicit Integration Methods](papers/JID4F5KH-2026-a-numerically-efficient-and-accurate-model-for-real-time-simulation-of-solid-state-transformer.md) | 10.1109/TPEL.2025.3650144 |
 | 2026 | `GIU3WMKA` | [A2H-MAS: An Algorithm-to-HLS Multi-Agent System for Automated and Reliable FPGA Implementation](papers/GIU3WMKA-lei-2026-a2h-mas-algorithm-to-hls.md) | — |
 | 2026 | `RFDSJ7GH` | [Agentic HiL: A Multi-Agent LLM Framework for Autonomous Generation of FPGA-based Real-Time Power Electronics Simulators](papers/RFDSJ7GH-sui-2026-agentic-hil-fpga-simulators.md) | — |
