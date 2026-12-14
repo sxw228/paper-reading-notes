@@ -23,10 +23,11 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（475）
+## 全部精读卡（476）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
+| 2026 | `A27NNMEH` | [A comprehensive survey on generative AI for power systems: Methods, applications, and emerging trends](papers/A27NNMEH-chen-2026-genai-power-systems-survey.md) | 10.26599/cai.2026.9390018 |
 | 2026 | `4JETCWNK` | [A Digital Twin Framework With Deep Feature Extraction and Gaussian Process for Multi-Objective Optimization in Semiconductor Manufacturing](papers/4JETCWNK-lin-2026-digital-twin-semiconductor.md) | — |
 | 2026 | `WGUS4P5R` | [A General FPGA-Based Accelerated Solver for Electromagnetic Transient Simulations](papers/WGUS4P5R-liang-2026-general-fpga-solver.md) | 10.3390/electronics15030606 |
 | 2026 | `6EN6SEVB` | [A Generalized Fixed-Admittance ADC Model for Two-Level Converters in EMT Simulation](papers/6EN6SEVB-cao-2026-generalized-fixed-admittance-adc.md) | — |
