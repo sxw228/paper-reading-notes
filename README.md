@@ -39,7 +39,6 @@
 | 2026 | `RFDSJ7GH` | [Agentic HiL: A Multi-Agent LLM Framework for Autonomous Generation of FPGA-based Real-Time Power Electronics Simulators](papers/RFDSJ7GH-sui-2026-agentic-hil-fpga-simulators.md) | — |
 | 2026 | `HKPGGK9D` | [AI-Enhanced and Data-Driven Reduced-Order Modeling for the EMT Simulation of IBR-based Networks](papers/HKPGGK9D-dango-2026-ai-rom-emt-ibr-networks.md) | 10.1109/CCECE68150.2026.11609996 |
 | 2026 | `XWQDCAZE` | [AnalogAgent: Self-Improving Analog Circuit Design Automation with LLM Agents](papers/XWQDCAZE-bao-2026-analogagent-self-improving-design.md) | — |
-| 2026 | `CAGZTXZP` | [AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs](papers/CAGZTXZP-lai-2026-analogcoder-pro.md) | — |
 | 2026 | `WZB7TMTK` | [AutoSizer: Automatic Sizing of Analog and Mixed-Signal Circuits via Large Language Model (LLM) Agents](papers/WZB7TMTK-yu-2026-autosizer-circuit-sizing-agents.md) | — |
 | 2026 | `6DIE4586` | [Deadline-Deterministic Sparse Matrix Updates with Versioned Factor Banks for Real-Time Distribution Network EMT Simulation](papers/6DIE4586-zou-2026-versioned-factor-banks.md) | 10.3390/electronics15173934 |
 | 2026 | `ZCTMZQ9T` | [Decoupled Detailed Equivalent Model for Parallel and Multi-Rate EMT-Type Simulation of Modular Multilevel Converter With Battery Energy Storage](papers/ZCTMZQ9T-hatahet-2026-multirate-mmc-bess.md) | 10.1109/TPWRD.2025.3648650 |
@@ -99,6 +98,7 @@
 | 2025 | `HGT3A92C` | [An Extendable High-Voltage Gain Soft-Switching Bidirectional DC–DC Converter With Coupled Inductor](papers/HGT3A92C-yuan-2025-extendable-high-voltage-gain-soft-switching.md) | — |
 | 2025 | `CNK47NVX` | [An LLM-Powered Multi-Agent Framework for Automated Controller Tuning and Calibration](papers/CNK47NVX-llm-controller-tuning.md) | 10.1109/peas66638.2025.11403728 |
 | 2025 | `GYR82VTM` | [An Overview of Digital Twin Technology for Power Electronics: State-of-the-Art and Future Trends](papers/GYR82VTM-wu-2025-overview-digital-twin-technology-power-electronics.md) | — |
+| 2025 | `CAGZTXZP` | [AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs](papers/CAGZTXZP-lai-2026-analogcoder-pro.md) | 10.1109/TCAD.2026.3673493 |
 | 2025 | `CEGDREBJ` | [Applications of Data-Driven Dynamic Modeling of Power Converters in Power Systems: An Overview](papers/CEGDREBJ-subedi-2025-applications-data-driven-dynamic-modeling-power.md) | — |
 | 2025 | `3PR5MK85` | [Artificial Intelligence Aided Black-Box Modeling of Three-Phase Single-Stage Photovoltaic Inverter Systems](papers/3PR5MK85-men-2025-artificial-intelligence-aided-black-box-modeling.md) | — |
 | 2025 | `QQCDD7ME` | [Automated Translation Validation of a Compiler for Statically Scheduled Accelerators](papers/QQCDD7ME-melchert-2025-translation-validation-static-accelerators.md) | 10.34727/2025/isbn.978-3-85448-084-6_26 |
