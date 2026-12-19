@@ -73,7 +73,7 @@
 | 2026 | `GTP6BF5S` | [Multilayer Device-Level Electro-Thermal Real-Time Simulation and Multipurpose HIL Testing of Power Electronics Converters](papers/GTP6BF5S-bai-2026-electro-thermal-rts-hil.md) | — |
 | 2026 | `6YXDFJS8` | [Multirate EMT Simulation of Power Electronic Transformers With High-Precision Firing Signals](papers/6YXDFJS8-wang-2026-multirate-pet-firing-signals.md) | 10.1109/TPWRD.2026.3656907 |
 | 2026 | `PXQN7NA7` | [Neural Controlled Differential Equations for EMT-Level Surrogate Modeling of Grid-Forming Inverters](papers/PXQN7NA7-qu-2026-neural-cde-emt-gfm-inverters.md) | 10.48550/arXiv.2607.16258 |
-| 2026 | `WDR7TD5U` | [Neural Surrogate Solver for Efficient Edge Inference of Power Electronic Hybrid Dynamics](papers/WDR7TD5U-zheng-2026-neural-surrogate-solver-efficient-edge-inference.md) | — |
+| 2026 | `WDR7TD5U` | [Neural Surrogate Solver for Efficient Edge Inference of Power Electronic Hybrid Dynamics](papers/WDR7TD5U-zheng-2026-neural-surrogate-solver-efficient-edge-inference.md) | 10.1109/TIE.2025.3642411 |
 | 2026 | `NVRUXU44` | [Physics-Embedded Neural ODEs for Sim-to-Real Edge Digital Twins of Hybrid Power Electronics Systems](papers/NVRUXU44-zheng-2026-physics-embedded-neural-odes-sim-real.md) | — |
 | 2026 | `H6CGSD35` | [Physics-Informed Autonomous LLM Agents for Explainable Power Electronics Modulation Design](papers/H6CGSD35-liu-2026-phia-modulation-agents.md) | 10.1609/aaai.v40i47.41441 |
 | 2026 | `588UKDFH` | [Physics-Informed Neural Network Models for EMT Simulators](papers/588UKDFH-ventura-nadal-2026-pinn-emt-simulators.md) | 10.48550/arXiv.2511.23046 |
