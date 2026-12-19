@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（494）
+## 全部精读卡（495）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -144,6 +144,7 @@
 | 2025 | `WCL8I4BR` | [Low-Dimensional Equivalent Models and Multithreading-Based Parallel EMT Simulation Method for Multi-Converter Systems](papers/WCL8I4BR-xu-2025-low-dimensional-parallel-emt.md) | — |
 | 2025 | `R3XRNTVJ` | [Low-Voltage DC Fault Isolation Method Based on Solid-State Transformer Current Limiting and Circuit Breaker Characteristics](papers/R3XRNTVJ-2025-low-voltage-dc-fault-isolation-method-based-on-solid-state-transformer-current-limiting-and-cir.md) | 10.1109/WSES66254.2025.11342212 |
 | 2025 | `2FFQMMBK` | [Machine-Learning-Reinforced Massively Parallel Transient Simulation for Large-Scale Renewable-Energy-Integrated Power Systems](papers/2FFQMMBK-cheng-2025-ml-reinforced-massively-parallel-transient.md) | 10.1109/TPWRS.2024.3409729 |
+| 2025 | `QIG3ZKWT` | [Method for the Real-Time Simulation of High Switching Frequency Power Electronic Converter Considering Switch Junction Capacitance](papers/QIG3ZKWT-2025-high-freq-converter-junction-capacitance.md) | 10.1109/JESTPE.2024.3494026 |
 | 2025 | `5WB6J2JA` | [Modeling Method for DFIG-Based Wind Farm in High-Efficiency Real-Time Electromagnetic Transient (EMT) Simulations](papers/5WB6J2JA-liu-dfig-wind-farm-real-time-emt.md) | 10.1109/TPEL.2025.3567136 |
 | 2025 | `WK32GRFH` | [MTOF: A Novel FPGA-Based EMT Toolbox in MATLAB](papers/WK32GRFH-ma-2025-mtof-fpga-emt-toolbox.md) | 10.1109/TPWRS.2025.3535841 |
 | 2025 | `VPIZ6UDI` | [Multi-Time-Scale Electromagnetic Modeling of a Battery-Integrated Solid-State Transformer](papers/VPIZ6UDI-guo-2025-multi-time-scale-battery-sst.md) | — |
