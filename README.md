@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（485）
+## 全部精读卡（486）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -97,6 +97,7 @@
 | 2025 | `RI6H4AE3` | [A Generic Modeling Approach for Dual-Active-Bridge Converter Family via Topology Transferrable Networks](papers/RI6H4AE3-li-2025-generic-modeling-dab-family.md) | 10.1109/TIE.2024.3406858 |
 | 2025 | `6AXZCAXB` | [A Hierarchical Multiarea Hybrid Equivalent for Efficient Simulation of Scalable Power Electronics Systems](papers/6AXZCAXB-jin-2025-hierarchical-multiarea-hybrid-equivalent-efficient-simulation.md) | 10.1109/TPEL.2025.3586035 |
 | 2025 | `5GC6TK97` | [A Large Language Model-Based Framework for Generating Simulation Models of Power Systems](papers/5GC6TK97-llm-power-system-model-generation.md) | 10.1109/gtdasia60461.2025.11313242 |
+| 2025 | `NZTZ9UFK` | [A Network Partitioning Method for Real-Time Simulation of Power System Based on State-Space and Branch Cutting](papers/NZTZ9UFK-2025-network-partitioning-state-space-branch-cutting.md) | 10.1002/cta.4434 |
 | 2025 | `S2N95R33` | [A Real-Time Simulation Model with Constant Admittance Matrix for Multiple Grid-Connected Converters System](papers/S2N95R33-constant-admittance-multi-converter-rts.md) | 10.1109/TPEL.2025.3576605 |
 | 2025 | `X98GS3IY` | [A State Variables Elimination-Based EMTP-Type Constant Admittance Equivalent Modeling Method for Power Electronic Converters](papers/X98GS3IY-xu-state-variables-elimination-based2025.md) | 10.1109/TPWRD.2025.3539334 |
 | 2025 | `69CY3T2T` | [An Equivalent Switching Model for FPGA-Based Real-Time Simulation of SiC MOSFET Transient Behaviors in Power Electronic Converters](papers/69CY3T2T-wang-2025-equivalent-switching-model-fpga-real-time.md) | — |
