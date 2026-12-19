@@ -195,6 +195,7 @@
 | 2024 | `2HRFCGK4` | [Admittance-Based Modeling for Electromagnetic Transient and Stability Analysis of Power-Electronic-Based Energy Conversion Systems](papers/2HRFCGK4-vahabzadeh-2024-admittance-modeling-electromagnetic-transient-stability-analysis-power.md) | 10.1109/TEC.2024.3373794 |
 | 2024 | `4HPA7DVH` | [An Admittance-Reshaping Control Method for Improving the Stability of Multi-Parallel Grid-Connected Converters](papers/4HPA7DVH-li-2025-admittance-reshaping.md) | 10.1109/TPEL.2024.3519167 |
 | 2024 | `KSDKQ9U8` | [An Efficient Electromagnetic Transient Modeling Method Based on Unit Division and Parallel Simulation Framework for Large-scale Photovoltaic Power Stations](papers/KSDKQ9U8-xu-efficient-electromagnetic-transient2024.md) | — |
+| 2024 | `6I9KI3B7` | [An Efficient Half-Bridge MMC Model for EMTP-Type Simulation Based on Hybrid Numerical Integration](papers/6I9KI3B7-gao-efficient-half-bridge-mmc2023.md) | 10.1109/TPWRS.2023.3262584 |
 | 2024 | `MV8DDCNF` | [An Impulse Equivalent VSC Model for Large Power Grids Containing Multiple Converters](papers/MV8DDCNF-impulse-equivalent-vsc.md) | 10.1088/1742-6596/2774/1/012037 |
 | 2024 | `IF3NEUQM` | [Cascade: An Application Pipelining Toolkit for Coarse-Grained Reconfigurable Arrays](papers/IF3NEUQM-melchert-2024-cascade-cgra-pipelining.md) | — |
 | 2024 | `64FITWZB` | [Circuit Dynamics Prediction via Graph Neural Network & Graph Framework Integration: Three Phase Inverter Case Study](papers/64FITWZB-khamis-agamy-2024-gnn-three-phase-inverter.md) | — |
@@ -228,7 +229,6 @@
 | 2023 | `RJNWWZWE` | [A Novel Decoupled EMT Approach and Parallel Simulation Framework for Modularized Solid-State Transformers](papers/RJNWWZWE-feng-novel-decoupled-emt2023.md) | — |
 | 2023 | `44RJP3FJ` | [A Survey of Power System State Estimation Using Multiple Data Sources: PMUs, SCADA, AMI, and Beyond](papers/44RJP3FJ-cheng-2023-survey-power-system-state-estimation-multiple-data-sources.md) | 10.1109/TSG.2023.3286401 |
 | 2023 | `ENTJJJZG` | [A Widely Applicable Modeling and Efficient Simulation Method for Power Electronics Grids Based on Unit Switching Circuits](papers/ENTJJJZG-wang-2023-widely-applicable-modeling-efficient-simulation-method-power-electronics.md) | 10.1109/TSG.2023.3261440 |
-| 2023 | `6I9KI3B7` | [An Efficient Half-Bridge MMC Model for EMTP-Type Simulation Based on Hybrid Numerical Integration](papers/6I9KI3B7-gao-efficient-half-bridge-mmc2023.md) | — |
 | 2023 | `NE5PGQA4` | [An FPGA-Based Hierarchical Parallel Real-Time Simulation Method for Cascaded Solid-State Transformer](papers/NE5PGQA4-li-fpgabased-hierarchical-parallel2023a.md) | 10.1109/TIE.2022.3181408 |
 | 2023 | `RJSP392X` | [Asynchronous multi-rate method of real-time simulation for active distribution networks](papers/RJSP392X-fu-2022-asynchronous-multirate-adn.md) | — |
 | 2023 | `IIP2G4XE` | [Basics of Electromagnetic Transients: Underlying mathematics](papers/IIP2G4XE-ma-basics-electromagnetic-transients2023.md) | — |
