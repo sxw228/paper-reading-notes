@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（483）
+## 全部精读卡（484）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -211,6 +211,7 @@
 | 2024 | `43HISH3I` | [Temporal Modeling for Power Converters With Physics-in-Architecture Recurrent Neural Network](papers/43HISH3I-li-2024-temporal-modeling-power-converters-physics-architecture-recurrent-neural.md) | 10.1109/TIE.2024.3352119 |
 | 2024 | `AS5V4T4Z` | [Topology-Aware Matrix Partitioning Method for FPGA Real-Time Simulation of Power Electronics Systems](papers/AS5V4T4Z-xu-2024-topology-aware-matrix-partitioning-method-fpga-real-time.md) | 10.1109/TIE.2023.3308137 |
 | 2024 | `2QGPH7ZW` | [Transient Stability Analysis of Renewable Power Generations via VSC-HVDC](papers/2QGPH7ZW-zhou-2024-transient-stability-analysis-renewable-power-generations-via-vsc.md) | 10.1109/TIE.2024.3476958 |
+| 2024 | `EKMVSPPZ` | [基于FPGA的新能源低压直流配电系统暂态实时仿真研究](papers/EKMVSPPZ-2024-fpga-lvdc-distribution-realtime-sim.md) | 10.19595/j.cnki.1000-6753.tces.231035 |
 | 2024 | `6QX5VA5Z` | [多速率EMT精度量化：把采样接口造成的频率串扰算进网络误差](papers/6QX5VA5Z-2024-accuracy-quantification-of-multi-rate-electromagnetic-transients-simulation.md) | 10.1109/TPWRD.2023.3348467 |
 | 2024 | `VNMA2TC9` | [电力电子换流器无延时解耦并行仿真模型](papers/VNMA2TC9-xu-ming-wang-dian-li-dian-zi-huan-liu-qi-wu-yan-shi-jie-ou-bing-xing-fang-zhen-mo-xing2024.md) | — |
 | 2023 | `B5UM632K` | [A Dual-Active Bridge Converter With a Wide Output Voltage Range (200–1000 V) for Ultrafast DC-Connected EV Charging Stations](papers/B5UM632K-zayed-2023-dual-active-bridge-converter-wide-output-voltage-range.md) | — |
