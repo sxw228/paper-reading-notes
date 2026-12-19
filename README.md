@@ -57,7 +57,7 @@
 | 2026 | `9IPVT8IZ` | [FPGA-based simulation of grid-tied converters using frequency-dependent network equivalent](papers/9IPVT8IZ-hajizadeh-2026-fdne-fpga.md) | 10.1016/j.epsr.2025.112400 |
 | 2026 | `LR3WF8B7` | [Grid-Mind: An LLM-Orchestrated Multi-Fidelity Agent for Automated Connection Impact Assessment](papers/LR3WF8B7-shamseldein-2026-grid-mind-multifidelity-agent.md) | 10.48550/arxiv.2602.20683 |
 | 2026 | `6XCRL832` | [Grid-Orch: An LLM-Powered Orchestrator for Distribution Grid Simulation and Analytics](papers/6XCRL832-liu-2026-grid-orch-distribution-simulation.md) | 10.1109/oajpe.2026.3721083 |
-| 2026 | `AUH78FB2` | [Harmonic-Preserved Average-Value Model for Converters in Electromagnetic Transient Simulation](papers/AUH78FB2-cao-2026-harmonic-preserved-avm.md) | — |
+| 2026 | `AUH78FB2` | [Harmonic-Preserved Average-Value Model for Converters in Electromagnetic Transient Simulation](papers/AUH78FB2-cao-2026-harmonic-preserved-avm.md) | 10.1109/TPWRD.2025.3645046 |
 | 2026 | `Z4HIWC3P` | [HaVen-Agent: Enhancing Hallucination-Mitigated Verilog Code Generation Aligned with HDL Engineers through Code Repair and Multi-Agent Orchestration](papers/Z4HIWC3P-yang-2026-haven-agent.md) | 10.1145/3856825 |
 | 2026 | `XBMXWRW2` | [High-Fidelity Real-Time Simulation of Power Electronics Converters via FPGA-Accelerated Dynamic Connectionist Neural Network](papers/XBMXWRW2-weng-2026-fpga-dynamic-connectivity.md) | 10.1109/TPEL.2025.3595452 |
 | 2026 | `N6AAUW8Z` | [HLSRewriter: Efficient Refactoring and Optimization of C/C++ Code with LLMs for High-Level Synthesis](papers/N6AAUW8Z-xu-2026-hlsrewriter-c-to-hls.md) | 10.1145/3749986 |
