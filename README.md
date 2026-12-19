@@ -343,6 +343,7 @@
 | 2021 | `G4HJD7JE` | [Determination of Optimal Shift Frequency for Shifted Frequency-Based Simulation](papers/G4HJD7JE-gao-2021-determination-of-optimal-shift-frequency-for-shifted-frequency-based.md) | 10.1109/TPWRS.2021.3076829 |
 | 2021 | `Z2ZQDR9T` | [Embedding an Electrical System Real-Time Simulator with Floating-Point Arithmetic in a Field Programmable Gate Array](papers/Z2ZQDR9T-queiroz-2021.md) | — |
 | 2021 | `9I789BDQ` | [Equality Saturation for Tensor Graph Superoptimization](papers/9I789BDQ-tensat-tensor-graph-superoptimization.md) | — |
+| 2021 | `2JDC4NQ2` | [FPGA-Based Submicrosecond-Level Real-Time Simulation of Solid-State Transformer With a Switching Frequency of 50 kHz](papers/2JDC4NQ2-xu-fpgabased-submicrosecond-level-real-time2020b.md) | 10.1109/JESTPE.2020.3037233 |
 | 2021 | `N9E5UDFK` | [Hardware-in-the-Loop and Digital Control Techniques Applied to Single-Phase PFC Converters](papers/N9E5UDFK-lamo-2021.md) | 10.3390/electronics10131563 |
 | 2021 | `E8QGIU3S` | [Hierarchical Linking-Domain Extraction Decomposition Method for Fast and Parallel Power System Electromagnetic Transient Simulation](papers/E8QGIU3S-duan-2021-hierarchical-linking-domain-extraction.md) | 10.1109/OJIA.2021.3096518 |
 | 2021 | `99CGN9AF` | [Hierarchical Modeling Scheme for High-Speed Electromagnetic Transient Simulations of Power Electronic Transformers](papers/99CGN9AF-feng-2021-hierarchical-modeling-power-electronic-transformers.md) | 10.1109/TPEL.2021.3061421 |
@@ -369,7 +370,6 @@
 | 2020 | `QWGMUZH5` | [FPGA-based real-time simulation for EV station with multiple high-frequency chargers based on C-EMTP algorithm](papers/QWGMUZH5-li-fpgabased-realtime-simulation2020a.md) | 10.1186/s41601-020-00171-x |
 | 2020 | `82D4M8TI` | [FPGA-Based Real-Time Simulation for Multiple Energy Storage Systems](papers/82D4M8TI-tang-2020-multiple-energy-storage-systems.md) | — |
 | 2020 | `WNRAZ79Z` | [FPGA-Based Sub-Microsecond-Level Real-Time Simulation for Microgrids With a Network-Decoupled Algorithm](papers/WNRAZ79Z-xu-fpgabased-sub-microsecond-level-real-time2020.md) | — |
-| 2020 | `2JDC4NQ2` | [FPGA-Based Submicrosecond-Level Real-Time Simulation of Solid-State Transformer With a Switching Frequency of 50 kHz](papers/2JDC4NQ2-xu-fpgabased-submicrosecond-level-real-time2020b.md) | 10.1109/JESTPE.2020.3037233 |
 | 2020 | `W45NEA75` | [Interfacing of Parametric Average-Value Models of LCR Systems in Fixed-Time-Step Real-Time EMT Simulations](papers/W45NEA75-ebrahimi-interfacing-parametric-average-value2020.md) | — |
 | 2020 | `J6Z2HH73` | [Machine Learning Building Blocks for Real-Time Emulation of Advanced Transport Power Systems](papers/J6Z2HH73-zhang-machine-learning-building2020.md) | — |
 | 2020 | `ML85K3RJ` | [Multi-FPGA Communication Interface for Electric Circuit Co-Simulation](papers/ML85K3RJ-lemaire-2020-multi-fpga-communication-interface.md) | 10.1109/EPEC48502.2020.9319909 |
