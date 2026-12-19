@@ -1,178 +1,60 @@
 # FPGA-based real-time simulation for EV station with multiple high-frequency chargers based on C-EMTP algorithm
 
-作者：Zirun Li；Jin Xu；Keyou Wang；Pan Wu；Guojie Li  
-出处：Protection and Control of Modern Power Systems，5:27  
-年份：2020  
-DOI：10.1186/s41601-020-00171-x  
-Zotero key：QWGMUZH5  
-证据说明：公式、报告数字和关键事实均直接取自源 PDF，并在本卡引用范围内绑定可定位证据；未引用内容未做全篇转换或认证。
+**作者**：Zirun Li, Jin Xu, Keyou Wang, Pan Wu, Guojie Li
+**出处**：Protection and Control of Modern Power Systems, (2020) 5:27
+**年份**：2020
+**DOI**：10.1186/s41601-020-00171-x
+**Zotero key**：QWGMUZH5
+**卡片形态**：`P1 事实与证据索引卡`（源 PDF 物理页数：11 页）
 
-## § 1 — 研究问题与重要性
+> **使用边界声明**：本卡仅作真相索引，不包含对标评价或审稿批判；涉及版面说服力、立论评估或课题对标时，须回查下表对应源 PDF 页并另建研究线笔记。
 
-这篇论文解决的是一个很具体的实时仿真瓶颈：一个 EV 充电站里同时存在中心整流器和多台高开关频率 DAB（dual-active bridge）充电器，若要保留器件级开关过程，仿真器必须在每个真实时间步结束前完成全部网络求解。传统实时仿真器常见时间步为 20–100 μs；为了在这种较大步长下重现开关时刻，往往还要加入插值，反而增加在线计算负担。作者因而把问题定义为：能否在一块 FPGA 上，以足够小的固定时间步并行求解多台高频充电器，同时让较慢的控制器仍在 CPU 上运行。[pdf:E01]（PDF 物理页 1，Abstract 与 Introduction）
+## 1. 核心问题、方法机制与精确边界
 
-论文直接报告的答案是 C-EMTP（compact electromagnetic transient program）算法加电容接口解耦：控制策略以 100 μs 步长运行在 CPU，充电站电路以 250 ns 步长运行在单块 FPGA；案例包含一个两电平整流器和五台 50 kHz DAB 充电器。[pdf:E01]（PDF 物理页 1，Abstract）物理上，250 ns 不是单纯“算得更快”：它让一个 20 μs 的 DAB 开关周期包含约 80 个电路更新点，因而可以直接观察开关引起的高频电磁暂态，而不是让插值去猜测步长内部发生了什么。这种能力的工程价值在于，在接入真实控制器之前就能以确定的墙钟时间检查充电功率变化、母线扰动和故障穿越过程。
+- **核心问题与对象**：针对含多台 50 kHz 高频开关 EV 充电机的充电站，解决传统实时仿真器（20–100 μs 步长，需插值）难以在单 FPGA 上实现亚微秒器件级实时仿真的问题 [pdf:p1–p2 Sec. 1]。被仿对象为 1 台 10 kHz 两电平三相中央整流器（稳 800 V 直流母线）+ 5 台 50 kHz 双有源桥（DAB）充电机（控单机功率），主电路部署于单 FPGA，控制器运行于 CPU [pdf:p2–p3 Sec. 2, Fig. 1–Fig. 2]。
+- **四层协同机制**：
+  1. **C-EMTP 算法**：采用后向欧拉法与定导纳 ADC 开关模型（导通 $L_s$、关断 $C_s$，满足 $Y_b=dt/L_s=C_s/dt$ 恒定，仅更新 $\alpha,\beta\in\{-1,0,1\}$），离线预计算系数矩阵 $\mathbf{K},\mathbf{J}$，消除注入电流等中间变量，将串行 EMTP 压缩为两个并行简单矩阵运算子任务 [pdf:p4–p5 Sec. 3.1, Eq. (1)–(14), Fig. 3]。
+  2. **电容接口解耦**：以直流母线电容 $C$ 为界将整站拆分为 1 个整流器子系统与 5 个 DAB 子系统，接口电容两侧等效为同值电压源并按前向欧拉由两侧电流之和更新 [pdf:p5 Sec. 3.2, Eq. (15), Fig. 4]；48 节点 73 支路的 $73\times 73$ 矩阵拆为 $1\times(13\times 13)+5\times(12\times 12)$ 并行求解，新增子系统只要维度不超最大子系统即不增步长延迟 [pdf:p8 Sec. 4.2, Sec. 5.1]。
+  3. **多速率 CPU-FPGA 异步协同**：NI PXIe 平台上 CPU（100 μs）运行整流器 $dq$ 双闭环解耦控制与各 DAB 功率-电压双闭环移相控制，FPGA（250 ns）仿真主电路并产生 PWM；两者经 FIFO 异步通信，控制未更新时 FPGA 沿用前拍信号 [pdf:p3 Fig. 1–Fig. 2]、[pdf:p5–p6 Sec. 4.1–4.2, Fig. 5–Fig. 6]。
+  4. **定点硬件映射与紧凑流水线**：采用 `<±,25,12>` 定点格式（单次乘法占 2 个 $25\times 18$ DSP slice），BRAM 预存 $\mathbf{K},\mathbf{J}$ 供 DSP 乘加流水线计算 $V_n,I_b$；历史电流更新利用 $\alpha,\beta\in\{-1,0,1\}$ 改用纯 Logic Block 省乘法器；Compact Pipeline 消除空闲拍，实现三阶段重叠执行 [pdf:p6–p8 Sec. 4.2, Fig. 6–Fig. 7]。
+- **已验证边界、未报告项与口径注记**：
+  - **已验证范围**：单 FPGA（160 MHz）250 ns + CPU 100 μs 闭环仿真；两类工况——即插即用功率投切与 2.0 s 交流单相接地故障（0.1 s 切除），以 PSCAD/EMTDC 波形作目视对照 [pdf:p8–p9 Sec. 5.2–5.3, Fig. 8]。
+  - **原文未报告项**：与 PSCAD/EMTDC 的量化误差指标（RMSE/最大误差）、PSCAD 步长与耗时、ADC 参数 $L_s/C_s/Y_b$、DAB 支路电阻 $R_0$、PI 参数与限幅值、1–3 号机初始功率表、实体控制器 HIL 实测及 HLS 工具具体版本 [pdf:p2 Sec. 1–2]、[pdf:p8–p9 Sec. 5]。
+  - **原文口径并列注记**：① [pdf:p2 Sec. 2] 写 XC7K410T 含 `28,620 block RAMs`（对应总容量 28,620 Kb），而 [pdf:p9 Table 2] 按 36 Kb 块计报 `RAM: 91 (11.4%)`；② [pdf:p8 Sec. 5.1] 称 Table 2 列各子系统耗时与资源，实则 [pdf:p9 Table 2] 仅报整片汇总资源；③ 预存矩阵在 Eq. (12)–(14)/Fig. 7 称 $\mathbf{K},\mathbf{J}$，在 Fig. 5/Sec. 5.1 称 $\mathbf{P},\mathbf{Q}$；④ [pdf:p4 Sec. 3.1] $\mathbf{M}_{\text{NAM}}$ 元素正负号连续两句均印为“flows away from node $i$”，且误称 $\mathbf{I}_{\text{inj}}$ 为 $N_b\times 1$（实为 $N_n\times 1$）；⑤ Eq. (12)–(13) 写 $\mathbf{V}_n^n,\mathbf{I}_b^n$，Fig. 7 输出标 $\mathbf{V}_n^{n+1},\mathbf{I}_b^{n+1}$；⑥ 传统 EMTP 延迟有三处口径：1 μs 步长、中心整流器 118 ticks（737.5 ns）、整站超 2 μs [pdf:p8 Sec. 5.1]、[pdf:p9 Table 3]。
 
-## § 2 — 前人工作与不足
+## 2. 关键公式、实验配置与核心量化表
 
-论文把既有 EMTP 求解分成 state-space 和 nodal analysis 两类，两者都已用于实时仿真；同时，既有研究已证明 FPGA 能用于电力电子器件级 EMT 仿真，node splitting、multi-rate mixed-solver、ADC（associated discrete circuit）开关模型和 high-level synthesis 也都不是本文首次提出。[pdf:E02]（PDF 物理页 2，Introduction）参考文献中可见 Matar 与 Iravani 的 FPGA 变流器 EMT 实现、Myaing 与 Dinavahi 的器件细节仿真、Mu 等的 node-splitting、Duan 等的 multi-rate mixed-solver，以及 Xu 等的 network-decoupled FPGA 实时仿真。[pdf:E15]（PDF 物理页 11，References 10–22）
+- **核心公式与截断误差**：
+  - 历史电流与定导纳 ADC 开关 [pdf:p4 Eq. (2)–(7)]：$I_h^{n+1}=\alpha Y_b V_b^n+\beta I_b^n$，$Y_b=dt/L_s=C_s/dt$（电感/导通 $\alpha=0,\beta=1,Y_b=dt/L$；电容/关断 $\alpha=-1,\beta=0,Y_b=C/dt$）。
+  - C-EMTP 紧凑求解与递推 [pdf:p4–p5 Eq. (12)–(14)]：
+    $$\begin{bmatrix}\mathbf{V}_n^n \\ \mathbf{I}_b^n\end{bmatrix}=\begin{bmatrix}\mathbf{K} \\ \mathbf{J}\end{bmatrix}(\mathbf{I}_h^n+\mathbf{I}_s^n),\quad \mathbf{K}=-\mathbf{Y}_n^{-1}\mathbf{M}_{\text{NAM}},\quad \mathbf{J}=-\mathbf{Y}_b\mathbf{M}_{\text{NAM}}^T\mathbf{Y}_n^{-1}\mathbf{M}_{\text{NAM}}+\mathbf{I}$$
+    $$\mathbf{I}_h^{n+1}=(\boldsymbol{\alpha}+\boldsymbol{\beta})\cdot\mathbf{J}\cdot(\mathbf{I}_h^n+\mathbf{I}_s^n)-\boldsymbol{\alpha}(\mathbf{I}_h^n+\mathbf{I}_s^n)$$
+  - 电容解耦更新与误差 [pdf:p5 Eq. (15)]、[pdf:p10 Sec. 7]：$V_n^{n+1}=V_n^n+[i_s^n(p)+i_s^n(q)]dt/C$；附录指出前向与后向欧拉相对解析解局部截断误差均为 $T_e=O(\Delta t^2)$，并写出两法差值 $T'_e=u_E(t+\Delta t)-u_B(t+\Delta t)=O(\Delta t^3)$。
+- **平台与电路参数**（[pdf:p2–p3 Sec. 2, Table 1, Fig. 1–Fig. 2]）：
+  - **硬件**：NI PXIe 机箱（8 GB/s）；主控 PXIe-8135（i7-3610QE 四核 2.3 GHz，100 μs）；从板 Kintex-7 XC7K410T（Fig. 2 标 7975r FPGA，160 MHz，254,200 LUT / 508,400 FF / 1,540 DSP，250 ns = 40 ticks，`<±,25,12>`）；Host PC（LabVIEW HMI，经 Router）；I/O 板接示波器（Fig. 8 屏显 `Tek PreVu`）。
+  - **电路（Table 1）**：$V_g=220\text{ V}$；$L_g=L_f=1\text{ mH}$，$C_f=100\ \mu\text{F}$，$C_{dc}=800\ \mu\text{F}$，$V_{dc}=800\text{ V}$，整流器 $10\text{ kHz}$；DAB（5 台）$N_T=2:1$，$L=160\ \mu\text{H}$，$C_o=800\ \mu\text{F}$，$V_o=300\text{–}500\text{ V}$，$P_o=0\text{–}8\text{ kW}$，开关频率 $50\text{ kHz}$。
+- **核心量化表**：
 
-本文指出的不足不是“以前没有 FPGA”，而是传统 nodal EMTP 的在线路径包含注入电流、节点电压、支路电压和支路电流等串行中间步骤；放到 FPGA 后，这种依赖链既拉长 latency，也让大矩阵占用更多乘法器和存储资源。另一方面，多台充电器若组成一个整体网络，矩阵阶数随系统扩大，单步时间会被最大的串行 multiply-accumulate 路径拖住。[pdf:E02]（PDF 物理页 2，Introduction）作者要改变的是计算图：把每步真正需要的节点电压和支路电流直接写成上一时刻历史源的矩阵映射，再把充电器沿电容接口拆成可并行的小网络。
+| 指标类别 | 原文报告数值 | 口径与出处 |
+|---|---|---|
+| 系统规模与拆分 | 48 节点 / 73 支路；拆为 $1\times 13^2 + 5\times 12^2$ | 整流器 8 节点 13 支路（$21\times 13$），单 DAB（$20\times 12$）[pdf:p8 Sec. 4.2, Sec. 5.1] |
+| XC7K410T 资源 | FF 315,555 (62.1%)；LUT 208,527 (82.0%)；RAM 91 (11.4%)；DSP48 1,078 (70.0%) | 整站合计，Table 2 未按子系统单列 [pdf:p9 Table 2] |
+| C-EMTP 步长延迟 | 38 ticks（237.5 ns @ 160 MHz） | 关键路径由中心整流器决定，小于 250 ns（40 ticks）[pdf:p8 Sec. 5.1]、[pdf:p9 Table 3] |
+| 传统 EMTP 对比 | 中心整流器 118 ticks（737.5 ns）；整站超 2 μs | 相对中心整流器降低 67.8%（结论称 >65%）[pdf:p8 Sec. 5.1]、[pdf:p9 Table 3]、[pdf:p10 Sec. 6] |
+| 暂态验证工况 | 2 s 投 EV4(4 kW)/EV5(5 kW)，3 s EV1 8→3 kW，4 s 切 EV3/EV5；2.0 s 单相接地 0.1 s | 示波器（25 kS/s 或 500 kS/s，100k 点）与上位机波形目视对照 PSCAD [pdf:p8–p9 Sec. 5.2–5.3, Fig. 8] |
 
-必须注意，论文没有以统一误差指标比较上述所有 prior methods，也没有证明 C-EMTP 在所有网络上优于 state-space 或其他 FPGA solver。它验证的是一个更窄的命题：在所选 EV 站拓扑和硬件上，这种紧凑 nodal 计算图能否满足 250 ns 的实时预算。
+## 3. 视觉与证据地图（逐页回查索引）
 
-## § 3 — 重建作者的思考路径
-
-下面是基于论文背景和设计约束重建的思考路径，不是作者逐句陈述。
-
-第一步，从物理时间尺度倒推计算预算。DAB 工作在 50 kHz，而 CPU 控制律不需要在每个开关子步重算，因此电路与控制应采用不同时间尺度。第二步，FPGA 的优势是很多乘加和逻辑能同时进行；若把传统 EMTP 原样搬上硬件，串行中间变量会抵消这种优势，所以需要把在线求解压缩为预存矩阵与状态向量的直接乘法。第三步，即便单个子系统已经紧凑，多台充电器组成的整体非对角大矩阵仍会增加串行累加深度，因此应寻找一个物理接口把大网络分块。作者选取直流侧电容作为接口，用其电压连接中心整流器和各 DAB 子系统，使各块可以并行推进。[pdf:E04]（PDF 物理页 3，Fig. 1–2 与 Section 3.1）
-
-最后一步是让数学结构服从 FPGA 资源：系数矩阵预存于 block RAM，节点/支路计算用 DSP，取值只为 \(1,0,-1\) 的开关系数改由逻辑资源处理，并用 pipeline 消除原本的 idle 区间。[pdf:E10]（PDF 物理页 7，Fig. 6–7）这条路径的关键并非发明一种全新的电路离散，而是把既有 Norton/EMTP 离散重新排成适合 FPGA 并行数据流的形状。
-
-## § 4 — 核心 Intuition
-
-C-EMTP 的核心直觉是：拓扑和离散步长固定后，网络中最重的关系可以提前折叠成系数矩阵；在线阶段不再逐层制造注入电流等中间量，只把“上一时刻的历史源”直接映射为“本时刻的节点电压与支路电流”。开关状态只改变 \(\alpha,\beta\)，而人为选择的开关等效 \(L_s,C_s\) 让等效导纳 \(Y_b\) 保持不变，因此切换拓扑不必重建整张导纳矩阵。[pdf:E05]（PDF 物理页 4，Eq. (2)–(6)）
-
-再沿电容把整站拆成多个小矩阵，每台充电器就能占据一条并行计算通道；墙钟步长由最慢的那个子系统决定，而不再简单随充电器数量相加。[pdf:E08]（PDF 物理页 5，Fig. 4 与 Section 3.2）代价是接口使用了时间离散近似，因而“解耦误差在目标工况下足够小”成为整个可扩展性论证的核心前提。
-
-## § 5 — 具体方法与完整 Pipeline
-
-以论文中的五充电器站为例，输入是一个 220 V AC 电网、两电平中心整流器、800 V 直流母线和五台 DAB 充电器；每台 DAB 的输出范围为 300–500 V、0–8 kW，整流器与 DAB 的开关频率分别为 10 kHz 和 50 kHz。[pdf:E03]（PDF 物理页 2，Section 2 与 Table 1）完整 pipeline 如下。
-
-1. **初始化网络。** 为每个子系统列出节点、支路、\(R/L/C\)、开关和电源，形成 incidence matrix \(M_{\mathrm{NAM}}\)。电阻、电感、电容和开关都变成 Norton 等效支路；开关导通时用小电感 \(L_s\)，关断时用小电容 \(C_s\)。[pdf:E05]（PDF 物理页 4，Eq. (1)–(6) 与 Fig. 3）
-2. **离线折叠系数。** 由支路导纳、节点导纳和 incidence matrix 预计算 \(K\) 与 \(J\)，并写入 FPGA 的 block RAM。在线循环于是只接收历史电流源 \(I_h^n\)、独立源等效电流 \(I_s^n\) 与开关状态。[pdf:E06]（PDF 物理页 4，Eq. (7)–(12)）
-3. **每个 250 ns 电路步更新。** PWM 状态产生 \(\alpha,\beta\)；两条并行矩阵路径计算节点电压 \(V_n^n\) 和支路电流 \(I_b^n\)，随后更新下一步历史源 \(I_h^{n+1}\)。Fig. 5 显示中心整流器与各 EV charger 的相同数据流同时工作。[pdf:E09]（PDF 物理页 6，Fig. 5 与 Section 4.1）
-4. **跨子系统交换。** 每台充电器和中心整流器在直流电容处解耦；接口把两侧支路的注入电流合成下一步电容电压，再把这个电压送回各子系统。这样，大网络不需要形成一个统一的在线非对角矩阵。[pdf:E07]（PDF 物理页 5，Eq. (15) 与 Section 3.2）
-5. **映射到 FPGA。** \(K,J\) 从 block RAM 读出，25 bit × 18 bit 的矩阵向量乘法由 DSP 完成；论文报告变量使用 `<±,25,12>` fixed-point 格式，但没有进一步解释三个字段的逐位语义。每次此格式的乘法使用两个 DSP slice；\(\alpha,\beta\in\{-1,0,1\}\) 的历史源更新则用逻辑块代替乘法器。[pdf:E09]（PDF 物理页 6，Section 4.2）[pdf:E10]（PDF 物理页 7，Fig. 7）
-6. **CPU–FPGA 多速率闭环。** FPGA 每 250 ns 推进一步；CPU 每 100 μs 更新一次控制量，中间的 399 个电路步沿用上一次控制信号。两侧通过 FIFO 异步交换调制波、源信号、节点电压和支路电流。[pdf:E09]（PDF 物理页 6，Section 4.1）
-
-输出一方面是送给 CPU 控制器的电气量，另一方面可由 FPGA I/O 和 host PC 显示波形。论文中的平台是 NI PXI chassis：PXIe-8135 CPU 主板连接 Kintex-7 XC7K410T FPGA，从而把控制计算和电路 EMT 求解放到各自更合适的执行资源上。[pdf:E04]（PDF 物理页 3，Fig. 2）
-
-## § 6 — 核心数学推导（无形式化数学则跳过）
-
-传统 nodal EMTP 先用 \(M_{\mathrm{NAM}}\in\mathbb{R}^{N_n\times N_b}\) 表示节点与支路的关联。对任一支路，历史电流由
-
-\[
-I_h^{n+1}=\alpha Y_bV_b^n+\beta I_b^n
-\tag{2}
-\]
-
-更新，其中 \(Y_b\) 是支路等效导纳，\(V_b,I_b\) 是支路电压和电流，\(\alpha,\beta\) 是由离散元件类型和开关状态决定的系数。[pdf:E05]（PDF 物理页 4，Eq. (1)–(4)）开关导通、关断分别对应
-
-\[
-(\alpha,\beta,Y_b)=
-\begin{cases}
-(0,1,\Delta t/L_s), & \mathrm{ON},\\
-(-1,0,C_s/\Delta t), & \mathrm{OFF}.
-\end{cases}
-\tag{5}
-\]
-
-选取 \(L_s,C_s\) 使
-
-\[
-Y_b=\Delta t/L_s=C_s/\Delta t
-\tag{6}
-\]
-
-后，开关翻转只改变 \(\alpha,\beta\)，不改变 \(Y_b\)。物理直觉是把开关两种状态都投影到同一个 Norton 导纳“骨架”，状态差异只留在历史源更新里。[pdf:E05]（PDF 物理页 4，Eq. (5)–(6) 与 Fig. 3）
-
-传统流程的 Eq. (7)–(11) 依次形成历史源、注入电流、节点电压、支路电压和支路电流。作者把这些线性关系代入消元，得到
-
-\[
-\begin{aligned}
-V_n^n&=-Y_n^{-1}M_{\mathrm{NAM}}(I_h^n+I_s^n)
-      =K(I_h^n+I_s^n),\\
-I_b^n&=\left(-Y_bM_{\mathrm{NAM}}^\mathsf{T}Y_n^{-1}M_{\mathrm{NAM}}+I\right)
-       (I_h^n+I_s^n)
-      =J(I_h^n+I_s^n).
-\end{aligned}
-\tag{12}
-\]
-
-这里 \(Y_n\) 是节点导纳矩阵，\(I_s\) 是独立电压/电流源的等效电流，\(I\) 是单位矩阵；\(K,J\) 在初始化时预计算。它把在线问题变成两条共享输入、互不依赖的 matrix-vector multiplication，正好对应 FPGA 的并行数据通路。[pdf:E06]（PDF 物理页 4，Eq. (7)–(12)）
-
-把两类输出合并可写成
-
-\[
-\begin{bmatrix}V_n^n\\I_b^n\end{bmatrix}
-=
-\begin{bmatrix}K\\J\end{bmatrix}(I_h^n+I_s^n),
-\tag{13}
-\]
-
-历史源则直接更新为
-
-\[
-I_h^{n+1}=(\alpha+\beta)J(I_h^n+I_s^n)-\alpha(I_h^n+I_s^n).
-\tag{14}
-\]
-
-因此在线闭环只需“矩阵映射 → 历史源更新”，不再显式保留传统算法的全部中间量。[pdf:E07]（PDF 物理页 5，Eq. (13)–(14)）
-
-对于跨电容接口，作者采用
-
-\[
-\begin{cases}
-V_n^{n+1}=dV_n^n+V_n^n,\\
-dV_n^n=[i_s^n(p)+i_s^n(q)]\Delta t/C.
-\end{cases}
-\tag{15}
-\]
-
-它等价于用两侧当前时刻注入电流显式推进接口电容电压，再把该电压作为两侧共同边界量。[pdf:E07]（PDF 物理页 5，Eq. (15) 与 Fig. 4）Appendix 比较了这种 Euler 接口推进和整体 backward Euler：二者相对解析解的单步局部截断误差都是 \(O(\Delta t^2)\)，对应全局一阶精度；两种离散所得接口电压之差为 \(O(\Delta t^3)\)。[pdf:E14]（PDF 物理页 10，Appendix）这个渐近阶次说明差异会随步长快速缩小，但它本身没有给出误差常数，也不能单独保证任意刚性工况都“可忽略”。
-
-## § 7 — 实验设计与结论
-
-**问题一：算法能否进入 250 ns 的实时预算？** 作者把 48 个节点、73 条支路的整站矩阵，从一个 \(73\times73\) 问题拆成一个 \(13\times13\) 整流器矩阵和五个 \(12\times12\) 充电器矩阵并行求解；pipeline 还把 multiply-accumulate 的执行时间缩短近一半。[pdf:E11]（PDF 物理页 8，Section 4.2）整流器是最慢子系统，最大 latency 为 38 个 160 MHz clock，即 237.5 ns；Table 3 对同一整流器给出的传统 EMTP latency 为 118 ticks（737.5 ns）。作者另称整站使用传统 EMTP 时执行时间超过 2 μs，而 C-EMTP 实现了 250 ns 固定步长。[pdf:E11]（PDF 物理页 8，Section 5.1）[pdf:E13]（PDF 物理页 9，Table 3）答案是在这套拓扑和硬件上满足了预算，但“新增充电器不增加 latency”只在新增子系统规模不超过现有最慢子系统且 FPGA 资源仍足够时成立。
-
-**问题二：并行解耦后的波形是否保留预期动态？** 即插即用场景中，充电器 4、5 在 2 s 分别以 4 kW、5 kW 接入；充电器 1 在 3 s 从 8 kW 改为 3 kW；4 s 时充电器 3、5 退出。作者把实时平台的交流电流、直流母线和功率跟踪波形与 PSCAD/EMTDC 离线结果并排展示，报告各充电器跟踪功率指令，扰动后母线恢复。[pdf:E11]（PDF 物理页 8，Section 5.2）[pdf:E12]（PDF 物理页 9，Fig. 8(a1)–(b3)）答案是视觉趋势相符；论文没有报告 RMS error、峰值误差或相位误差，因此不能把“good consistency”外推成经过量化容差证明的数值等价。
-
-**问题三：故障暂态能否被重现？** 作者在 2.0 s 施加 AC 母线单相接地故障，0.1 s 后切除，并把实时波形与 PSCAD 结果比较。论文直接陈述故障期间 AC 侧不对称、DC bus 明显波动，而 DAB 隔离使充电侧电压只受轻微影响；故障清除后直流母线回到额定值，充电器恢复正常。[pdf:E12]（PDF 物理页 9，Fig. 8(c1)–(d3)）[pdf:E13]（PDF 物理页 9，Section 5.3）这验证了平台能产生一类故障暂态，但不是保护装置 HIL、极端故障包络或稳定性保证。
-
-**问题四：一块 FPGA 是否装得下？** XC7K410T 的报告占用为 315,555 FF（62.1%）、208,527 LUT（82.0%）、91 RAM（11.4%）和 1,078 DSP48（70.0%）。[pdf:E13]（PDF 物理页 9，Table 2）答案是五充电器案例装得下，但 LUT 已到 82.0%，所以论文的时间可扩展性并不等于无条件的容量可扩展性。
-
-## § 8 — Take-aways
-
-**5 句话：**
-
-1. 论文把传统 nodal EMTP 的串行中间步骤代数消元为两条并行的 \(K/J\) matrix-vector mapping。
-2. 开关的等效导纳保持不变，仅由 \(\alpha,\beta\) 更新状态，使 FPGA 不必在每次换相时重建网络矩阵。
-3. 沿直流电容解耦后，一个大矩阵变成中心整流器和五个 DAB 子系统的小矩阵并行计算。
-4. CPU 以 100 μs 更新控制，FPGA 以 250 ns 推进电路，实测最慢 C-EMTP 子系统为 38 ticks（237.5 ns）。[pdf:E13]（PDF 物理页 9，Table 3）
-5. PSCAD 对照支持波形趋势一致，但缺少定量误差指标，且 82.0% LUT 占用限制了“继续加充电器”的外推。[pdf:E12]（PDF 物理页 9，Fig. 8）[pdf:E13]（PDF 物理页 9，Table 2）
-
-**3 句话：** C-EMTP 的价值在于把 EMT 数学重排成 FPGA 友好的并行数据流，而不是改变被仿真的电路物理。电容接口解耦让多充电器在时间上可并行扩展，但它把准确性压力集中到了接口近似和 fixed-point 数值实现。论文证明了一个五充电器原型能实时运行并复现定性波形，尚未给出严格的误差预算或更大规模容量边界。
-
-**1 句话：** 这是一套以“预计算矩阵 + 电容分区 + pipeline/fixed-point”为核心、用可控近似换取 250 ns 单 FPGA 实时步长的工程实现。
-
-## § 9 — 最脆弱的假设
-
-最脆弱的假设是：**把共享直流电容作为显式一步接口后，接口误差在所有目标暂态中都足够小，不会改变待验证控制器看到的系统动态。** 这是失败代价最大的假设，因为矩阵分区、充电器并行和“数量增加而 latency 不增加”都依赖这个边界；若接口电压相位或幅值在强扰动下偏离整体隐式解，即使 FPGA 准时完成每一步，HIL 结果也可能在物理上失真。
-
-论文给出的支持包括：Appendix 推导两种接口电压的单步差为 \(O(\Delta t^3)\)，两种方法都保持一阶全局精度；五充电器的即插即用和单相接地故障波形也与 PSCAD 呈现定性一致。[pdf:E14]（PDF 物理页 10，Appendix）[pdf:E12]（PDF 物理页 9，Fig. 8）缺失的证据是误差常数、频域或稳定性界、fixed-point 量化误差、接口电容/线路刚度扫参，以及同时发生多充电器换相和故障时的最坏误差。因此，“250 ns 足够小”在本文中是经示例支持的工程判断，不是对任意充电站参数的证明。
-
-## § 10 — 最小复现实验
-
-一周内最值得复现的是“紧凑计算图能在 250 ns 内完成，同时解耦结果没有越过预先规定的误差容差”。不必先复刻整套 HMI，可按下面做。
-
-1. 用 Table 1 的参数建立一个两电平整流器和一台 DAB，再扩到五台 DAB；保存同一组 PWM 序列和 2 s、3 s、4 s 的功率事件作为所有 solver 的共同输入。[pdf:E03]（PDF 物理页 2，Table 1）[pdf:E11]（PDF 物理页 8，Section 5.2）
-2. 实现三个可逐步对齐的版本：double-precision 整体 backward-Euler nodal reference、double-precision 分区 C-EMTP、论文所报 `<±,25,12>` fixed-point C-EMTP。每一步记录直流母线电压、DAB 输入电流、输出功率和接口残差。
-3. 在 FPGA 或带 cycle-accurate 报告的综合流程中复现 \(K/J\) 并行路径、历史源逻辑和 pipeline，测量最坏 step latency、DSP/LUT 占用与 overflow/saturation 次数；论文目标是 160 MHz 下不超过 40 cycles。[pdf:E10]（PDF 物理页 7，Fig. 7）[pdf:E11]（PDF 物理页 8，Section 5.1）
-4. 在运行前由复现者明确判据，例如：全部工况无 overflow，最坏 latency \(\leq250\) ns，且分区 fixed-point 结果相对整体 double reference 的母线 RMS relative error 与事件后 peak deviation 均不超过预先锁定的 1%。这个 1% 是复现实验判据，不是论文报告值。
-
-若时间和误差同时通过，核心工程 claim 得到支持；若任何工况超过 250 ns、量化溢出，或接口误差超过预注册阈值，即构成反驳。这样得到的是可证伪结果，而不是仅凭两张波形“看起来相同”。
-
-## § 11 — 最强反例设计
-
-最强反例应专门攻击电容接口的一步显式耦合，而不是笼统增加噪声。保持相同 PWM、相同 fixed-point 和相同 250 ns 步长，只改变接口物理强度：扫小 \(C_{\mathrm{dc}}\)、低阻抗 DC bus、多个 DAB 的载波同相，以及充电器同时满功率阶跃；在最强耦合点再叠加论文中的 AC 单相接地故障。每个工况都与不解耦的整体 backward-Euler reference 比较接口电压、能量平衡、峰值电流和故障清除后的稳定性。
-
-这个设计有明确的替代解释：如果误差随充电器数量、载波同步或接口电容减小而系统性增大，那么论文中波形一致可能主要来自所选参数和异步事件较温和，而不是解耦机制普遍无害。Eq. (15) 的当前时刻电流显式推进和 Appendix 的 \(O(\Delta t^3)\) 差异提供了攻击靶点，但没有给出误差常数或稳定性边界。[pdf:E07]（PDF 物理页 5，Eq. (15)）[pdf:E14]（PDF 物理页 10，Appendix）只要整体 reference 保持稳定而 C-EMTP 出现不可接受的幅相误差、非物理能量增长或控制误判，就足以推翻“该解耦在目标类系统中可忽略”的强版本。
-
-## § 12 — Follow-up Research Idea
-
-在 EMT/FPGA 实时仿真领域，高影响工作通常同时要求更小而确定的实时步长、可量化的电磁暂态准确性、可扩展硬件映射、资源/时序闭合，以及真实控制器或代表性故障下的工程验证。仅把应用从 EV 站换成另一种变流器，或再增加一个 pipeline 模块，通常不足以改变研究问题。
-
-**候选想法：把固定电容解耦改写为“带在线误差契约的实时域分解”。** 未满足的需求是：当前方法能报告每步准时，却不能在运行时说明接口近似是否仍在可信误差内。新的研究目标不再是预先假定接口误差可忽略，而是让每个 FPGA 子域同时输出端口功率残差和局部截断误差估计；调度器据此选择保持 250 ns 并行推进、对高风险接口执行一次局部校正，或暂时把相邻子域合并。可借鉴的相邻工具包括 waveform relaxation、domain decomposition 的接口残差，以及 passivity/energy balance 约束，但如何在固定 FPGA latency 内实现仍需证明。
-
-它可能产生本领域认可的价值，因为它把“时间可扩展”与“准确性可证明”连接起来：新增充电器不仅不拉长常态步长，还必须携带可检查的误差证据。第一个证伪实验就是第 11 节的强耦合扫参：若在线残差不能在误差越界前可靠预警，或局部校正使最坏 latency 超过实时 deadline，这个方向就失败。它与本文的实质区别是改变验收目标——从固定接口、事后看 PSCAD 波形，转为运行中维持明确的误差与 deadline 双重契约。由于本卡没有对 2020 年后的相关工作做系统检索，这只是由本文证据约束出的候选研究方向，不声称 novelty。
+| PDF 页 | 章节与核心图表/公式 | 页面核心事实 | 何时回查 |
+|---|---|---|---|
+| [pdf:p1] | 首页、Abstract、Sec. 1 | 题名、作者、SJTU 单位、DOI；摘要（250 ns / 100 μs、1 整流器 + 5 DAB）与背景 | 核对元数据与引文口径 |
+| [pdf:p2] | Sec. 1、Sec. 2、Table 1 | 贡献综述；PXIe-8135 与 XC7K410T 规格（含 28,620 block RAMs 原文）；Table 1 电路参数 | 复核电路参数与 FPGA 总资源 |
+| [pdf:p3] | Fig. 1、Fig. 2、Sec. 2–3.1 | Fig. 1 主电路与 $dq$/移相控制框图（含 $R_0$）；Fig. 2 平台框图（7975r FPGA + LabVIEW）；PXIe 8 GB/s | 核对控制拓扑与硬件连接细节 |
+| [pdf:p4] | Sec. 3.1、Eq. (1)–(12)、Fig. 3 | $\mathbf{M}_{\text{NAM}}$、后向欧拉与定导纳 ADC（Fig. 3）、Eq. (7)–(12) 推导（含符号/维度笔误） | 核对 C-EMTP 矩阵推导 |
+| [pdf:p5] | Sec. 3.1–3.2、Eq. (13)–(15)、Fig. 4、Sec. 4.1 | 紧凑式 Eq. (13)–(14)；直流电容解耦等效电路（Fig. 4、Eq. (15)）与扩展性说明 | 核对历史电流递推与解耦接口 |
+| [pdf:p6] | Fig. 5、Sec. 4.1–4.2 | Fig. 5 整站仿真环路（含 $\mathbf{P}\&\mathbf{Q}$ 初始化）；异步 FIFO 通信；`<±,25,12>` 定点与双 DSP 占用 | 核对数据流、定点位宽与矩阵命名 |
+| [pdf:p7] | Fig. 6、Sec. 4.2、Fig. 7 | Fig. 6 异步协同与 Compact Pipeline 演进；Fig. 7 三阶段 FPGA 架构（BRAM、DSP、Logic Block） | 核对流水线排程与硬件分工 |
+| [pdf:p8] | Sec. 4.2、Sec. 5.1–5.2 | 48 节点/73 支路拆分；38 ticks 关键路径；传统 EMTP 1 μs/超 2 μs 口径；即插即用工况 | 核对规模拆分与工况设定 |
+| [pdf:p9] | Fig. 8、Sec. 5.3、Sec. 6、Table 2–3 | Fig. 8 12 幅实测（Tek 示波器/上位机）与 PSCAD 对照波形；Table 2 资源表；Table 3 延迟表 | 核对波形屏显、资源与延迟实测 |
+| [pdf:p10] | Sec. 6、Sec. 7 Appendix、作者/基金 | 结论（提速 >65%）；Appendix 解耦截断误差推导（$T_e, T'_e$）；作者简介与基金信息 | 核对误差推导原文与出版日期 |
+| [pdf:p11] | References [2]–[22] | 完整参考文献（含同组 ADC/微网 FPGA 仿真 [7,13,14,20] 及 Dinavahi/Matar/Dufour 经典文献） | 追溯 C-EMTP 与 ADC 引文谱系 |
