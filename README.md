@@ -324,7 +324,7 @@
 | 2022 | `UV322KHI` | [Wide Voltage Input Full Bridge(FB)/Half Bridge(HB) Morphing-Based LLC DC–DC Converter Using Numerical Optimal Trajectory Control](papers/UV322KHI-sha-2022-wide-voltage-input-full-bridge-fb-half-bridge-hb-morphing-based-llc-dc-dc.md) | 10.1109/TIE.2022.3177810 |
 | 2022 | `JLRJ4EJB` | [半隐式延迟解耦电磁暂态并行仿真方法（一）：原理及交流分网与并行](papers/JLRJ4EJB-yao-shu-jun-ban-yin-shi-yan-chi-jie-ou-dian-ci-zan-tai-bing-xing-fang-zhen-fang-fa-yi-yuan-li-ji-jiao-liu-fen-wang-yu-bing-xing2022.md) | — |
 | 2022 | `J6TWXZQG` | [数据中心交流与直流配电：把效率、停电和故障损伤放进同一本账](papers/J6TWXZQG-2022-techno-economical-assessment-of-ac-and-dc-power-distribution-architectures-for-data-centers.md) | — |
-| 2022 | `RUEIE6M9` | [电力电子设备及含电力电子设备电力系统实时仿真研究综述](papers/RUEIE6M9-xu-jin-dian-li-dian-zi-she-bei-ji-han-dian-li-dian-zi-she-bei-dian-li-xi-tong-shi-shi-fang-zhen-yan-jiu-zong-shu2022.md) | — |
+| 2022 | `RUEIE6M9` | [电力电子设备及含电力电子设备电力系统实时仿真研究综述](papers/RUEIE6M9-xu-jin-dian-li-dian-zi-she-bei-ji-han-dian-li-dian-zi-she-bei-dian-li-xi-tong-shi-shi-fang-zhen-yan-jiu-zong-shu2022.md) | 10.7500/AEPS20210531007 |
 | 2022 | `6ZEYBA3W` | [直驱风力发电单元的电磁暂态半隐式延迟解耦与仿真方法](papers/6ZEYBA3W-yao-shu-jun-zhi-qu-feng-li-fa-dian-dan-yuan-de-dian-ci-zan-tai-ban-yin-shi-yan-chi-jie-ou-yu-fang-zhen-fang-fa2022.md) | — |
 | 2021 | `8BIZE27F` | [A Direct Mapped Method for Accurate Modeling and Real-Time Simulation of High Switching Frequency Resonant Converters](papers/8BIZE27F-chalangar-direct-mapped-method2021.md) | — |
 | 2021 | `X94X5Q8F` | [A Low Latency Parallel Bus Interface for High-Speed multi-FPGA RT-Simulations](papers/X94X5Q8F-difronzo-2021-low-latency-parallel-bus-multi-fpga.md) | 10.1109/ESTS49166.2021.9512344 |
