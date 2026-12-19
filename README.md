@@ -94,7 +94,7 @@
 | 2026 | `B69MR5JC` | [基于大语言模型的电力系统仿真模型自动化生成方法](papers/B69MR5JC-2026-llm-power-sim-model-auto-generation.md) | 10.7500/aeps20250828010 |
 | 2026 | `WKJTCPJV` | [新型电力系统仿真智能技术综述](papers/WKJTCPJV-2026-power-system-sim-ai-survey.md) | 10.16543/j.2095-641x.electric.power.ict.2026.10.01 |
 | 2026 | `LB9MCCJ7` | [电力系统仿真分析智能体系统构建技术研究](papers/LB9MCCJ7-2026-power-sim-analysis-agent-system.md) | 10.13335/j.1000-3673.pst.2026.0498 |
-| 2025 | `YV7C8DG7` | [A Bridge-Arm-Module-Based Fixed-Admittance ADC Model for Converters in EMT Simulation — 中文深度精读](papers/YV7C8DG7-cao-bridge-arm-module-based-fixed-admittance-adc2025.md) | — |
+| 2025 | `YV7C8DG7` | [A Bridge-Arm-Module-Based Fixed-Admittance ADC Model for Converters in EMT Simulation](papers/YV7C8DG7-cao-bridge-arm-module-based-fixed-admittance-adc2025.md) | 10.1109/TPWRD.2025.3608898 |
 | 2025 | `Z6PB3WNQ` | [A Delay-Free Decoupling Method for FPGA-Based Real-Time Simulation of Power Electronic Systems](papers/Z6PB3WNQ-yang-2024-delay-free-decoupling.md) | 10.1109/JESTIE.2024.3481270 |
 | 2025 | `QQSHW2CW` | [A Fine-Grained Decoupling Method for High-Efficiency Electromagnetic Transient Simulation of Power Electronic Transformers](papers/QQSHW2CW-liaozou-2025-fine-grained-decoupling-pet.md) | — |
 | 2025 | `9Y7KA9KJ` | [A General Interface-Free Delayed Real-Time Simulation Method with A-Stability for Power Electronic Converters](papers/9Y7KA9KJ-xu-2025-interface-free-delayed-rt-sim.md) | — |
