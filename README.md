@@ -223,7 +223,7 @@
 | 2024 | `2QGPH7ZW` | [Transient Stability Analysis of Renewable Power Generations via VSC-HVDC](papers/2QGPH7ZW-zhou-2024-transient-stability-analysis-renewable-power-generations-via-vsc.md) | 10.1109/TIE.2024.3476958 |
 | 2024 | `EKMVSPPZ` | [基于FPGA的新能源低压直流配电系统暂态实时仿真研究](papers/EKMVSPPZ-2024-fpga-lvdc-distribution-realtime-sim.md) | 10.19595/j.cnki.1000-6753.tces.231035 |
 | 2024 | `6QX5VA5Z` | [多速率EMT精度量化：把采样接口造成的频率串扰算进网络误差](papers/6QX5VA5Z-2024-accuracy-quantification-of-multi-rate-electromagnetic-transients-simulation.md) | 10.1109/TPWRD.2023.3348467 |
-| 2024 | `VNMA2TC9` | [电力电子换流器无延时解耦并行仿真模型](papers/VNMA2TC9-xu-ming-wang-dian-li-dian-zi-huan-liu-qi-wu-yan-shi-jie-ou-bing-xing-fang-zhen-mo-xing2024.md) | — |
+| 2024 | `VNMA2TC9` | [电力电子换流器无延时解耦并行仿真模型](papers/VNMA2TC9-xu-ming-wang-dian-li-dian-zi-huan-liu-qi-wu-yan-shi-jie-ou-bing-xing-fang-zhen-mo-xing2024.md) | 10.3969/j.issn.1001-0505.2024.05.028 |
 | 2023 | `B5UM632K` | [A Dual-Active Bridge Converter With a Wide Output Voltage Range (200–1000 V) for Ultrafast DC-Connected EV Charging Stations](papers/B5UM632K-zayed-2023-dual-active-bridge-converter-wide-output-voltage-range.md) | — |
 | 2023 | `RJNWWZWE` | [A Novel Decoupled EMT Approach and Parallel Simulation Framework for Modularized Solid-State Transformers](papers/RJNWWZWE-feng-novel-decoupled-emt2023.md) | — |
 | 2023 | `44RJP3FJ` | [A Survey of Power System State Estimation Using Multiple Data Sources: PMUs, SCADA, AMI, and Beyond](papers/44RJP3FJ-cheng-2023-survey-power-system-state-estimation-multiple-data-sources.md) | 10.1109/TSG.2023.3286401 |
