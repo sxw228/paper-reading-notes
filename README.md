@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（498）
+## 全部精读卡（499）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -56,6 +56,7 @@
 | 2026 | `I725DDEW` | [FPGA-Based Real-Time Simulation and Hardware Configuration for Large-Scale Renewable Power Plants](papers/I725DDEW-lian-2026-fpga-real-time-simulation-hardware-configuration-large-scale-renewable-plants.md) | 10.1088/1742-6596/3229/1/012040 |
 | 2026 | `2MFNNB7H` | [FPGA-Based Real-Time Simulation of Microgrids with a State-Space Splitting Approach](papers/2MFNNB7H-fu-2026-state-space-splitting-microgrids.md) | 10.1109/PESGM58988.2026.11733891 |
 | 2026 | `9IPVT8IZ` | [FPGA-based simulation of grid-tied converters using frequency-dependent network equivalent](papers/9IPVT8IZ-hajizadeh-2026-fdne-fpga.md) | 10.1016/j.epsr.2025.112400 |
+| 2026 | `XVWBC9SS` | [Generating RSCAD FX Models for Real-Time EMT-Simulation using Component Graphs and PyAPI-RTS](papers/XVWBC9SS-schmurr-2026-rscad-fx-component-graphs-pyapi-rts.md) | 10.1109/OSMSES69376.2026.11457225 |
 | 2026 | `LR3WF8B7` | [Grid-Mind: An LLM-Orchestrated Multi-Fidelity Agent for Automated Connection Impact Assessment](papers/LR3WF8B7-shamseldein-2026-grid-mind-multifidelity-agent.md) | 10.48550/arxiv.2602.20683 |
 | 2026 | `6XCRL832` | [Grid-Orch: An LLM-Powered Orchestrator for Distribution Grid Simulation and Analytics](papers/6XCRL832-liu-2026-grid-orch-distribution-simulation.md) | 10.1109/oajpe.2026.3721083 |
 | 2026 | `AUH78FB2` | [Harmonic-Preserved Average-Value Model for Converters in Electromagnetic Transient Simulation](papers/AUH78FB2-cao-2026-harmonic-preserved-avm.md) | 10.1109/TPWRD.2025.3645046 |
