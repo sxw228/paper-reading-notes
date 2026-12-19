@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（478）
+## 全部精读卡（479）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -85,6 +85,7 @@
 | 2026 | `FAATZDWW` | [Your Simulation Runs but Solves the Wrong Physics: PDE-Grounded Intent Verification for LLM-Generated Multiphysics Simulation Code](papers/FAATZDWW-song-2026-wrong-physics-intent-verification.md) | — |
 | 2026 | `RUA77GAI` | [从日月负荷到800 V直流母线：SST数据中心时序运行仿真精读](papers/RUA77GAI-2026-sequential-operating-simulation-of-solid-state-transformer-driven-next-generation-800-vdc-data.md) | — |
 | 2026 | `SX3SWVWT` | [从电网到芯片：下一代AI数据中心供电架构的三次迁移](papers/SX3SWVWT-2026-toward-next-generation-ai-data-centers-power-delivery-architecture-shifts-emerging-technologies.md) | 10.48550/arxiv.2606.25095 |
+| 2026 | `WKJTCPJV` | [新型电力系统仿真智能技术综述](papers/WKJTCPJV-2026-power-system-sim-ai-survey.md) | 10.16543/j.2095-641x.electric.power.ict.2026.10.01 |
 | 2025 | `YV7C8DG7` | [A Bridge-Arm-Module-Based Fixed-Admittance ADC Model for Converters in EMT Simulation — 中文深度精读](papers/YV7C8DG7-cao-bridge-arm-module-based-fixed-admittance-adc2025.md) | — |
 | 2025 | `Z6PB3WNQ` | [A Delay-Free Decoupling Method for FPGA-Based Real-Time Simulation of Power Electronic Systems](papers/Z6PB3WNQ-yang-2024-delay-free-decoupling.md) | 10.1109/JESTIE.2024.3481270 |
 | 2025 | `QQSHW2CW` | [A Fine-Grained Decoupling Method for High-Efficiency Electromagnetic Transient Simulation of Power Electronic Transformers](papers/QQSHW2CW-liaozou-2025-fine-grained-decoupling-pet.md) | — |
