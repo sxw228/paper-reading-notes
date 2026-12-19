@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（497）
+## 全部精读卡（498）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -52,6 +52,7 @@
 | 2026 | `DB48HZNK` | [Electromagnetic Transient Equivalent Modeling and Real-Time Simulation Method for Bidirectional DC/DC Converters](papers/DB48HZNK-xu-2025-bdc-constant-admittance.md) | 10.1109/TIA.2025.3574123 |
 | 2026 | `TVAXKMEX` | [Enhancing Power Grid Model Generation With Large Language Models via Progressive Fine-Tuning](papers/TVAXKMEX-deng-2026-power-grid-progressive-finetuning.md) | 10.1109/TPWRS.2026.3723876 |
 | 2026 | `XTXDGFTC` | [Fine-Grained Optimal Allocation of Wind Farm Decoupled Models for CPU-GPU Parallel EMT Simulation](papers/XTXDGFTC-liu-2026-fine-grained-allocation-wind-farm-cpu-gpu-emt.md) | 10.1109/TEC.2026.3669438 |
+| 2026 | `D5QIAP9D` | [FPGA-based multi-precision floating-point solver for real-time simulation using improved compact nodal method](papers/D5QIAP9D-gan-2026-multi-precision-fp-fpga-solver.md) | 10.1016/j.epsr.2025.112570 |
 | 2026 | `I725DDEW` | [FPGA-Based Real-Time Simulation and Hardware Configuration for Large-Scale Renewable Power Plants](papers/I725DDEW-lian-2026-fpga-real-time-simulation-hardware-configuration-large-scale-renewable-plants.md) | 10.1088/1742-6596/3229/1/012040 |
 | 2026 | `2MFNNB7H` | [FPGA-Based Real-Time Simulation of Microgrids with a State-Space Splitting Approach](papers/2MFNNB7H-fu-2026-state-space-splitting-microgrids.md) | 10.1109/PESGM58988.2026.11733891 |
 | 2026 | `9IPVT8IZ` | [FPGA-based simulation of grid-tied converters using frequency-dependent network equivalent](papers/9IPVT8IZ-hajizadeh-2026-fdne-fpga.md) | 10.1016/j.epsr.2025.112400 |
