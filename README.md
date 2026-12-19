@@ -398,7 +398,7 @@
 | 2019 | `TDASIRP2` | [Multi-FPGA Solution for Large Power Systems and Microgrids Real Time Simulation](papers/TDASIRP2-yamane-2019-multi-fpga-solution-large-power-systems.md) | 10.1109/CPERE45374.2019.8980066 |
 | 2019 | `HPZ9E4SV` | [Multi-Rate Mixed-Solver for Real-Time Nonlinear Electromagnetic Transient Emulation of AC/DC Networks on FPGA-MPSoC Architecture](papers/HPZ9E4SV-duan-2019-multirate-mixed-solver-fpga-mpsoc.md) | 10.1109/JPETS.2019.2933250 |
 | 2019 | `3PPP5QMG` | [PHIL多速率分区接口：用靠近硬件的快速数字网络扩大可观测动态带宽](papers/3PPP5QMG-2019-multirate-partitioning-interface-for-enhanced-stability-of-power-hardware-in-the-loop-real-time.md) | 10.1109/TIE.2018.2826482 |
-| 2019 | `MVM9WQ5V` | [Real-Time Multi-FPGA Simulation of Energy Conversion Systems](papers/MVM9WQ5V-milton-2019-lb-lmc-multi-fpga.md) | — |
+| 2019 | `MVM9WQ5V` | [Real-Time Multi-FPGA Simulation of Energy Conversion Systems](papers/MVM9WQ5V-milton-2019-lb-lmc-multi-fpga.md) | 10.1109/TEC.2019.2938811 |
 | 2019 | `DESMS3TW` | [Real-time simulation of large-scale HTS systems: multi-scale and homogeneous models using the T–A formulation](papers/DESMS3TW-berrospe-juarez-realtime-simulation-largescale2019a.md) | 10.1088/1361-6668/ab0d66 |
 | 2019 | `5M9U5576` | [Small Time-Step FPGA-Based Real-Time Simulation of Power Systems Including Multiple Converters](papers/5M9U5576-mirzahosseini-2019-small-timestep-fpga-converters.md) | 10.1109/TPWRD.2019.2933610 |
 | 2019 | `DTD3ZZTF` | [Variable Time-Stepping Modular Multilevel Converter Model for Fast and Parallel Transient Simulation of Multiterminal DC Grid](papers/DTD3ZZTF-lin-variable-time-stepping-modular2019a.md) | 10.1109/TIE.2018.2880671 |
