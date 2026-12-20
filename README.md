@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（505）
+## 全部精读卡（506）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -149,6 +149,7 @@
 | 2025 | `92D8V2EG` | [Integration of EV Fast Charging Station into a DC-Based Microgrid](papers/92D8V2EG-dicorato-2025-ev-fast-charging.md) | — |
 | 2025 | `B2VFUNGH` | [Isolated Three-Phase Soft-Switching DC-DC Converter With Reduced Voltage Stress on Rectifier Diodes for Off-Board Chargers](papers/B2VFUNGH-oliveira-2025-isolated-three-phase-soft-switching-dc.md) | 10.1109/TPEL.2025.3544514 |
 | 2025 | `VSGHRUZC` | [Latent-Feature-Informed Neural ODE Modeling for Lightweight Stability Evaluation of Black-Box Grid-Tied Inverters](papers/VSGHRUZC-zheng-2025-latent-feature-informed-neural-ode-modeling.md) | — |
+| 2025 | `CPKUCC9Y` | [LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models](papers/CPKUCC9Y-shojaee-2025-llm-srbench.md) | 10.48550/arxiv.2504.10415 |
 | 2025 | `G7H6ERBD` | [Long-Horizon FCS-MPC Trained 1-D Convolution Neural Networks for FPGA-Based Power-Electronic Converter Control With a Si/SiC Hybrid Converter Case Study](papers/G7H6ERBD-li-2025-long-horizon-fcs-mpc.md) | — |
 | 2025 | `WCL8I4BR` | [Low-Dimensional Equivalent Models and Multithreading-Based Parallel EMT Simulation Method for Multi-Converter Systems](papers/WCL8I4BR-xu-2025-low-dimensional-parallel-emt.md) | — |
 | 2025 | `R3XRNTVJ` | [Low-Voltage DC Fault Isolation Method Based on Solid-State Transformer Current Limiting and Circuit Breaker Characteristics](papers/R3XRNTVJ-2025-low-voltage-dc-fault-isolation-method-based-on-solid-state-transformer-current-limiting-and-cir.md) | 10.1109/WSES66254.2025.11342212 |
