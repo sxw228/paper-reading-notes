@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（502）
+## 全部精读卡（503）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -87,6 +87,7 @@
 | 2026 | `EGRMFTSA` | [Recursive Self-Improvement LLM Agents for Inverter Dynamic Model Identification](papers/EGRMFTSA-feng-2026-rsi-llm-inverter.md) | 10.48550/arxiv.2609.14260 |
 | 2026 | `PZMEFVMK` | [Short-Circuit Analysis of Solid-State Transformer-Based DC Distribution in Data Center](papers/PZMEFVMK-2026-short-circuit-analysis-of-solid-state-transformer-based-dc-distribution-in-data-center.md) | 10.1109/APEC51134.2026.11516866 |
 | 2026 | `T3WUGDD2` | [SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation](papers/T3WUGDD2-zhang-2026-simuverity-simulink-benchmark.md) | 10.48550/arXiv.2610.02304 |
+| 2026 | `95HWVNZV` | [SNAC-Pack 2.0: Scaled-Out Surrogate Neural Architecture Codesign](papers/95HWVNZV-weitz-2026-snac-pack2-codesign.md) | 10.48550/arxiv.2605.16138 |
 | 2026 | `4H5DQD2H` | [System-Level Modeling of Single-Phase Solid-State Transformers for High-Speed, Resource-Efficient FPGA-Based Real-Time Simulation](papers/4H5DQD2H-woo-2026-single-phase-sst-fpga-modeling.md) | — |
 | 2026 | `W94NXISW` | [Training a Reasoning Large Language Model for Improving Power Flow Convergence](papers/W94NXISW-yan-2026-reasoning-llm-power-flow-convergence.md) | 10.1109/TPWRS.2026.3702687 |
 | 2026 | `8FTP4VR2` | [Verification and Validation of Physics-Informed Surrogate Component Models for Dynamic Power-System Simulation](papers/8FTP4VR2-ellinas-2026-vv-pinn-surrogate-power-sim.md) | 10.48550/arXiv.2603.17836 |
