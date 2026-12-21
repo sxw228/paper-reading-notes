@@ -258,6 +258,7 @@
 | 2023 | `KMA5XUKW` | [Impedance Reshaping Method of DFIG System Based on Compensating Rotor Current Dynamic to Eliminate PLL Influence](papers/KMA5XUKW-xiong-2023-impedance-reshaping-method-dfig-system-compensating-rotor-current.md) | 10.1109/TPEL.2023.3346042 |
 | 2023 | `Q5W4UKM2` | [Improved Interpolation Algorithm Accounting for Multiple Switching Actions and Reinitialization](papers/Q5W4UKM2-cao-improved-interpolation-algorithm2023.md) | — |
 | 2023 | `ZFMDNBXF` | [Manticore：用 Static Bulk-Synchronous Parallelism 加速 RTL 仿真](papers/ZFMDNBXF-emami-2023-manticore-static-bsp.md) | — |
+| 2023 | `P7CRNXAX` | [Massively Parallel Modeling of Battery Energy Storage Systems for AC/DC Grid High-Performance Transient Simulation](papers/P7CRNXAX-lin-2022-massively-parallel-modeling-of-battery-energy-storage-systems-for-ac-dc-grid.md) | 10.1109/tpwrs.2022.3196286 |
 | 2023 | `TSXICTYN` | [MSDF-SGD：面向任意精度训练的最高有效位优先随机梯度下降](papers/TSXICTYN-song-msdfsgdmost-significant-digit-first2023.md) | — |
 | 2023 | `IIZI5QDP` | [On Model Order Reduction and Exponential Integrator for Transient Circuit Simulation](papers/IIZI5QDP-wang-2023-model-order-reduction-exponential-integrator-transient-circuit-simulation.md) | — |
 | 2023 | `3T22B4ZQ` | [Oversampling Techniques to Improve the Accuracy of Hardware-in-the-Loop Switching Models](papers/3T22B4ZQ-yushkova-oversampling-techniques-improve2023.md) | 10.1109/TPEL.2023.3243702 |
@@ -316,7 +317,6 @@
 | 2022 | `QKH3U798` | [In-Depth Design and Multiobjective Optimization of an Integrated Transformer for Five-Phase LLC Resonant Converters](papers/QKH3U798-wang-2022-in-depth-design-and-multiobjective-optimization-of-an-integrated-transformer.md) | 10.1109/TPEL.2022.3187465 |
 | 2022 | `W6P6QMUV` | [Intelligent EV Charging for Urban Prosumer Communities: An Auction and Multi-Agent Deep Reinforcement Learning Approach](papers/W6P6QMUV-zou-2022-intelligent-ev-charging-for-urban-prosumer-communities-an-auction-and-multi.md) | 10.1109/TNSM.2022.3160210 |
 | 2022 | `88NW8NQG` | [Machine Learning Based Modeling for Real-Time Inferencer-in-the-Loop Hardware Emulation of High-Speed Rail Microgrid](papers/88NW8NQG-zhang-machine-learning-based2022.md) | — |
-| 2022 | `P7CRNXAX` | [Massively Parallel Modeling of Battery Energy Storage Systems for AC/DC Grid High-Performance Transient Simulation](papers/P7CRNXAX-lin-2022-massively-parallel-modeling-of-battery-energy-storage-systems-for-ac-dc-grid.md) | 10.1109/TPWRS.2022.3196286 |
 | 2022 | `8SKXZQBK` | [Methods for the Accurate Real-Time Simulation of High-Frequency Power Converters](papers/8SKXZQBK-chalangar-methods-accurate-real-time2022.md) | — |
 | 2022 | `Z9HBTD49` | [Multirate linearly-implicit GARK schemes](papers/Z9HBTD49-gunther-2022-linearly-implicit-gark.md) | 10.1007/s10543-021-00898-5 |
 | 2022 | `DWXFPT5X` | [On Modeling Depths of Power Electronic Circuits for Real-Time Simulation - A Comparative Analysis for Power Systems](papers/DWXFPT5X-carne-modeling-depths-power2022.md) | — |
