@@ -122,6 +122,7 @@
 | 2025 | `QQCDD7ME` | [Automated Translation Validation of a Compiler for Statically Scheduled Accelerators](papers/QQCDD7ME-melchert-2025-translation-validation-static-accelerators.md) | 10.34727/2025/isbn.978-3-85448-084-6_26 |
 | 2025 | `JZPQJSQK` | [CodeV: Empowering LLMs with HDL Generation through Multi-Level Summarization](papers/JZPQJSQK-zhao-2025-codev.md) | 10.1109/TCAD.2025.3604320 |
 | 2025 | `ZT4PN5ZQ` | [Compensation Method, Diakoptics, and MATE](papers/ZT4PN5ZQ-mahseredjian-2025-compensation-method-diakoptics-mate.md) | 10.1109/ACCESS.2025.3589280 |
+| 2025 | `E2XUA9FR` | [Convergence Enhancement for Neural Network Integrated Power System Time Domain Simulation](papers/E2XUA9FR-wang-2024-convergence-enhancement-neural-network-integrated-power-system-time.md) | 10.1109/tpwrs.2024.3421902 |
 | 2025 | `QGBJPJEI` | [CRUSH: A Credit-Based Approach for Functional Unit Sharing in Dynamically Scheduled HLS](papers/QGBJPJEI-crush-dynamic-hls.md) | 10.1145/3669940.3707273 |
 | 2025 | `WIC6Y9WI` | [Data-driven dynamic modeling for inverter-based resources using neural networks](papers/WIC6Y9WI-yang-data-driven-dynamic-modeling2025.md) | 10.1038/s41467-025-66604-z |
 | 2025 | `23XSBNW6` | [Data-Driven Modeling of Modular Multilevel Converters Based on HHT and CNN-LSTM-AM Neural Network](papers/23XSBNW6-data-driven-mmc-hht-cnn-lstm-am.md) | 10.1109/TIE.2024.3433509 |
@@ -210,7 +211,6 @@
 | 2024 | `IF3NEUQM` | [Cascade: An Application Pipelining Toolkit for Coarse-Grained Reconfigurable Arrays](papers/IF3NEUQM-melchert-2024-cascade-cgra-pipelining.md) | — |
 | 2024 | `64FITWZB` | [Circuit Dynamics Prediction via Graph Neural Network & Graph Framework Integration: Three Phase Inverter Case Study](papers/64FITWZB-khamis-agamy-2024-gnn-three-phase-inverter.md) | — |
 | 2024 | `K7VW84V3` | [Circuit Topology Aware GNN-Based Multi-Variable Model for DC-DC Converters Dynamics Prediction in CCM and DCM](papers/K7VW84V3-khamis-agamy-2024-topology-aware-gnn-converter-dynamics.md) | 10.1007/s00521-024-10293-0 |
-| 2024 | `E2XUA9FR` | [Convergence Enhancement for Neural Network Integrated Power System Time Domain Simulation](papers/E2XUA9FR-wang-2024-convergence-enhancement-neural-network-integrated-power-system-time.md) | 10.1109/TPWRS.2024.3421902 |
 | 2024 | `CS6KJKT3` | [Data-Light Physics-Informed Modeling for the Modulation Optimization of a Dual-Active-Bridge Converter](papers/CS6KJKT3-li-2024-data-light-physics-informed-modeling-modulation-optimization-dual.md) | — |
 | 2024 | `T6QUXW9V` | [Deep Learning-Based Equivalent Modelling of Hybrid RES Plant for Efficient, Repetitive Power System Transient Stability Studies](papers/T6QUXW9V-radovanovic-2023-deep-learning-equivalent-modelling-hybrid-res-plant-efficient.md) | 10.1109/TPWRS.2023.3281498 |
 | 2024 | `TU5BENUB` | [Detailed Multi-Domain Modeling and Faster-Than-Real-Time Hardware Emulation of Small Modular Reactor for EMT Studies](papers/TU5BENUB-chen-2024-detailed-multi-domain-modeling-faster-than-real-time.md) | 10.1109/TEC.2024.3375256 |
