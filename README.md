@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（513）
+## 全部精读卡（514）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -211,6 +211,7 @@
 | 2024 | `KSDKQ9U8` | [An Efficient Electromagnetic Transient Modeling Method Based on Unit Division and Parallel Simulation Framework for Large-scale Photovoltaic Power Stations](papers/KSDKQ9U8-xu-efficient-electromagnetic-transient2024.md) | — |
 | 2024 | `6I9KI3B7` | [An Efficient Half-Bridge MMC Model for EMTP-Type Simulation Based on Hybrid Numerical Integration](papers/6I9KI3B7-gao-efficient-half-bridge-mmc2023.md) | 10.1109/TPWRS.2023.3262584 |
 | 2024 | `MV8DDCNF` | [An Impulse Equivalent VSC Model for Large Power Grids Containing Multiple Converters](papers/MV8DDCNF-impulse-equivalent-vsc.md) | 10.1088/1742-6596/2774/1/012037 |
+| 2024 | `XRBQDSWV` | [Automatically optimized component model computation for power system simulation on GPU](papers/XRBQDSWV-mittenbuehler-2024-auto-opt-gpu-sim.md) | 10.1016/j.epsr.2024.110740 |
 | 2024 | `IF3NEUQM` | [Cascade: An Application Pipelining Toolkit for Coarse-Grained Reconfigurable Arrays](papers/IF3NEUQM-melchert-2024-cascade-cgra-pipelining.md) | — |
 | 2024 | `64FITWZB` | [Circuit Dynamics Prediction via Graph Neural Network & Graph Framework Integration: Three Phase Inverter Case Study](papers/64FITWZB-khamis-agamy-2024-gnn-three-phase-inverter.md) | — |
 | 2024 | `K7VW84V3` | [Circuit Topology Aware GNN-Based Multi-Variable Model for DC-DC Converters Dynamics Prediction in CCM and DCM](papers/K7VW84V3-khamis-agamy-2024-topology-aware-gnn-converter-dynamics.md) | 10.1007/s00521-024-10293-0 |
