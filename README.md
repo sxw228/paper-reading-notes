@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（508）
+## 全部精读卡（509）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -362,6 +362,7 @@
 | 2021 | `HMTDNJN5` | [Hybrid Average-Value/Detailed Modeling of Line-Commutated AC–DC Converters With Internal Faults For Electromagnetic Transient Simulations](papers/HMTDNJN5-ebrahimi-hybrid-average-value-detailed2021.md) | — |
 | 2021 | `KM5UI4TW` | [Hyper-optimized tensor network contraction](papers/KM5UI4TW-hyperoptimized-tensor-network-contraction.md) | 10.22331/q-2021-03-15-410 |
 | 2021 | `ED5BJCGQ` | [Pure Tensor Program Rewriting via Access Patterns (Representation Pearl)](papers/ED5BJCGQ-glenside-access-patterns.md) | 10.1145/3460945.3464953 |
+| 2021 | `KNNWTF78` | [Real-Time Electromagnetic Transient Simulation of Multi-Terminal HVDC–AC Grids Based on GPU](papers/KNNWTF78-sun-2021-gpu-mtdc-realtime-emt.md) | 10.1109/tie.2020.3005059 |
 | 2021 | `GWCRGVPI` | [Simulation Credibility Assessment Methodology With FPGA-based Hardware-in-the-Loop Platform：中文精读](papers/GWCRGVPI-dai-2021.md) | — |
 | 2021 | `ZPWPBDZZ` | [The Impact of Time Delays for Power Hardware-in-the-Loop Investigations](papers/ZPWPBDZZ-ihrens-impact-time-delays2021.md) | 10.3390/en14113154 |
 | 2021 | `PVZ8FUEY` | [一种面向实时仿真的两电平 VSC 建模方法](papers/PVZ8FUEY-lin-chang-yi-zhong-mian-xiang-shi-shi-fang-zhen-de-liang-dian-ping-vscjian-mo-fang-fa2021.md) | — |
