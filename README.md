@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（507）
+## 全部精读卡（508）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -372,6 +372,7 @@
 | 2020 | `EZGA894Q` | [A Latency-Insensitive Design Approach to Programmable FPGA-Based Real-Time Simulators](papers/EZGA894Q-montano-2020-latency-insensitive-programmable-fpga-real-time-simulators.md) | 10.3390/electronics9111838 |
 | 2020 | `5U6PBZ3T` | [A Pulse-Source-Pair-Based AC/DC Interactive Simulation Approach for Multiple-VSC Grids](papers/5U6PBZ3T-yu-2020-pulse-source-pair-acdc.md) | 10.1109/TPWRD.2020.2984275 |
 | 2020 | `48BGU93J` | [An Inverter Model Simulating Accurate Harmonics With Low Computational Burden for Electromagnetic Transient Simulations](papers/48BGU93J-horiuchi-inverter-model-simulating2020.md) | — |
+| 2020 | `6VBBGPVG` | [Comprehensive Modeling of Large Photovoltaic Systems for Heterogeneous Parallel Transient Simulation of Integrated AC/DC Grid](papers/6VBBGPVG-lin-2020-large-pv-heterogeneous-gpu-emt.md) | 10.1109/tec.2020.2966729 |
 | 2020 | `X9QJWTZ4` | [Coupled Multirate Infinitesimal GARK Schemes for Stiff Systems with Multiple Time Scales](papers/X9QJWTZ4-roberts-2020-coupled-mri-gark.md) | 10.1137/19M1266952 |
 | 2020 | `NXQT6MI2` | [Definition and Classification of Power System Stability – Revisited & Extended](papers/NXQT6MI2-hatziargyriou-2020-power-system-stability-revisited.md) | 10.1109/TPWRS.2020.3041774 |
 | 2020 | `XTMQVVBV` | [egg: Fast and Extensible Equality Saturation](papers/XTMQVVBV-egg-equality-saturation.md) | 10.1145/3434304 |
