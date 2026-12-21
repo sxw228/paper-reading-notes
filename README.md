@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（510）
+## 全部精读卡（511）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -36,6 +36,7 @@
 | 2026 | `F4EXUU2B` | [A Novel Multi-Rate Simulation Method of Power System Based on State-Space Branch Cutting and Variable Slope Interpolation Interface Algorithm](papers/F4EXUU2B-sheng-2026-multi-rate-branch-cutting.md) | 10.3390/electronics15030624 |
 | 2026 | `JID4F5KH` | [A Numerically Efficient and Accurate Model for Real-Time Simulation of Solid-State Transformer Using Implicit-Explicit Integration Methods](papers/JID4F5KH-2026-a-numerically-efficient-and-accurate-model-for-real-time-simulation-of-solid-state-transformer.md) | 10.1109/TPEL.2025.3650144 |
 | 2026 | `GIU3WMKA` | [A2H-MAS: An Algorithm-to-HLS Multi-Agent System for Automated and Reliable FPGA Implementation](papers/GIU3WMKA-lei-2026-a2h-mas-algorithm-to-hls.md) | 10.1145/3748173.3779557 |
+| 2026 | `F2TZLRLR` | [Accelerating electromagnetic transient simulations using graphical processing units](papers/F2TZLRLR-aluthge-2026-accelerating-emt-gpu.md) | 10.1016/j.epsr.2025.112314 |
 | 2026 | `GD4BIV7G` | [Agentic Chip Design: A Survey of Architectures, Design Methodologies, and Evaluation](papers/GD4BIV7G-xing-2026-agentic-chip-design-survey.md) | — |
 | 2026 | `RFDSJ7GH` | [Agentic HiL: A Multi-Agent LLM Framework for Autonomous Generation of FPGA-based Real-Time Power Electronics Simulators](papers/RFDSJ7GH-sui-2026-agentic-hil-fpga-simulators.md) | — |
 | 2026 | `HKPGGK9D` | [AI-Enhanced and Data-Driven Reduced-Order Modeling for the EMT Simulation of IBR-based Networks](papers/HKPGGK9D-dango-2026-ai-rom-emt-ibr-networks.md) | 10.1109/CCECE68150.2026.11609996 |
