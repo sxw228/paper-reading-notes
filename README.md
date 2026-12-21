@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（516）
+## 全部精读卡（517）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -429,6 +429,7 @@
 | 2018 | `CG5WUJQN` | [An improved control method for unified power quality conditioner with unbalanced load](papers/CG5WUJQN-patel-improved-control-method2018.md) | 10.1016/j.ijepes.2018.02.035 |
 | 2018 | `9PFHAKN7` | [Design and Implementation of Real-Time Mpsoc-FPGA-Based Electromagnetic Transient Emulator of CIGRÉ DC Grid for HIL Application](papers/9PFHAKN7-shen-2018.md) | 10.1109/JPETS.2018.2866589 |
 | 2018 | `75JVEBMG` | [Detailed Device-Level Electrothermal Modeling of the Proactive Hybrid HVDC Breaker for Real-Time Hardware-in-the-Loop Simulation of DC Grids](papers/75JVEBMG-lin-detailed-device-level-electrothermal2018a.md) | 10.1109/TPEL.2017.2685423 |
+| 2018 | `8P8ZWEYH` | [Efficient GPU-Based Electromagnetic Transient Simulation for Power Systems With Thread-Oriented Transformation and Automatic Code Generation](papers/8P8ZWEYH-song-2018-gpu-emt-thread-codegen.md) | 10.1109/access.2018.2833506 |
 | 2018 | `IDUSA32I` | [Extendable multirate real-time simulation of active distribution networks based on field programmable gate arrays](papers/IDUSA32I-wang-extendable-multirate-realtime2018.md) | 10.1016/j.apenergy.2018.07.099 |
 | 2018 | `J635WZ8H` | [Graph-Theoretically Optimal Memory Banking for Stencil-Based Computing Kernels](papers/J635WZ8H-escobedo-2018-graph-theoretically-optimal-memory-banking.md) | 10.1145/3174243.3174251 |
 | 2018 | `GRHHCM8J` | [Hardware in the Loop Real-time Simulation for the Associated Discrete Circuit Modeling Optimization Method of Power Converters](papers/GRHHCM8J-guo-2018-hil-real-time-simulation-adc-modeling-optimization-power-converters.md) | 10.3390/en11113237 |
