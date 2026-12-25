@@ -118,6 +118,7 @@
 | 2025 | `NZTZ9UFK` | [A Network Partitioning Method for Real-Time Simulation of Power System Based on State-Space and Branch Cutting](papers/NZTZ9UFK-2025-network-partitioning-state-space-branch-cutting.md) | 10.1002/cta.4434 |
 | 2025 | `S2N95R33` | [A Real-Time Simulation Model with Constant Admittance Matrix for Multiple Grid-Connected Converters System](papers/S2N95R33-constant-admittance-multi-converter-rts.md) | 10.1109/TPEL.2025.3576605 |
 | 2025 | `X98GS3IY` | [A State Variables Elimination-Based EMTP-Type Constant Admittance Equivalent Modeling Method for Power Electronic Converters](papers/X98GS3IY-xu-state-variables-elimination-based2025.md) | 10.1109/TPWRD.2025.3539334 |
+| 2025 | `GADZUETV` | [A state-variable-preserving method for the efficient modelling of inverter-based resources in parallel EMT simulation](papers/GADZUETV-wang-state-variable-preserving-parallel-emt.md) | 10.1049/gtd2.70013 |
 | 2025 | `C4GXR78J` | [An Accurate SiC MOSFET Transient Modeling Method for the FPGA-Based Real-Time Simulation of Power Electronic Converters](papers/C4GXR78J-2025-sic-mosfet-transient-fpga-modeling.md) | 10.1109/OJPEL.2025.3538881 |
 | 2025 | `69CY3T2T` | [An Equivalent Switching Model for FPGA-Based Real-Time Simulation of SiC MOSFET Transient Behaviors in Power Electronic Converters](papers/69CY3T2T-wang-2025-equivalent-switching-model-fpga-real-time.md) | 10.1109/TPEL.2025.3573128 |
 | 2025 | `HGT3A92C` | [An Extendable High-Voltage Gain Soft-Switching Bidirectional DC–DC Converter With Coupled Inductor](papers/HGT3A92C-yuan-2025-extendable-high-voltage-gain-soft-switching.md) | — |
@@ -551,7 +552,6 @@
 | — | `3CDPDF8K` | [Succinct Structure Representations for Efficient Query Optimization](papers/3CDPDF8K-succinct-query-optimization.md) | — |
 | — | `E87DFKRD` | [Suppression of Chattering in the Real-Time Simulation of the Power Converter](papers/E87DFKRD-liu-suppression-chattering-real-time.md) | — |
 | — | `8T74QJF5` | [Towards Higher Performance and Robust Compilation for CGRA Modulo Scheduling](papers/8T74QJF5-robust-cgra-modulo-scheduling.md) | — |
-| — | `GADZUETV` | [Wang et al. 2025：面向并行 EMT 的 state-variable-preserving 建模](papers/GADZUETV-wang-state-variable-preserving-parallel-emt.md) | 10.1049/gtd2.70013 |
 
 ## 维护
 
