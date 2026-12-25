@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（533）
+## 全部精读卡（534）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -294,6 +294,7 @@
 | 2023 | `6GGQ3HNF` | [Revisiting Power Systems Time-Domain Simulation Methods and Models](papers/6GGQ3HNF-lara-2023-revisiting-power-systems-time-domain-simulation-methods-and-models.md) | 10.1109/TPWRS.2023.3303291 |
 | 2023 | `NIXIUIRE` | [SEER: Super-Optimization Explorer for HLS using E-graph Rewriting with MLIR](papers/NIXIUIRE-seer-egraph-hls.md) | 10.1145/3620665.3640392 |
 | 2023 | `8RWZG7SG` | [Sinusoidal Phase Shift Modulation for V2H Operational Mode in Current-Fed Bidirectional Onboard Charger](papers/8RWZG7SG-kumar-2023-sinusoidal-phase-shift-modulation-for-v2h-operational-mode-in-current-fed.md) | 10.1109/TTE.2023.3298819 |
+| 2023 | `II8SW5CP` | [Sparse solver application for parallel real-time electromagnetic transient simulations](papers/II8SW5CP-bruned-2023-sparse-solver-application-parallel.md) | 10.1016/j.epsr.2023.109585 |
 | 2023 | `CHDX75V7` | [Streaming Task Graph Scheduling for Dataflow Architectures](papers/CHDX75V7-streaming-task-graph-scheduling.md) | 10.1145/3588195.3592999 |
 | 2023 | `ZF6SEKTE` | [Supervisory Control System for a Grid-Connected MVDC Microgrid Based on Z-Source Converters With PV, Battery Storage, Green Hydrogen System and Charging Station of Electric Vehicles](papers/ZF6SEKTE-garcia-trivino-2023-supervisory-control-system-for-a-grid-connected-mvdc-microgrid.md) | — |
 | 2023 | `ITT9T857` | [System Identification–Based Adaptive Real-Time Simulators for Power Electronic Converters—Application to Three-Phase and NPC Inverters](papers/ITT9T857-system-identification-adaptive-erts.md) | 10.3390/electronics12051094 |
