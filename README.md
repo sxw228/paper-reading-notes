@@ -412,7 +412,7 @@
 | 2019 | `IGYGRYEQ` | [A parallel modular computing approach to real-time simulation of multiple fuel cells hybrid power system](papers/IGYGRYEQ-zhang-parallel-modular-computing2019.md) | — |
 | 2019 | `BB9CSDWX` | [An Efficient Hierarchical Zonal Method for Large-Scale Circuit Simulation and Its Real-Time Application on More Electric Aircraft Microgrid](papers/BB9CSDWX-huang-efficient-hierarchical-zonal2019a.md) | — |
 | 2019 | `N35N4HZE` | [An FPGA-Based IGBT Behavioral Model With High Transient Resolution for Real-Time Simulation of Power Electronic Circuits](papers/N35N4HZE-bai-fpgabased-igbtbehavioral2019.md) | — |
-| 2019 | `RLV9PXZN` | [Device-level modelling and FPGA-based real-time simulation of the power electronic system in fuel cell electric vehicle](papers/RLV9PXZN-bai-devicelevel-modelling-fpgabased2019.md) | — |
+| 2019 | `RLV9PXZN` | [Device-level modelling and FPGA-based real-time simulation of the power electronic system in fuel cell electric vehicle](papers/RLV9PXZN-bai-devicelevel-modelling-fpgabased2019.md) | 10.1049/iet-pel.2019.0101 |
 | 2019 | `BMLVFF5E` | [Exact Nonlinear Micromodeling for Fine-Grained Parallel EMT Simulation of MTDC Grid Interaction With Wind Farm](papers/BMLVFF5E-lin-exact-nonlinear-micromodeling2019a.md) | — |
 | 2019 | `Y9DDITL4` | [FPGA-Based Device-Level Electro-Thermal Modeling of Floating Interleaved Boost Converter for Fuel Cell Hardware-in-the-Loop Applications](papers/Y9DDITL4-bai-fpgabased-device-level-electro-thermal2019.md) | 10.1109/TIA.2019.2918048 |
 | 2019 | `MZ9JHCQ7` | [FPGA-Based Real-Time Simulation of High-Power Electronic System With Nonlinear IGBT Characteristics](papers/MZ9JHCQ7-liu-fpgabased-real-time-simulation2019.md) | — |
