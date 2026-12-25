@@ -175,7 +175,7 @@
 | 2025 | `5WB6J2JA` | [Modeling Method for DFIG-Based Wind Farm in High-Efficiency Real-Time Electromagnetic Transient (EMT) Simulations](papers/5WB6J2JA-liu-dfig-wind-farm-real-time-emt.md) | 10.1109/TPEL.2025.3567136 |
 | 2025 | `WK32GRFH` | [MTOF: A Novel FPGA-Based EMT Toolbox in MATLAB](papers/WK32GRFH-ma-2025-mtof-fpga-emt-toolbox.md) | 10.1109/TPWRS.2025.3535841 |
 | 2025 | `VPIZ6UDI` | [Multi-Time-Scale Electromagnetic Modeling of a Battery-Integrated Solid-State Transformer](papers/VPIZ6UDI-guo-2025-multi-time-scale-battery-sst.md) | 10.1109/TIA.2025.3554126 |
-| 2025 | `UFC7VDPM` | [Mutual Information-Enhanced NARX-NN Digital Twins for Power Electronics in Smart Grid Applications — 中文精读证据卡](papers/UFC7VDPM-nalepa-2025-mutual-information-narx-nn.md) | — |
+| 2025 | `UFC7VDPM` | [Mutual Information-Enhanced NARX-NN Digital Twins for Power Electronics in Smart Grid Applications](papers/UFC7VDPM-nalepa-2025-mutual-information-narx-nn.md) | 10.1109/tsg.2025.3601021 |
 | 2025 | `CADSWPIT` | [Numerically Enhanced Interfacings for Average-Value Models of Voltage-Source Converters in Nodal-Based EMT Simulators](papers/CADSWPIT-ebrahimi-2025-numerically-enhanced-interfacings-average.md) | 10.3390/en18164400 |
 | 2025 | `7QTTC8RG` | [Parallel multi-rate simulation scheme for modular multilevel converter-based high-voltage direct current with accurate simulation of high-frequency characteristics and field programmable gate array-based implementation](papers/7QTTC8RG-liu-2025-parallel-multi-rate-mmc-hvdc-fpga.md) | 10.1049/hve2.12418 |
 | 2025 | `QTJ8TPPD` | [Partial Refactorization Techniques for Electromagnetic Transient Simulations](papers/QTJ8TPPD-bruned-2025-partial-refactorization.md) | 10.1109/TPWRD.2025.3574482 |
