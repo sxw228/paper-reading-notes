@@ -409,7 +409,7 @@
 | 2020 | `C6WAFSRS` | [Review of Real-time Simulation of Power Electronics](papers/C6WAFSRS-li-review-realtime-simulation2020.md) | — |
 | 2020 | `RSKIIMX9` | [SPORES: Sum-Product Optimization via Relational Equality Saturation for Large Scale Linear Algebra](papers/RSKIIMX9-spores-relational-equality-saturation.md) | 10.14778/3407790.3407799 |
 | 2020 | `8CFI93TR` | [Stability Evaluation of Interpolation, Extrapolation, and Numerical Oscillation Damping Methods Applied in EMT Simulation of Power Networks With Switching Transients](papers/8CFI93TR-zhao-stability-evaluation-interpolation2020.md) | — |
-| 2020 | `48FKD8EU` | [Use of efficient task allocation algorithm for parallel real-time EMT simulation](papers/48FKD8EU-bruned-use-efficient-task2020b.md) | — |
+| 2020 | `48FKD8EU` | [Use of efficient task allocation algorithm for parallel real-time EMT simulation](papers/48FKD8EU-bruned-use-efficient-task2020b.md) | 10.1016/j.epsr.2020.106604 |
 | 2019 | `P2SAJ8VM` | [A Fast and Stable Method for Modeling Generalized Nonlinearities in Power Electronic Circuit Simulation and Its Real-Time Implementation](papers/P2SAJ8VM-huang-fast-stable-method2018.md) | 10.1109/TPEL.2018.2851570 |
 | 2019 | `WV2NL3DR` | [A Generalized Associated Discrete Circuit Model of Power Converters in Real-Time Simulation](papers/WV2NL3DR-wang-generalized-associated-discrete2019.md) | — |
 | 2019 | `V68XCBXG` | [A Network Analysis Modeling Method of the Power Electronic Converter for Hardware-in-the-Loop Application](papers/V68XCBXG-liu-network-analysis-modeling.md) | 10.1109/TTE.2019.2932959 |
