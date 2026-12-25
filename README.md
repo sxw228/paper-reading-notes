@@ -351,6 +351,7 @@
 | 2021 | `X94X5Q8F` | [A Low Latency Parallel Bus Interface for High-Speed multi-FPGA RT-Simulations](papers/X94X5Q8F-difronzo-2021-low-latency-parallel-bus-multi-fpga.md) | 10.1109/ESTS49166.2021.9512344 |
 | 2021 | `UU5787M5` | [A Multiport DC Solid-State Transformer for MVDC Integration Interface of Multiple Distributed Energy Sources and DC Loads in Distribution Network](papers/UU5787M5-zhuang-2021-a-multi-port-dc-solid-state-transformer-for-mvdc-integration-interface-of.md) | 10.1109/TPEL.2021.3105528 |
 | 2021 | `8ZJNQ5IW` | [A Novel Decoupling Control Approach for Improving Dynamic Performance and Stability of Multiple Grid-Connected Converters](papers/8ZJNQ5IW-zhang-2021-a-novel-decoupling-control-approach-for-improving-dynamic-performance-and.md) | 10.1109/TIE.2021.3116556 |
+| 2021 | `FPWIN5VD` | [A Review of Solid-State Circuit Breakers](papers/FPWIN5VD-2021-a-review-of-solid-state-circuit-breakers.md) | 10.1109/TPEL.2020.3003358 |
 | 2021 | `AMTY4M96` | [Accurate and Stable Hardware-in-the-Loop (HIL) Real-Time Simulation of Integrated Power Electronics and Power Systems](papers/AMTY4M96-lauss-accurate-stable-hardwareinthe-loop2021.md) | — |
 | 2021 | `XU9MUVXF` | [An Automated Semi–symbolic State Equation Generation Method for Simulation of Power Electronic Systems](papers/XU9MUVXF-yu-2021-an-automated-semi-symbolic-state-equation-generation-method-for-simulation-of.md) | 10.1109/TPEL.2020.3025785 |
 | 2021 | `MGDS4WD8` | [Average-Value Modeling of Direct-Driven PMSG-Based Wind Energy Conversion Systems](papers/MGDS4WD8-zhang-2021-average-value-modeling-of-direct-driven-pmsg-based-wind-energy-conversion.md) | 10.1109/TEC.2021.3095486 |
@@ -379,7 +380,6 @@
 | 2021 | `GWCRGVPI` | [Simulation Credibility Assessment Methodology With FPGA-based Hardware-in-the-Loop Platform：中文精读](papers/GWCRGVPI-dai-2021.md) | — |
 | 2021 | `ZPWPBDZZ` | [The Impact of Time Delays for Power Hardware-in-the-Loop Investigations](papers/ZPWPBDZZ-ihrens-impact-time-delays2021.md) | 10.3390/en14113154 |
 | 2021 | `PVZ8FUEY` | [一种面向实时仿真的两电平 VSC 建模方法](papers/PVZ8FUEY-lin-chang-yi-zhong-mian-xiang-shi-shi-fang-zhen-de-liang-dian-ping-vscjian-mo-fang-fa2021.md) | — |
-| 2021 | `FPWIN5VD` | [从器件到保护系统理解固态断路器：A Review of Solid-State Circuit Breakers](papers/FPWIN5VD-2021-a-review-of-solid-state-circuit-breakers.md) | 10.1109/TPEL.2020.3003358 |
 | 2021 | `BME3QXGI` | [基于FPGA的电力电子系统实时仿真算法](papers/BME3QXGI-wang-ran-ji-yu-fpgade-dian-li-dian-zi-xi-tong-shi-shi-fang-zhen-suan-fa2021.md) | — |
 | 2020 | `RQUEF5PX` | [A Device-Level Transient Modeling Approach for the FPGA-Based Real-Time Simulation of Power Converters](papers/RQUEF5PX-bai-device-level-transient-modeling2020.md) | — |
 | 2020 | `8BIZE27F` | [A Direct Mapped Method for Accurate Modeling and Real-Time Simulation of High Switching Frequency Resonant Converters](papers/8BIZE27F-chalangar-direct-mapped-method2021.md) | — |
