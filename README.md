@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（535）
+## 全部精读卡（536）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -288,6 +288,7 @@
 | 2023 | `S3UTQMTH` | [Physics-Aware Neural Dynamic Equivalence of Power Systems](papers/S3UTQMTH-shen-2023-physics-aware-neural-dynamic-equivalence-power-systems.md) | 10.1109/TPWRS.2023.3328162 |
 | 2023 | `PIZZEKQZ` | [Physics-Informed Neural Network Based Online Impedance Identification of Voltage Source Converters](papers/PIZZEKQZ-zhang-2023-physics-informed-neural-network-online-impedance-identification-voltage.md) | 10.1109/TIE.2022.3177791 |
 | 2023 | `SKEEWQ9V` | [Portal Analysis Approach Used for the Efficient Electromagnetic Transient (EMT) Simulation of Power Electronic Systems](papers/SKEEWQ9V-gao-portal-analysis-approach2023.md) | — |
+| 2023 | `3JKFFHEW` | [Power flow decoupling method of triple-active-bridge converter for islanding mode operation in DC microgrid systems](papers/3JKFFHEW-bempah-2022-power-flow-decoupling-triple.md) | 10.1007/s43236-022-00528-5 |
 | 2023 | `WZD5RAVE` | [Power System Recovery from Momentary Cessation with Transient Stability Improvement](papers/WZD5RAVE-savastianov-2023-power-system-recovery-from-momentary-cessation-transient-stability.md) | — |
 | 2023 | `CKMGIXXY` | [Real-Time HIL Emulation of DRM With Machine Learning Accelerated WBG Device Models](papers/CKMGIXXY-zhang-real-time-hilemulation2023.md) | — |
 | 2023 | `V3WCSDRH` | [Recurrent Equilibrium Networks: Flexible Dynamic Models with Guaranteed Stability and Robustness](papers/V3WCSDRH-revay-2024-recurrent-equilibrium-networks.md) | 10.1109/TAC.2023.3294101 |
