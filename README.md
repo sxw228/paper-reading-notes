@@ -129,6 +129,7 @@
 | 2025 | `QQCDD7ME` | [Automated Translation Validation of a Compiler for Statically Scheduled Accelerators](papers/QQCDD7ME-melchert-2025-translation-validation-static-accelerators.md) | 10.34727/2025/isbn.978-3-85448-084-6_26 |
 | 2025 | `JZPQJSQK` | [CodeV: Empowering LLMs with HDL Generation through Multi-Level Summarization](papers/JZPQJSQK-zhao-2025-codev.md) | 10.1109/TCAD.2025.3604320 |
 | 2025 | `ZT4PN5ZQ` | [Compensation Method, Diakoptics, and MATE](papers/ZT4PN5ZQ-mahseredjian-2025-compensation-method-diakoptics-mate.md) | 10.1109/ACCESS.2025.3589280 |
+| 2025 | `7E5QP3C2` | [Control Hardware In the Loop simulations of a bipolar SSCB in ring topology MVDC grid](papers/7E5QP3C2-2025-control-hardware-in-the-loop-simulations-of-a-bipolar-sscb-in-ring-topology-mvdc-grid.md) | 10.1109/ECCE-EUROPE62795.2025.11238478 |
 | 2025 | `E2XUA9FR` | [Convergence Enhancement for Neural Network Integrated Power System Time Domain Simulation](papers/E2XUA9FR-wang-2024-convergence-enhancement-neural-network-integrated-power-system-time.md) | 10.1109/tpwrs.2024.3421902 |
 | 2025 | `QGBJPJEI` | [CRUSH: A Credit-Based Approach for Functional Unit Sharing in Dynamically Scheduled HLS](papers/QGBJPJEI-crush-dynamic-hls.md) | 10.1145/3669940.3707273 |
 | 2025 | `WIC6Y9WI` | [Data-driven dynamic modeling for inverter-based resources using neural networks](papers/WIC6Y9WI-yang-data-driven-dynamic-modeling2025.md) | 10.1038/s41467-025-66604-z |
@@ -198,7 +199,6 @@
 | 2025 | `2ZWWBPPS` | [VeriOpt: PPA-Aware High-Quality Verilog Generation via Multi-Role LLMs](papers/2ZWWBPPS-tasnia-2025-veriopt-ppa-verilog.md) | 10.1109/ICCAD66269.2025.11240771 |
 | 2025 | `VMA4QLDG` | [wa-hls4ml: A Benchmark and Surrogate Models for hls4ml Resource and Latency Estimation](papers/VMA4QLDG-hawks-2025-wa-hls4ml.md) | 10.48550/arxiv.2511.05615 |
 | 2025 | `5CT7KTF3` | [万兆以太网高带宽低延迟接口的 FPGA 轻量化设计：论文精读](papers/5CT7KTF3-song-2025-10gbe-fpga-interface.md) | — |
-| 2025 | `7E5QP3C2` | [环网为何需要双极开断：Control Hardware in the Loop Simulations of a Bipolar SSCB in Ring Topology MVDC Grid](papers/7E5QP3C2-2025-control-hardware-in-the-loop-simulations-of-a-bipolar-sscb-in-ring-topology-mvdc-grid.md) | 10.1109/ECCE-EUROPE62795.2025.11238478 |
 | 2025 | `SUQHQV9B` | [面向实时电力系统仿真的可扩展中央处理器-现场可编程门阵列异构集群](papers/SUQHQV9B-2025-scalable-cpu-fpga-heterogeneous-cluster.md) | 10.11999/JEIT250355 |
 | 2024 | `BN4C9XBE` | [A Controller HIL Testing Approach of High Switching Frequency Power Converter via Slower-Than-Real-Time Simulation](papers/BN4C9XBE-bai-2024-controller-hil-testing-approach-high-switching-frequency-power.md) | 10.1109/TIE.2023.3321992 |
 | 2024 | `QBIDR8AW` | [A Data-Driven Modeling Method of Virtual Synchronous Generator Based on LSTM Neural Network](papers/QBIDR8AW-tian-2023-data-driven-modeling-method-virtual-synchronous-generator-lstm.md) | 10.1109/TII.2023.3333673 |
