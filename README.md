@@ -292,7 +292,7 @@
 | 2023 | `SKEEWQ9V` | [Portal Analysis Approach Used for the Efficient Electromagnetic Transient (EMT) Simulation of Power Electronic Systems](papers/SKEEWQ9V-gao-portal-analysis-approach2023.md) | — |
 | 2023 | `3JKFFHEW` | [Power flow decoupling method of triple-active-bridge converter for islanding mode operation in DC microgrid systems](papers/3JKFFHEW-bempah-2022-power-flow-decoupling-triple.md) | 10.1007/s43236-022-00528-5 |
 | 2023 | `WZD5RAVE` | [Power System Recovery from Momentary Cessation with Transient Stability Improvement](papers/WZD5RAVE-savastianov-2023-power-system-recovery-from-momentary-cessation-transient-stability.md) | — |
-| 2023 | `CKMGIXXY` | [Real-Time HIL Emulation of DRM With Machine Learning Accelerated WBG Device Models](papers/CKMGIXXY-zhang-real-time-hilemulation2023.md) | — |
+| 2023 | `CKMGIXXY` | [Real-Time HIL Emulation of DRM With Machine Learning Accelerated WBG Device Models](papers/CKMGIXXY-zhang-real-time-hilemulation2023.md) | 10.1109/OJPEL.2023.3297449 |
 | 2023 | `V3WCSDRH` | [Recurrent Equilibrium Networks: Flexible Dynamic Models with Guaranteed Stability and Robustness](papers/V3WCSDRH-revay-2024-recurrent-equilibrium-networks.md) | 10.1109/TAC.2023.3294101 |
 | 2023 | `V6Z6HNCB` | [Recursive Multi-Channel Prony for PMU](papers/V6Z6HNCB-khodaparast-2023-recursive-multi-channel-prony-pmu.md) | 10.1109/TPWRD.2023.3335999 |
 | 2023 | `6GGQ3HNF` | [Revisiting Power Systems Time-Domain Simulation Methods and Models](papers/6GGQ3HNF-lara-2023-revisiting-power-systems-time-domain-simulation-methods-and-models.md) | 10.1109/TPWRS.2023.3303291 |
