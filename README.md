@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（547）
+## 全部精读卡（548）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -510,6 +510,7 @@
 | 2013 | `HKDKQIIF` | [Inclusion of Rational Models in an Electromagnetic Transients Program: Y-Parameters, Z-Parameters, S-Parameters, Transfer Functions](papers/HKDKQIIF-gustavsen-inclusion-rational-models2013a.md) | — |
 | 2013 | `QHCBGXCQ` | [Kron Reduction of Graphs With Applications to Electrical Networks](papers/QHCBGXCQ-dorfler-2013-kron-reduction.md) | 10.1109/TCSI.2012.2215780 |
 | 2013 | `JCK2ZZKM` | [Multi-FPGA digital hardware design for detailed large-scale real-time electromagnetic transient simulation of power systems](papers/JCK2ZZKM-chen-multi-fpgadigital-hardware2013.md) | 10.1049/iet-gtd.2012.0374 |
+| 2012 | `2DGZK4WE` | [Power System Simulation Algorithms for Parallel Computer Architectures](papers/2DGZK4WE-dufour-2012-power-system-simulation-algorithms.md) | 10.1109/pesgm.2012.6344986 |
 | 2011 | `PHUPVIVA` | [A Combined State-Space Nodal Method for the Simulation of Power System Transients](papers/PHUPVIVA-dufour-2011-state-space-nodal.md) | 10.1109/TPWRD.2010.2090364 |
 | 2011 | `IQ3FF3TB` | [Massively Parallel Implementation of AC Machine Models for FPGA-Based Real-Time Simulation of Electromagnetic Transients](papers/IQ3FF3TB-matar-massively-parallel-implementation2010.md) | 10.1109/TPWRD.2010.2086499 |
 | 2011 | `HDU7A3A9` | [Ultralow-Latency Hardware-in-the-Loop Platform for Rapid Validation of Power Electronics Designs](papers/HDU7A3A9-majstorovic-ultralow-latency-hardwareinthe-loop-platform2011.md) | 10.1109/TIE.2011.2112318 |
