@@ -91,6 +91,7 @@
 | 2026 | `AK7IRX4K` | [Real-time Simulation Platform for a Solid-State Transformer with Multilevel Cascaded H-Bridge Dual-Active Bridge Back-to-Back Converters](papers/AK7IRX4K-2026-real-time-simulation-platform-for-a-solid-state-transformer-with-multilevel-cascaded-h-bridge-d.md) | 10.1109/APEC51134.2026.11517001 |
 | 2026 | `IZFCMVP8` | [Real-Time Surrogate Modeling for Fast Transient Prediction in Inverter-Based Microgrids Using CNN and LightGBM](papers/IZFCMVP8-ogiesoba-eguakun-2026-cnn-lightgbm-microgrid-surrogate.md) | — |
 | 2026 | `EGRMFTSA` | [Recursive Self-Improvement LLM Agents for Inverter Dynamic Model Identification](papers/EGRMFTSA-feng-2026-rsi-llm-inverter.md) | 10.48550/arxiv.2609.14260 |
+| 2026 | `RUA77GAI` | [Sequential Operating Simulation of Solid State Transformer-Driven Next-Generation 800 VDC Data Center](papers/RUA77GAI-2026-sequential-operating-simulation-of-solid-state-transformer-driven-next-generation-800-vdc-data.md) | 10.48550/arxiv.2601.16502 |
 | 2026 | `PZMEFVMK` | [Short-Circuit Analysis of Solid-State Transformer-Based DC Distribution in Data Center](papers/PZMEFVMK-2026-short-circuit-analysis-of-solid-state-transformer-based-dc-distribution-in-data-center.md) | 10.1109/APEC51134.2026.11516866 |
 | 2026 | `T3WUGDD2` | [SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation](papers/T3WUGDD2-zhang-2026-simuverity-simulink-benchmark.md) | 10.48550/arXiv.2610.02304 |
 | 2026 | `95HWVNZV` | [SNAC-Pack 2.0: Scaled-Out Surrogate Neural Architecture Codesign](papers/95HWVNZV-weitz-2026-snac-pack2-codesign.md) | 10.48550/arxiv.2605.16138 |
@@ -100,7 +101,6 @@
 | 2026 | `8FTP4VR2` | [Verification and Validation of Physics-Informed Surrogate Component Models for Dynamic Power-System Simulation](papers/8FTP4VR2-ellinas-2026-vv-pinn-surrogate-power-sim.md) | 10.48550/arXiv.2603.17836 |
 | 2026 | `YWMCDQ3P` | [Waveform-Feature-Driven Diagnosis and Physics-Constrained Self-Correction of Representative EMT Component Implementation Faults: A Multi-Agent Feasibility Study](papers/YWMCDQ3P-zhang-2026-emt-component-fault-self-correction.md) | 10.3390/s26185789 |
 | 2026 | `FAATZDWW` | [Your Simulation Runs but Solves the Wrong Physics: PDE-Grounded Intent Verification for LLM-Generated Multiphysics Simulation Code](papers/FAATZDWW-song-2026-wrong-physics-intent-verification.md) | 10.48550/arXiv.2605.09360 |
-| 2026 | `RUA77GAI` | [从日月负荷到800 V直流母线：SST数据中心时序运行仿真精读](papers/RUA77GAI-2026-sequential-operating-simulation-of-solid-state-transformer-driven-next-generation-800-vdc-data.md) | — |
 | 2026 | `SX3SWVWT` | [从电网到芯片：下一代AI数据中心供电架构的三次迁移](papers/SX3SWVWT-2026-toward-next-generation-ai-data-centers-power-delivery-architecture-shifts-emerging-technologies.md) | 10.48550/arxiv.2606.25095 |
 | 2026 | `M4GRRFJQ` | [含大规模电力电子变换器系统的电磁暂态分网解耦方法：现状与展望](papers/M4GRRFJQ-2026-emt-network-partitioning-decoupling-survey.md) | 10.13334/j.0258-8013.pcsee.252023 |
 | 2026 | `8C9YKCQS` | [基于大语言模型的电力仿真智能体及其技能库设计方法](papers/8C9YKCQS-2026-llm-power-sim-agent-skill-library.md) | 10.7500/AEPS20250328001 |
