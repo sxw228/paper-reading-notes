@@ -126,7 +126,7 @@
 | 2025 | `69CY3T2T` | [An Equivalent Switching Model for FPGA-Based Real-Time Simulation of SiC MOSFET Transient Behaviors in Power Electronic Converters](papers/69CY3T2T-wang-2025-equivalent-switching-model-fpga-real-time.md) | 10.1109/TPEL.2025.3573128 |
 | 2025 | `HGT3A92C` | [An Extendable High-Voltage Gain Soft-Switching Bidirectional DC–DC Converter With Coupled Inductor](papers/HGT3A92C-yuan-2025-extendable-high-voltage-gain-soft-switching.md) | — |
 | 2025 | `CNK47NVX` | [An LLM-Powered Multi-Agent Framework for Automated Controller Tuning and Calibration](papers/CNK47NVX-llm-controller-tuning.md) | 10.1109/peas66638.2025.11403728 |
-| 2025 | `GYR82VTM` | [An Overview of Digital Twin Technology for Power Electronics: State-of-the-Art and Future Trends](papers/GYR82VTM-wu-2025-overview-digital-twin-technology-power-electronics.md) | — |
+| 2025 | `GYR82VTM` | [An Overview of Digital Twin Technology for Power Electronics: State-of-the-Art and Future Trends](papers/GYR82VTM-wu-2025-overview-digital-twin-technology-power-electronics.md) | 10.1109/TPEL.2025.3570638 |
 | 2025 | `CAGZTXZP` | [AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs](papers/CAGZTXZP-lai-2026-analogcoder-pro.md) | 10.1109/TCAD.2026.3673493 |
 | 2025 | `CEGDREBJ` | [Applications of Data-Driven Dynamic Modeling of Power Converters in Power Systems: An Overview](papers/CEGDREBJ-subedi-2025-applications-data-driven-dynamic-modeling-power.md) | 10.1109/TIA.2025.3529797 |
 | 2025 | `3PR5MK85` | [Artificial Intelligence Aided Black-Box Modeling of Three-Phase Single-Stage Photovoltaic Inverter Systems](papers/3PR5MK85-men-2025-artificial-intelligence-aided-black-box-modeling.md) | — |
