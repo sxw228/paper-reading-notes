@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（525）
+## 全部精读卡（526）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -32,6 +32,7 @@
 | 2026 | `4JETCWNK` | [A Digital Twin Framework With Deep Feature Extraction and Gaussian Process for Multi-Objective Optimization in Semiconductor Manufacturing](papers/4JETCWNK-lin-2026-digital-twin-semiconductor.md) | — |
 | 2026 | `WGUS4P5R` | [A General FPGA-Based Accelerated Solver for Electromagnetic Transient Simulations](papers/WGUS4P5R-liang-2026-general-fpga-solver.md) | 10.3390/electronics15030606 |
 | 2026 | `6EN6SEVB` | [A Generalized Fixed-Admittance ADC Model for Two-Level Converters in EMT Simulation](papers/6EN6SEVB-cao-2026-generalized-fixed-admittance-adc.md) | — |
+| 2026 | `EWAR4WII` | [A Generalized High-Order Nodal Formulation for Accelerated Electromagnetic Transient Simulation](papers/EWAR4WII-huang-2026-generalized-high-order-nodal.md) | 10.1109/oajpe.2026.3652419 |
 | 2026 | `NNSBT8RA` | [A High-Speed and High-Precision Real-Time Simulation Method for Power Electronic Converters With Low FPGA Resource Consumption](papers/NNSBT8RA-sun-2026-high-speed-high-precision-real-time-simulation-power-electronic-converters.md) | 10.1109/TPEL.2026.3705740 |
 | 2026 | `PWUVQHDI` | [A Knowledge-Grounded Agent for Real-Time Electromagnetic Transient Simulation Engineering](papers/PWUVQHDI-liang-2026-knowledge-grounded-rt-emtse-agent.md) | 10.1109/TPEL.2026.3746657 |
 | 2026 | `F4EXUU2B` | [A Novel Multi-Rate Simulation Method of Power System Based on State-Space Branch Cutting and Variable Slope Interpolation Interface Algorithm](papers/F4EXUU2B-sheng-2026-multi-rate-branch-cutting.md) | 10.3390/electronics15030624 |
