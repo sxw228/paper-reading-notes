@@ -362,7 +362,7 @@
 | 2021 | `5VFH8MFD` | [Clockwork: Resource-Efficient Static Scheduling for Multi-Rate Image Processing Applications on FPGAs](papers/5VFH8MFD-clockwork-static-scheduling.md) | 10.1109/FCCM51124.2021.00030 |
 | 2021 | `D299JA8D` | [Clustering-Based Modeling and Interaction Analysis of Multiple Differently Parameterized Grid-Side Inverters in PMSG Wind Turbines](papers/D299JA8D-liao-2021-clustering-based-modeling-and-interaction-analysis-of-multiple-differently.md) | 10.1109/TEC.2021.3071155 |
 | 2021 | `2DMZSU5N` | [Comparison and Selection of Grid-Tied Inverter Models for Accurate and Efficient EMT Simulations](papers/2DMZSU5N-sano-comparison-selection-grid-tied2021.md) | — |
-| 2021 | `QSWWGCX2` | [Compensation method for parallel real-time EMT studies](papers/QSWWGCX2-bruned-compensation-method-parallel2021b.md) | — |
+| 2021 | `QSWWGCX2` | [Compensation method for parallel real-time EMT studies](papers/QSWWGCX2-bruned-compensation-method-parallel2021b.md) | 10.1016/j.epsr.2021.107341 |
 | 2021 | `ZZ7QBXK3` | [Current-Source Solid-State DC Transformer Integrating LVDC Microgrid, Energy Storage, and Renewable Energy Into MVDC Grid](papers/ZZ7QBXK3-zheng-2021-current-source-solid-state-dc-transformer-integrating-lvdc-microgrid-energy.md) | 10.1109/TPEL.2021.3101482 |
 | 2021 | `G4HJD7JE` | [Determination of Optimal Shift Frequency for Shifted Frequency-Based Simulation](papers/G4HJD7JE-gao-2021-determination-of-optimal-shift-frequency-for-shifted-frequency-based.md) | 10.1109/TPWRS.2021.3076829 |
 | 2021 | `Z2ZQDR9T` | [Embedding an Electrical System Real-Time Simulator with Floating-Point Arithmetic in a Field Programmable Gate Array](papers/Z2ZQDR9T-queiroz-2021.md) | — |
