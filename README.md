@@ -29,7 +29,7 @@
 |---:|---|---|---|
 | 2027 | `R68HK7QT` | [A Modular Approach for GPU-Accelerated Dynamic Simulation of Multi-Energy Systems](papers/R68HK7QT-zhang-2027-modular-gpu-dynamic-sim.md) | 10.1109/oajpe.2026.3753990 |
 | 2026 | `A27NNMEH` | [A comprehensive survey on generative AI for power systems: Methods, applications, and emerging trends](papers/A27NNMEH-chen-2026-genai-power-systems-survey.md) | 10.26599/cai.2026.9390018 |
-| 2026 | `4JETCWNK` | [A Digital Twin Framework With Deep Feature Extraction and Gaussian Process for Multi-Objective Optimization in Semiconductor Manufacturing](papers/4JETCWNK-lin-2026-digital-twin-semiconductor.md) | — |
+| 2026 | `4JETCWNK` | [A Digital Twin Framework With Deep Feature Extraction and Gaussian Process for Multi-Objective Optimization in Semiconductor Manufacturing](papers/4JETCWNK-lin-2026-digital-twin-semiconductor.md) | 10.1109/TASE.2025.3650620 |
 | 2026 | `WGUS4P5R` | [A General FPGA-Based Accelerated Solver for Electromagnetic Transient Simulations](papers/WGUS4P5R-liang-2026-general-fpga-solver.md) | 10.3390/electronics15030606 |
 | 2026 | `6EN6SEVB` | [A Generalized Fixed-Admittance ADC Model for Two-Level Converters in EMT Simulation](papers/6EN6SEVB-cao-2026-generalized-fixed-admittance-adc.md) | — |
 | 2026 | `EWAR4WII` | [A Generalized High-Order Nodal Formulation for Accelerated Electromagnetic Transient Simulation](papers/EWAR4WII-huang-2026-generalized-high-order-nodal.md) | 10.1109/oajpe.2026.3652419 |
