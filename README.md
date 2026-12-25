@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（540）
+## 全部精读卡（541）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -393,6 +393,7 @@
 | 2021 | `TSRQUTF7` | [Real-time Model Development of the IEEE Benchmark Distribution Feeder Test System for Microgrid Stability and Controls](papers/TSRQUTF7-nademi-2021-realtime-ieee-distribution-feeder.md) | 10.1109/IECON48115.2021.9589817 |
 | 2021 | `W8X3ZHAV` | [Review of Methods to Accelerate Electromagnetic Transient Simulation of Power Systems](papers/W8X3ZHAV-subedi-2021-review-accelerate-electromagnetic-transient.md) | 10.1109/access.2021.3090320 |
 | 2021 | `GWCRGVPI` | [Simulation Credibility Assessment Methodology With FPGA-based Hardware-in-the-Loop Platform：中文精读](papers/GWCRGVPI-dai-2021.md) | — |
+| 2021 | `QJSQ8X97` | [Small Signal Modeling and Decoupled Controller Design for a Triple Active Bridge Multiport DC–DC Converter](papers/QJSQ8X97-biswas-2020-small-signal-modeling-decoupled.md) | 10.1109/TPEL.2020.3006782 |
 | 2021 | `ZPWPBDZZ` | [The Impact of Time Delays for Power Hardware-in-the-Loop Investigations](papers/ZPWPBDZZ-ihrens-impact-time-delays2021.md) | 10.3390/en14113154 |
 | 2021 | `PVZ8FUEY` | [一种面向实时仿真的两电平 VSC 建模方法](papers/PVZ8FUEY-lin-chang-yi-zhong-mian-xiang-shi-shi-fang-zhen-de-liang-dian-ping-vscjian-mo-fang-fa2021.md) | — |
 | 2021 | `BME3QXGI` | [基于FPGA的电力电子系统实时仿真算法](papers/BME3QXGI-wang-ran-ji-yu-fpgade-dian-li-dian-zi-xi-tong-shi-shi-fang-zhen-suan-fa2021.md) | — |
