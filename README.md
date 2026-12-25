@@ -97,11 +97,11 @@
 | 2026 | `95HWVNZV` | [SNAC-Pack 2.0: Scaled-Out Surrogate Neural Architecture Codesign](papers/95HWVNZV-weitz-2026-snac-pack2-codesign.md) | 10.48550/arxiv.2605.16138 |
 | 2026 | `YCQTQETU` | [Synthesis of IBR Models Through Systematic Analysis of OEM Black-Box Representations](papers/YCQTQETU-bagheri-2026-oem-blackbox-ibr-synthesis.md) | 10.1109/tpwrs.2026.3748408 |
 | 2026 | `4H5DQD2H` | [System-Level Modeling of Single-Phase Solid-State Transformers for High-Speed, Resource-Efficient FPGA-Based Real-Time Simulation](papers/4H5DQD2H-woo-2026-single-phase-sst-fpga-modeling.md) | — |
+| 2026 | `SX3SWVWT` | [Toward Next-Generation AI Data Centers: Power Delivery Architecture Shifts, Emerging Technologies, and Challenges](papers/SX3SWVWT-2026-toward-next-generation-ai-data-centers-power-delivery-architecture-shifts-emerging-technologies.md) | 10.48550/arxiv.2606.25095 |
 | 2026 | `W94NXISW` | [Training a Reasoning Large Language Model for Improving Power Flow Convergence](papers/W94NXISW-yan-2026-reasoning-llm-power-flow-convergence.md) | 10.1109/TPWRS.2026.3702687 |
 | 2026 | `8FTP4VR2` | [Verification and Validation of Physics-Informed Surrogate Component Models for Dynamic Power-System Simulation](papers/8FTP4VR2-ellinas-2026-vv-pinn-surrogate-power-sim.md) | 10.48550/arXiv.2603.17836 |
 | 2026 | `YWMCDQ3P` | [Waveform-Feature-Driven Diagnosis and Physics-Constrained Self-Correction of Representative EMT Component Implementation Faults: A Multi-Agent Feasibility Study](papers/YWMCDQ3P-zhang-2026-emt-component-fault-self-correction.md) | 10.3390/s26185789 |
 | 2026 | `FAATZDWW` | [Your Simulation Runs but Solves the Wrong Physics: PDE-Grounded Intent Verification for LLM-Generated Multiphysics Simulation Code](papers/FAATZDWW-song-2026-wrong-physics-intent-verification.md) | 10.48550/arXiv.2605.09360 |
-| 2026 | `SX3SWVWT` | [从电网到芯片：下一代AI数据中心供电架构的三次迁移](papers/SX3SWVWT-2026-toward-next-generation-ai-data-centers-power-delivery-architecture-shifts-emerging-technologies.md) | 10.48550/arxiv.2606.25095 |
 | 2026 | `M4GRRFJQ` | [含大规模电力电子变换器系统的电磁暂态分网解耦方法：现状与展望](papers/M4GRRFJQ-2026-emt-network-partitioning-decoupling-survey.md) | 10.13334/j.0258-8013.pcsee.252023 |
 | 2026 | `8C9YKCQS` | [基于大语言模型的电力仿真智能体及其技能库设计方法](papers/8C9YKCQS-2026-llm-power-sim-agent-skill-library.md) | 10.7500/AEPS20250328001 |
 | 2026 | `B69MR5JC` | [基于大语言模型的电力系统仿真模型自动化生成方法](papers/B69MR5JC-2026-llm-power-sim-model-auto-generation.md) | 10.7500/aeps20250828010 |
