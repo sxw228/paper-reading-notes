@@ -326,7 +326,7 @@
 | 2022 | `QKH3U798` | [In-Depth Design and Multiobjective Optimization of an Integrated Transformer for Five-Phase LLC Resonant Converters](papers/QKH3U798-wang-2022-in-depth-design-and-multiobjective-optimization-of-an-integrated-transformer.md) | 10.1109/TPEL.2022.3187465 |
 | 2022 | `W6P6QMUV` | [Intelligent EV Charging for Urban Prosumer Communities: An Auction and Multi-Agent Deep Reinforcement Learning Approach](papers/W6P6QMUV-zou-2022-intelligent-ev-charging-for-urban-prosumer-communities-an-auction-and-multi.md) | 10.1109/TNSM.2022.3160210 |
 | 2022 | `88NW8NQG` | [Machine Learning Based Modeling for Real-Time Inferencer-in-the-Loop Hardware Emulation of High-Speed Rail Microgrid](papers/88NW8NQG-zhang-machine-learning-based2022.md) | — |
-| 2022 | `8SKXZQBK` | [Methods for the Accurate Real-Time Simulation of High-Frequency Power Converters](papers/8SKXZQBK-chalangar-methods-accurate-real-time2022.md) | — |
+| 2022 | `8SKXZQBK` | [Methods for the Accurate Real-Time Simulation of High-Frequency Power Converters](papers/8SKXZQBK-chalangar-methods-accurate-real-time2022.md) | 10.1109/TIE.2021.3114706 |
 | 2022 | `Z9HBTD49` | [Multirate linearly-implicit GARK schemes](papers/Z9HBTD49-gunther-2022-linearly-implicit-gark.md) | 10.1007/s10543-021-00898-5 |
 | 2022 | `DWXFPT5X` | [On Modeling Depths of Power Electronic Circuits for Real-Time Simulation - A Comparative Analysis for Power Systems](papers/DWXFPT5X-carne-modeling-depths-power2022.md) | — |
 | 2022 | `JW323723` | [Optimal Control of Semi-Dual Active Bridge DC/DC Converter With Wide Voltage Gain in a Fast-Charging Station With Battery Energy Storage](papers/JW323723-rafi-2022-optimal-control-of-semi-dual-active-bridge-dc-dc-converter-with-wide-voltage.md) | 10.1109/TTE.2022.3170737 |
