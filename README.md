@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（541）
+## 全部精读卡（542）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -437,6 +437,7 @@
 | 2019 | `BMLVFF5E` | [Exact Nonlinear Micromodeling for Fine-Grained Parallel EMT Simulation of MTDC Grid Interaction With Wind Farm](papers/BMLVFF5E-lin-exact-nonlinear-micromodeling2019a.md) | — |
 | 2019 | `Y9DDITL4` | [FPGA-Based Device-Level Electro-Thermal Modeling of Floating Interleaved Boost Converter for Fuel Cell Hardware-in-the-Loop Applications](papers/Y9DDITL4-bai-fpgabased-device-level-electro-thermal2019.md) | 10.1109/TIA.2019.2918048 |
 | 2019 | `MZ9JHCQ7` | [FPGA-Based Real-Time Simulation of High-Power Electronic System With Nonlinear IGBT Characteristics](papers/MZ9JHCQ7-liu-fpgabased-real-time-simulation2019.md) | — |
+| 2019 | `ZVAE8WSI` | [Functional Mock-Up Interface Based Parallel Multistep Approach With Signal Correction for Electromagnetic Transients Simulations](papers/ZVAE8WSI-cai-2019-functional-mock-up-interface.md) | 10.1109/tpwrs.2019.2902740 |
 | 2019 | `8XNG85E3` | [Harmonic Stability in Power Electronic-Based Power Systems: Concept, Modeling, and Analysis](papers/8XNG85E3-wang-2019-harmonic-stability-power-electronic-power-systems.md) | 10.1109/TSG.2018.2812712 |
 | 2019 | `TDASIRP2` | [Multi-FPGA Solution for Large Power Systems and Microgrids Real Time Simulation](papers/TDASIRP2-yamane-2019-multi-fpga-solution-large-power-systems.md) | 10.1109/CPERE45374.2019.8980066 |
 | 2019 | `HPZ9E4SV` | [Multi-Rate Mixed-Solver for Real-Time Nonlinear Electromagnetic Transient Emulation of AC/DC Networks on FPGA-MPSoC Architecture](papers/HPZ9E4SV-duan-2019-multirate-mixed-solver-fpga-mpsoc.md) | 10.1109/JPETS.2019.2933250 |
