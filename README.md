@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（548）
+## 全部精读卡（549）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -519,6 +519,7 @@
 | 2010 | `8AHVSHLR` | [FPGA Implementation of the Power Electronic Converter Model for Real-Time Simulation of Electromagnetic Transients](papers/8AHVSHLR-matar-2010-fpga-power-electronic-converter-emt.md) | 10.1109/TPWRD.2009.2033603 |
 | 2010 | `4WXTWIBC` | [Hardware-in-the-Loop Simulation of Power Electronic Systems Using Adaptive Discretization](papers/4WXTWIBC-faruque-hardwareinthe-loop-simulation-power2009.md) | 10.1109/TIE.2009.2036647 |
 | 2010 | `2H38QFKG` | [MATE Network Tearing Techniques for Multiprocessor Solution of Large Power System Networks](papers/2H38QFKG-tomim-2010-mate-network-tearing.md) | 10.1109/pes.2010.5590110 |
+| 2009 | `NNQJ9I74` | [Block Latency Insertion Method (Block-LIM) for Fast Transient Simulation of Tightly Coupled Transmission Lines](papers/NNQJ9I74-sekine-2009-block-latency-insertion-block.md) | 10.1109/isemc.2009.5284611 |
 | 2009 | `XZ4K553B` | [Parallel solution of large power system networks using the Multi-Area Thévenin Equivalents (MATE) algorithm](papers/XZ4K553B-tomim-2009-mate-parallel-solution.md) | 10.1016/J.IJEPES.2009.02.002 |
 | 2009 | `KZFHKZP7` | [Protection of Low-Voltage DC Microgrids](papers/KZFHKZP7-2009-protection-of-low-voltage-dc-microgrids.md) | 10.1109/TPWRD.2009.2016622 |
 | 2009 | `Z4RFE9X6` | [Simulation Tools for Electromagnetic Transients in Power Systems: Overview and Challenges](papers/Z4RFE9X6-mahseredjian-simulation-tools-electromagnetic2009a.md) | — |
