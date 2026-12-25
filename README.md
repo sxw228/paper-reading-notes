@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（545）
+## 全部精读卡（546）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -498,6 +498,7 @@
 | 2014 | `H3W376GN` | [Direct Interfacing of Dynamic Average Models of Line-Commutated Rectifier Circuits in Nodal Analysis EMTP-Type Solution](papers/H3W376GN-chiniforoosh-direct-interfacing-dynamic2014.md) | 10.1109/TCSI.2013.2290830 |
 | 2014 | `25FW7XW4` | [FPGA-Based Real-Time Simulation of a DC/DC Converter](papers/25FW7XW4-deter-2014-fpga-real-time-dcdc-converter.md) | — |
 | 2014 | `2TKT64RA` | [Hardware Emulation Building Blocks for Real-Time Simulation of Large-Scale Power Grids](papers/2TKT64RA-chen-hardware-emulation-building2013a.md) | 10.1109/TII.2013.2243742 |
+| 2014 | `LEC7ZLHR` | [Latency-Based Approach to the Simulation of Large Power Electronics Systems](papers/LEC7ZLHR-benigni-2014-latency-simulation-large-power.md) | 10.1109/tpel.2013.2274175 |
 | 2014 | `7AIG3J5M` | [On the Use of Real-Time Simulation Technology in Smart Grid Research and Development](papers/7AIG3J5M-dufour-use-real-time-simulation2014a.md) | — |
 | 2014 | `BHV5NM47` | [基于 FPGA 的配电网暂态实时仿真研究（一）：功能模块实现](papers/BHV5NM47-wang-cheng-shan-ji-yu-fpgade-pei-dian-wang-zan-tai-shi-shi-fang-zhen-yan-jiu-yi-gong-neng-mo-kuai-shi-xian2014.md) | 10.13334/j.0258-8013.pcsee.2014.01.019 |
 | 2014 | `7CPE3YEM` | [基于 FPGA 的配电网暂态实时仿真研究（二）：系统架构与算例验证](papers/7CPE3YEM-wang-cheng-shan-ji-yu-fpgade-pei-dian-wang-zan-tai-shi-shi-fang-zhen-yan-jiu-er-xi-tong-jia-gou-yu-suan-li-yan-zheng2014.md) | — |
