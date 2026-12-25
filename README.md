@@ -184,7 +184,7 @@
 | 2025 | `C7ZKPZ5S` | [Physics-Integrated Hybrid Modelling of GaN HEMTs Using PFNN and RLC-Based Circuit Co-Simulation for Accurate Switching Dynamics](papers/C7ZKPZ5S-saxena-2025-physics-integrated-hybrid-modelling.md) | 10.1109/giest66547.2025.11387288 |
 | 2025 | `VW2EPBB4` | [PoCo: Extending Task-Parallel HLS Programming with Shared Multi-Producer Multi-Consumer Buffer Support](papers/VW2EPBB4-poco-shared-mpmc-buffer.md) | 10.1145/3771938 |
 | 2025 | `AGUTJ7RM` | [Power Grid Model Generation Based on the Tool-Augmented Large Language Model](papers/AGUTJ7RM-deng-2025-power-grid-model-generation-llm.md) | 10.1109/TPWRS.2025.3609049 |
-| 2025 | `I46Z825J` | [Progress and Application of Equivalent Models for Power System Simulation With Renewable Penetration: A Review](papers/I46Z825J-progress-application-equivalent2025.md) | — |
+| 2025 | `I46Z825J` | [Progress and Application of Equivalent Models for Power System Simulation With Renewable Penetration: A Review](papers/I46Z825J-progress-application-equivalent2025.md) | 10.1049/stg2.70042 |
 | 2025 | `TUX7SRER` | [Pruner: A Draft-then-Verify Exploration Mechanism to Accelerate Tensor Program Tuning](papers/TUX7SRER-pruner-draft-verify-tensor-tuning.md) | 10.1145/3676641.3716269 |
 | 2025 | `L43KXQGH` | [Real-Time Modeling Method for Large-Scale Photovoltaic Power Stations Using Nested Fast and Simultaneous Solution](papers/L43KXQGH-xia-nested-fast-simultaneous-solution.md) | 10.1109/TIE.2024.3440469 |
 | 2025 | `3Z3KVXUH` | [Real-Time Multi-Stability Risk Assessment and Visualization of Power Systems: A Graph Neural Network-Based Method](papers/3Z3KVXUH-chen-2025-real-time-multi-stability-risk-assessment.md) | — |
