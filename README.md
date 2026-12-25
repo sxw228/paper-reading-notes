@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（526）
+## 全部精读卡（527）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -96,6 +96,7 @@
 | 2026 | `PZMEFVMK` | [Short-Circuit Analysis of Solid-State Transformer-Based DC Distribution in Data Center](papers/PZMEFVMK-2026-short-circuit-analysis-of-solid-state-transformer-based-dc-distribution-in-data-center.md) | 10.1109/APEC51134.2026.11516866 |
 | 2026 | `T3WUGDD2` | [SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation](papers/T3WUGDD2-zhang-2026-simuverity-simulink-benchmark.md) | 10.48550/arXiv.2610.02304 |
 | 2026 | `95HWVNZV` | [SNAC-Pack 2.0: Scaled-Out Surrogate Neural Architecture Codesign](papers/95HWVNZV-weitz-2026-snac-pack2-codesign.md) | 10.48550/arxiv.2605.16138 |
+| 2026 | `MIMWVZ63` | [Stability-improved network partition based on a small-step synthesis model for electromagnetic transient simulation](papers/MIMWVZ63-zhao-2026-stability-improved-network-partition.md) | 10.1016/j.ijepes.2026.111709 |
 | 2026 | `YCQTQETU` | [Synthesis of IBR Models Through Systematic Analysis of OEM Black-Box Representations](papers/YCQTQETU-bagheri-2026-oem-blackbox-ibr-synthesis.md) | 10.1109/tpwrs.2026.3748408 |
 | 2026 | `4H5DQD2H` | [System-Level Modeling of Single-Phase Solid-State Transformers for High-Speed, Resource-Efficient FPGA-Based Real-Time Simulation](papers/4H5DQD2H-woo-2026-single-phase-sst-fpga-modeling.md) | — |
 | 2026 | `SX3SWVWT` | [Toward Next-Generation AI Data Centers: Power Delivery Architecture Shifts, Emerging Technologies, and Challenges](papers/SX3SWVWT-2026-toward-next-generation-ai-data-centers-power-delivery-architecture-shifts-emerging-technologies.md) | 10.48550/arxiv.2606.25095 |
