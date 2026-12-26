@@ -240,7 +240,7 @@
 | 2025 | `5CT7KTF3` | [万兆以太网高带宽低延迟接口的 FPGA 轻量化设计](papers/5CT7KTF3-song-2025-10gbe-fpga-interface.md) | 10.20193/j.ices2097-4191.2025.0020 |
 | 2025 | `H5YRQQDT` | [基于联结神经网络的电力电子开关暂态模型及实时仿真方法](papers/H5YRQQDT-weng-2025-connected-neural-network-switch-transient.md) | 10.7500/AEPS20250114004 |
 | 2025 | `SUQHQV9B` | [面向实时电力系统仿真的可扩展中央处理器-现场可编程门阵列异构集群](papers/SUQHQV9B-2025-scalable-cpu-fpga-heterogeneous-cluster.md) | 10.11999/JEIT250355 |
-| 2024 | `BN4C9XBE` | [A Controller HIL Testing Approach of High Switching Frequency Power Converter via Slower-Than-Real-Time Simulation](papers/BN4C9XBE-bai-2024-controller-hil-testing-approach-high-switching-frequency-power.md) | 10.1109/TIE.2023.3321992 |
+| 2024 | `BN4C9XBE` | [A Controller HIL Testing Approach of High Switching Frequency Power Converter via Slower-Than-Real-Time Simulation](papers/BN4C9XBE-bai-2024-controller-hil-testing-approach-high-switching-frequency-power.md) | 10.1109/tie.2023.3321992 |
 | 2024 | `QBIDR8AW` | [A Data-Driven Modeling Method of Virtual Synchronous Generator Based on LSTM Neural Network](papers/QBIDR8AW-tian-2023-data-driven-modeling-method-virtual-synchronous-generator-lstm.md) | 10.1109/tii.2023.3333673 |
 | 2024 | `XPWVTPC2` | [A Model Review for Controller-Hardware-in-the-Loop Simulation in EV Powertrain Application](papers/XPWVTPC2-gong-2024-model-review-controller-hardware-loop-simulation-ev-powertrain.md) | 10.1109/TTE.2023.3290999 |
 | 2024 | `85WBSMAJ` | [A Modified Algorithm for the L/C-based Switch Model of Power Converters in Real-Time Simulation Based on FPGA](papers/85WBSMAJ-wang-2024-modified-algorithm-l-c-switch-model-power-converters.md) | 10.1109/TIA.2024.3407031 |
