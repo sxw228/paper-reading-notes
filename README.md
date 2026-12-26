@@ -682,7 +682,7 @@
 | 2006 | `6KBUIWBJ` | [A Versatile Cluster-Based Real-Time Digital Simulator for Power Engineering Research](papers/6KBUIWBJ-pak-versatile-cluster-based-real-time2006.md) | 10.1109/tpwrs.2006.873414 |
 | 2006 | `WMSCF7WU` | [A Voltage-Behind-Reactance Synchronous Machine Model for the EMTP-Type Solution](papers/WMSCF7WU-wang-voltage-behind-reactance-synchronous-machine2006.md) | 10.1109/tpwrs.2006.883670 |
 | 2006 | `M73ERFX2` | [InfiniBand-Based Real-Time Simulation of HVDC, STATCOM, and SVC Devices with Commercial-Off-The-Shelf PCs and FPGAs](papers/M73ERFX2-dufour-2006-infiniband-real-time-simulation.md) | 10.1109/iecon.2006.347675 |
-| 2006 | `6J7M57IZ` | [Platform-Based Resource Binding Using a Distributed Register-File Microarchitecture](papers/6J7M57IZ-cong-2006-distributed-register-file-binding.md) | — |
+| 2006 | `6J7M57IZ` | [Platform-Based Resource Binding Using a Distributed Register-File Microarchitecture](papers/6J7M57IZ-cong-2006-distributed-register-file-binding.md) | 10.1145/1233501.1233648 |
 | 2005 | `KBDGFVZS` | [Real-Time Simulation of Voltage Source Converters Based on Time Average Method](papers/KBDGFVZS-lian-real-time-simulation-voltage2005.md) | 10.1109/tpwrs.2004.831254 |
 | 2004 | `K2GAR9KG` | [A Real-Time Simulator for Doubly Fed Induction Generator based Wind Turbine Applications](papers/K2GAR9KG-dufour-2004-real-time-simulator-doubly.md) | 10.1109/pesc.2004.1355112 |
 | 2004 | `TN5WKIIU` | [Flexible Numerical Integration for Efficient Representation of Switching in Real Time Electromagnetic Transients Simulation](papers/TN5WKIIU-strunz-flexible-numerical-integration2004.md) | 10.1109/tpwrd.2004.824387 |
