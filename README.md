@@ -525,7 +525,7 @@
 | 2018 | `JKF7XR53` | [High-Speed EMT Modeling of MMCs With Arbitrary Multiport Submodule Structures Using Generalized Norton Equivalents](papers/JKF7XR53-xu-high-speed-emtmodeling2017.md) | 10.1109/TPWRD.2017.2740857 |
 | 2018 | `6YIEEL4Z` | [Latency Insertion Method Based Real-Time Simulation of Power Electronic Systems](papers/6YIEEL4Z-milton-2018-latency-insertion-method-realtime-pe.md) | 10.1109/TPEL.2017.2757449 |
 | 2018 | `BFRVBV2Z` | [On the Numerical Accuracy of Electromagnetic Transient Simulation With Power Electronics](papers/BFRVBV2Z-tant-numerical-accuracy-electromagnetic2018.md) | 10.1109/tpwrd.2018.2797259 |
-| 2018 | `KNJRSBSA` | [Real-Time Device-Level Simulation of MMC-Based MVDC Traction Power System on MPSoC](papers/KNJRSBSA-liang-real-time-device-level-simulation2018.md) | 10.1109/TTE.2018.2823059 |
+| 2018 | `KNJRSBSA` | [Real-Time Device-Level Simulation of MMC-Based MVDC Traction Power System on MPSoC](papers/KNJRSBSA-liang-real-time-device-level-simulation2018.md) | 10.1109/tte.2018.2823059 |
 | 2018 | `C95T96KI` | [Real-Time FEM Computation of Nonlinear Magnetodynamics of Moving Structures on FPGA for HIL Emulation](papers/C95T96KI-jandaghi-real-time-femcomputation2018a.md) | 10.1109/tie.2018.2801843 |
 | 2018 | `2REETHNT` | [Real-Time FPGA-RTDS Co-Simulator for Power Systems](papers/2REETHNT-yang-2018.md) | 10.1109/ACCESS.2018.2862893 |
 | 2018 | `BHAH8H6B` | [电力系统高效电磁暂态仿真技术综述](papers/BHAH8H6B-dong-yi-feng-dian-li-xi-tong-gao-xiao-dian-ci-zan-tai-fang-zhen-ji-shu-zong-shu2018.md) | 10.13334/j.0258-8013.pcsee.171055 |
