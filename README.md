@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（671）
+## 全部精读卡（672）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -641,6 +641,7 @@
 | 2010 | `2H38QFKG` | [MATE Network Tearing Techniques for Multiprocessor Solution of Large Power System Networks](papers/2H38QFKG-tomim-2010-mate-network-tearing.md) | 10.1109/pes.2010.5590110 |
 | 2009 | `NNQJ9I74` | [Block Latency Insertion Method (Block-LIM) for Fast Transient Simulation of Tightly Coupled Transmission Lines](papers/NNQJ9I74-sekine-2009-block-latency-insertion-block.md) | 10.1109/isemc.2009.5284611 |
 | 2009 | `HZWN86RV` | [FPGA-Based Real-Time EMTP](papers/HZWN86RV-yuan-fpgabased-real-time-emtp2008.md) | 10.1109/tpwrd.2008.923392 |
+| 2009 | `UI6IX9NH` | [Implementation and Validation of a Five-Level STATCOM Model in the RTDS Small Time-Step Environment](papers/UI6IX9NH-qi-2009-implementation-validation-five-level.md) | 10.1109/pes.2009.5275691 |
 | 2009 | `SGWQSPGM` | [Multirate Analysis Method for a Power Electronic System by Circuit Partitioning](papers/SGWQSPGM-kato-2009-multirate-power-electronic-system.md) | 10.1109/tpel.2009.2030959 |
 | 2009 | `B5F7FGPC` | [Numerical Integration by the 2-Stage Diagonally Implicit Runge-Kutta Method for Electromagnetic Transient Simulations](papers/B5F7FGPC-noda-numerical-integration2-stage2008.md) | 10.1109/tpwrd.2008.923397 |
 | 2009 | `XZ4K553B` | [Parallel solution of large power system networks using the Multi-Area Thévenin Equivalents (MATE) algorithm](papers/XZ4K553B-tomim-2009-mate-parallel-solution.md) | 10.1016/J.IJEPES.2009.02.002 |
