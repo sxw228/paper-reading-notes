@@ -334,7 +334,7 @@
 | 2023 | `IIP2G4XE` | [Basics of Electromagnetic Transients](papers/IIP2G4XE-ma-basics-electromagnetic-transients2023.md) | 10.1109/mele.2023.3320485 |
 | 2023 | `ECLDNFNT` | [Compact Real-time Simulator with Spatial-temporal Parallel Design for Large-scale Wind Farms](papers/ECLDNFNT-fu-2023-compact-real-time-simulator-spatial-temporal-parallel-large-scale-wind-farms.md) | 10.17775/cseejpes.2021.00200 |
 | 2023 | `I7PMA3DJ` | [Compensation Method for Parallel and Iterative Real-Time Simulation of Electromagnetic Transients](papers/I7PMA3DJ-bruned-2023-compensation-method-parallel-iterative-real-time-simulation-electromagnetic.md) | 10.1109/TPWRD.2023.3238422 |
-| 2023 | `SWBQS25Q` | [Comprehensive Mapping of Continuous/Switching Circuits in CCM and DCM to Machine Learning Domain Using Homogeneous Graph Neural Networks](papers/SWBQS25Q-khamis-agamy-2023-homogeneous-gnn-circuits.md) | — |
+| 2023 | `SWBQS25Q` | [Comprehensive Mapping of Continuous/Switching Circuits in CCM and DCM to Machine Learning Domain Using Homogeneous Graph Neural Networks](papers/SWBQS25Q-khamis-agamy-2023-homogeneous-gnn-circuits.md) | 10.1109/ojcas.2023.3234244 |
 | 2023 | `FDV3X6A2` | [DAE-PINN: a physics-informed neural network model for simulating differential algebraic equations with application to power networks](papers/FDV3X6A2-moya-2022-dae-pinn-physics-informed.md) | 10.1007/s00521-022-07886-y |
 | 2023 | `TEICSRA9` | [Defect Analysis of a Non-Iterative Co-Simulation](papers/TEICSRA9-glumac-2023-defect-analysis-cosimulation.md) | 10.3390/math11061342 |
 | 2023 | `CUCXEQHE` | [Detailed Parametric Modeling of AC–DC Converters for EMT Simulators](papers/CUCXEQHE-hosseinian-detailed-parametric-modeling2023a.md) | 10.1109/ojpel.2023.3328112 |
