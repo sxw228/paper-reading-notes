@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（559）
+## 全部精读卡（560）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -211,6 +211,7 @@
 | 2025 | `2ZWWBPPS` | [VeriOpt: PPA-Aware High-Quality Verilog Generation via Multi-Role LLMs](papers/2ZWWBPPS-tasnia-2025-veriopt-ppa-verilog.md) | 10.1109/ICCAD66269.2025.11240771 |
 | 2025 | `VMA4QLDG` | [wa-hls4ml: A Benchmark and Surrogate Models for hls4ml Resource and Latency Estimation](papers/VMA4QLDG-hawks-2025-wa-hls4ml.md) | 10.48550/arxiv.2511.05615 |
 | 2025 | `5CT7KTF3` | [万兆以太网高带宽低延迟接口的 FPGA 轻量化设计：论文精读](papers/5CT7KTF3-song-2025-10gbe-fpga-interface.md) | — |
+| 2025 | `H5YRQQDT` | [基于联结神经网络的电力电子开关暂态模型及实时仿真方法](papers/H5YRQQDT-weng-2025-connected-neural-network-switch-transient.md) | 10.7500/AEPS20250114004 |
 | 2025 | `SUQHQV9B` | [面向实时电力系统仿真的可扩展中央处理器-现场可编程门阵列异构集群](papers/SUQHQV9B-2025-scalable-cpu-fpga-heterogeneous-cluster.md) | 10.11999/JEIT250355 |
 | 2024 | `BN4C9XBE` | [A Controller HIL Testing Approach of High Switching Frequency Power Converter via Slower-Than-Real-Time Simulation](papers/BN4C9XBE-bai-2024-controller-hil-testing-approach-high-switching-frequency-power.md) | 10.1109/TIE.2023.3321992 |
 | 2024 | `QBIDR8AW` | [A Data-Driven Modeling Method of Virtual Synchronous Generator Based on LSTM Neural Network](papers/QBIDR8AW-tian-2023-data-driven-modeling-method-virtual-synchronous-generator-lstm.md) | 10.1109/tii.2023.3333673 |
