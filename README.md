@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（639）
+## 全部精读卡（640）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -480,6 +480,7 @@
 | 2021 | `BME3QXGI` | [基于 FPGA 的电力电子系统实时仿真算法](papers/BME3QXGI-wang-ran-ji-yu-fpgade-dian-li-dian-zi-xi-tong-shi-shi-fang-zhen-suan-fa2021.md) | — |
 | 2020 | `RQUEF5PX` | [A Device-Level Transient Modeling Approach for the FPGA-Based Real-Time Simulation of Power Converters](papers/RQUEF5PX-bai-device-level-transient-modeling2020.md) | 10.1109/tpel.2019.2918590 |
 | 2020 | `8BIZE27F` | [A Direct Mapped Method for Accurate Modeling and Real-Time Simulation of High Switching Frequency Resonant Converters](papers/8BIZE27F-chalangar-direct-mapped-method2021.md) | — |
+| 2020 | `PFVR444G` | [A General Interpolated Model of Voltage Source Converters for Real-time Simulation and HIL Test Applications](papers/PFVR444G-li-2020-general-interpolated-model-voltage.md) | 10.1109/ecce44975.2020.9235715 |
 | 2020 | `EZGA894Q` | [A Latency-Insensitive Design Approach to Programmable FPGA-Based Real-Time Simulators](papers/EZGA894Q-montano-2020-latency-insensitive-programmable-fpga-real-time-simulators.md) | 10.3390/electronics9111838 |
 | 2020 | `3I3CW3CP` | [A multi-area Thevenin equivalent based multi-rate co-simulation for control design of practical LCC HVDC system](papers/3I3CW3CP-li-2020-multi-area-thevenin-equivalent.md) | 10.1016/j.ijepes.2019.105479 |
 | 2020 | `5U6PBZ3T` | [A Pulse-Source-Pair-Based AC/DC Interactive Simulation Approach for Multiple-VSC Grids](papers/5U6PBZ3T-yu-2020-pulse-source-pair-acdc.md) | 10.1109/TPWRD.2020.2984275 |
