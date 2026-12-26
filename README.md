@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（657）
+## 全部精读卡（658）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -578,6 +578,7 @@
 | 2016 | `IJ2X26E6` | [A Real-time Simulation Algorithm for Power Electronics Circuit Considering Multiple Switching Events and Its Application on PXI Platform](papers/IJ2X26E6-ji-2016-real-time-simulation-algorithm.md) | 10.1109/eeeic.2016.7555808 |
 | 2016 | `WIFUHPW8` | [ADC-Based Embedded Real-Time Simulator of a Power Converter Implemented in a Low-Cost FPGA: Application to a Fault-Tolerant Control of a Grid-Connected Voltage-Source Rectifier](papers/WIFUHPW8-dagbagi-adcbased-embedded-real-time2016.md) | 10.1109/tie.2015.2491883 |
 | 2016 | `TX8IWQ2Z` | [An Advanced HIL Simulation Battery Model for Battery Management System Testing](papers/TX8IWQ2Z-barreras-advanced-hilsimulation2016.md) | 10.1109/TIA.2016.2585539 |
+| 2016 | `NB2RCZH3` | [An Analysis of High-Current Events Observed on Xilinx 7-Series and UltraScale Field-Programmable Gate Arrays](papers/NB2RCZH3-lee-2016-high-current-events-observed.md) | 10.1109/nsrec.2016.7891703 |
 | 2016 | `7LL6IPW5` | [An automated FPGA real-time simulator for power electronics and power systems electromagnetic transient applications](papers/7LL6IPW5-razzaghi-2016-automated-fpga-real-time.md) | 10.1016/j.epsr.2016.07.022 |
 | 2016 | `KVPMC7K7` | [An Equivalent Circuit Method for Modelling and Simulation of Modular Multilevel Converters in Real-Time HIL Test Bench](papers/KVPMC7K7-li-equivalent-circuit-method2016a.md) | 10.1109/tpwrd.2016.2541461 |
 | 2016 | `CAT5QBIK` | [Characteristics and Design of Power Hardware-in-the-Loop Simulations for Electrical Power Systems](papers/CAT5QBIK-lauss-characteristics-design-power2015a.md) | 10.1109/TIE.2015.2464308 |
