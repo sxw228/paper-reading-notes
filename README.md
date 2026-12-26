@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（636）
+## 全部精读卡（637）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -465,6 +465,7 @@
 | 2021 | `KM5UI4TW` | [Hyper-optimized tensor network contraction](papers/KM5UI4TW-hyperoptimized-tensor-network-contraction.md) | 10.22331/q-2021-03-15-410 |
 | 2021 | `AZ5ZRE53` | [Physics-informed machine learning](papers/AZ5ZRE53-karniadakis-2021-physics-informed-machine-learning.md) | 10.1038/s42254-021-00314-5 |
 | 2021 | `QAK8WI6Z` | [Physics-Informed Neural Networks with Hard Constraints for Inverse Design](papers/QAK8WI6Z-lu-2021-physics-informed-neural-networks.md) | 10.1137/21m1397908 |
+| 2021 | `26Y5S6NV` | [Power Converter Half-bridge Models in the Light of Real-time FPGA Implementation](papers/26Y5S6NV-alsarayreh-2021-power-converter-half-bridge.md) | 10.1109/pemc48073.2021.9432622 |
 | 2021 | `ED5BJCGQ` | [Pure Tensor Program Rewriting via Access Patterns (Representation Pearl)](papers/ED5BJCGQ-glenside-access-patterns.md) | 10.1145/3460945.3464953 |
 | 2021 | `KNNWTF78` | [Real-Time Electromagnetic Transient Simulation of Multi-Terminal HVDC–AC Grids Based on GPU](papers/KNNWTF78-sun-2021-gpu-mtdc-realtime-emt.md) | 10.1109/tie.2020.3005059 |
 | 2021 | `TSRQUTF7` | [Real-time Model Development of the IEEE Benchmark Distribution Feeder Test System for Microgrid Stability and Controls](papers/TSRQUTF7-nademi-2021-realtime-ieee-distribution-feeder.md) | 10.1109/IECON48115.2021.9589817 |
