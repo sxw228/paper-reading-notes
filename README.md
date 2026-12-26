@@ -573,7 +573,7 @@
 | 2013 | `ENI8NE24` | [Comprehensive Real-Time Simulation of the Smart Grid](papers/ENI8NE24-guo-comprehensive-real-time-simulation2013a.md) | 10.1109/tia.2013.2240642 |
 | 2013 | `KTMEQFWG` | [Fault Detection and Isolation in Low-Voltage DC-Bus Microgrid System](papers/KTMEQFWG-2013-fault-detection-and-isolation-in-low-voltage-dc-bus-microgrid-system.md) | 10.1109/TPWRD.2013.2243478 |
 | 2013 | `PDBMVXQ8` | [FPGA model of a High-frequency Power Electronic Converter in an RTDS Power System Co-simulation](papers/PDBMVXQ8-meka-2013-fpga-model-high-frequency.md) | 10.1109/ests.2013.6523714 |
-| 2013 | `HKDKQIIF` | [Inclusion of Rational Models in an Electromagnetic Transients Program: Y-Parameters, Z-Parameters, S-Parameters, Transfer Functions](papers/HKDKQIIF-gustavsen-inclusion-rational-models2013a.md) | — |
+| 2013 | `HKDKQIIF` | [Inclusion of Rational Models in an Electromagnetic Transients Program: Y-Parameters, Z-Parameters, S-Parameters, Transfer Functions](papers/HKDKQIIF-gustavsen-inclusion-rational-models2013a.md) | 10.1109/tpwrd.2013.2247067 |
 | 2013 | `QHCBGXCQ` | [Kron Reduction of Graphs With Applications to Electrical Networks](papers/QHCBGXCQ-dorfler-2013-kron-reduction.md) | 10.1109/TCSI.2012.2215780 |
 | 2013 | `JCK2ZZKM` | [Multi-FPGA digital hardware design for detailed large-scale real-time electromagnetic transient simulation of power systems](papers/JCK2ZZKM-chen-multi-fpgadigital-hardware2013.md) | 10.1049/iet-gtd.2012.0374 |
 | 2012 | `2DGZK4WE` | [Power System Simulation Algorithms for Parallel Computer Architectures](papers/2DGZK4WE-dufour-2012-power-system-simulation-algorithms.md) | 10.1109/pesgm.2012.6344986 |
