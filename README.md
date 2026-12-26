@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（642）
+## 全部精读卡（643）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -527,6 +527,7 @@
 | 2019 | `TDASIRP2` | [Multi-FPGA Solution for Large Power Systems and Microgrids Real Time Simulation](papers/TDASIRP2-yamane-2019-multi-fpga-solution-large-power-systems.md) | 10.1109/CPERE45374.2019.8980066 |
 | 2019 | `HPZ9E4SV` | [Multi-Rate Mixed-Solver for Real-Time Nonlinear Electromagnetic Transient Emulation of AC/DC Networks on FPGA-MPSoC Architecture](papers/HPZ9E4SV-duan-2019-multirate-mixed-solver-fpga-mpsoc.md) | 10.1109/JPETS.2019.2933250 |
 | 2019 | `3PPP5QMG` | [PHIL多速率分区接口：用靠近硬件的快速数字网络扩大可观测动态带宽](papers/3PPP5QMG-2019-multirate-partitioning-interface-for-enhanced-stability-of-power-hardware-in-the-loop-real-time.md) | 10.1109/TIE.2018.2826482 |
+| 2019 | `HPIWXXHS` | [Proton-induced radiation effects in the I/O blocks of an SRAM-based FPGA](papers/HPIWXXHS-placinta-2019-proton-induced-radiation-effects.md) | 10.1088/1748-0221/14/10/t10001 |
 | 2019 | `FRVFRSGX` | [Real-Time Modeling and Simulation of Electric Vehicle Battery Charger on FPGA](papers/FRVFRSGX-bai-2019-realtime-ev-charger-fpga.md) | 10.1109/isie.2019.8781109 |
 | 2019 | `MVM9WQ5V` | [Real-Time Multi-FPGA Simulation of Energy Conversion Systems](papers/MVM9WQ5V-milton-2019-lb-lmc-multi-fpga.md) | 10.1109/TEC.2019.2938811 |
 | 2019 | `DESMS3TW` | [Real-time simulation of large-scale HTS systems: multi-scale and homogeneous models using the T–A formulation](papers/DESMS3TW-berrospe-juarez-realtime-simulation-largescale2019a.md) | 10.1088/1361-6668/ab0d66 |
