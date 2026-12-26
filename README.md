@@ -190,7 +190,7 @@
 | 2025 | `7QTTC8RG` | [Parallel multi-rate simulation scheme for modular multilevel converter-based high-voltage direct current with accurate simulation of high-frequency characteristics and field programmable gate array-based implementation](papers/7QTTC8RG-liu-2025-parallel-multi-rate-mmc-hvdc-fpga.md) | 10.1049/hve2.12418 |
 | 2025 | `QTJ8TPPD` | [Partial Refactorization Techniques for Electromagnetic Transient Simulations](papers/QTJ8TPPD-bruned-2025-partial-refactorization.md) | 10.1109/TPWRD.2025.3574482 |
 | 2025 | `S4QT4BDU` | [PE-GPT: A New Paradigm for Power Electronics Design](papers/S4QT4BDU-lin-2025-pe-gpt-power-electronics-design.md) | 10.1109/TIE.2024.3454408 |
-| 2025 | `AF87BKAC` | [Physics Informed Neural Network—Estimated Circuit Parameter Adaptive Modulation of DAB](papers/AF87BKAC-dey-2025-physics-informed-neural-network-estimated-circuit.md) | — |
+| 2025 | `AF87BKAC` | [Physics Informed Neural Network—Estimated Circuit Parameter Adaptive Modulation of DAB](papers/AF87BKAC-dey-2025-physics-informed-neural-network-estimated-circuit.md) | 10.1109/tpel.2025.3574873 |
 | 2025 | `WKMTRQDG` | [Physics-Informed Learning of Proprietary Inverter Models for Grid Dynamic Studies](papers/WKMTRQDG-kwon-2025-physics-informed-learning-proprietary.md) | 10.48550/arxiv.2507.15259 |
 | 2025 | `C383FE7J` | [Physics-Informed Neural Networks in Grid-Connected Inverters: A Review](papers/C383FE7J-mahdouri-2025-physics-informed-neural-networks.md) | 10.3390/en18205441 |
 | 2025 | `C7ZKPZ5S` | [Physics-Integrated Hybrid Modelling of GaN HEMTs Using PFNN and RLC-Based Circuit Co-Simulation for Accurate Switching Dynamics](papers/C7ZKPZ5S-saxena-2025-physics-integrated-hybrid-modelling.md) | 10.1109/giest66547.2025.11387288 |
