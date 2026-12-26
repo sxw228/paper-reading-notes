@@ -716,7 +716,7 @@
 | 1989 | `B49IQ77A` | [Suppression of Numerical Oscillations in the EMTP](papers/B49IQ77A-marti-suppression-numerical-oscillations1989.md) | 10.1109/59.193849 |
 | 1989 | `U6HIF8TT` | [Task Scheduling for Parallel Sparse Cholesky Factorization](papers/U6HIF8TT-geist-ng-1989-parallel-sparse-cholesky-scheduling.md) | 10.1007/bf01407861 |
 | 1986 | `AENDB4TU` | [Computational models and task scheduling for parallel sparse Cholesky factorization](papers/AENDB4TU-liu-1986-computational-models-task-scheduling.md) | 10.1016/0167-8191(86)90014-1 |
-| 1981 | `MGI4MS4J` | [The Maximum Sampling Rate of Digital Filters Under Hardware Speed Constraints](papers/MGI4MS4J-renfors-1981-maximum-sampling-rate.md) | — |
+| 1981 | `MGI4MS4J` | [The Maximum Sampling Rate of Digital Filters Under Hardware Speed Constraints](papers/MGI4MS4J-renfors-1981-maximum-sampling-rate.md) | 10.1109/tcs.1981.1084972 |
 | 1974 | `BR8MRFK8` | [Computation of Electromagnetic Transients](papers/BR8MRFK8-dommel-computation-electromagnetic-transients1974a.md) | 10.1109/proc.1974.9550 |
 | 1971 | `CT8HAT9V` | [Nonlinear and Time-Varying Elements in Digital Simulation of Electromagnetic Transients](papers/CT8HAT9V-dommel-nonlinear-time-varying-elements1971.md) | 10.1109/tpas.1971.292905 |
 | 1969 | `3MTIVAU5` | [Digital Computer Solution of Electromagnetic Transients in Single- and Multiphase Networks](papers/3MTIVAU5-dommel-digital-computer-solution1969.md) | 10.1109/tpas.1969.292459 |
