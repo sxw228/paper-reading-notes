@@ -351,7 +351,7 @@
 | 2023 | `6JSNDWH8` | [HGBO-DSE: Hierarchical GNN and Bayesian Optimization based HLS Design Space Exploration](papers/6JSNDWH8-hgbo-dse-hls.md) | 10.1109/icfpt59805.2023.00017 |
 | 2023 | `KMA5XUKW` | [Impedance Reshaping Method of DFIG System Based on Compensating Rotor Current Dynamic to Eliminate PLL Influence](papers/KMA5XUKW-xiong-2023-impedance-reshaping-method-dfig-system-compensating-rotor-current.md) | 10.1109/tpel.2023.3346042 |
 | 2023 | `Q5W4UKM2` | [Improved Interpolation Algorithm Accounting for Multiple Switching Actions and Reinitialization](papers/Q5W4UKM2-cao-improved-interpolation-algorithm2023.md) | 10.1109/etfg55873.2023.10408552 |
-| 2023 | `ZFMDNBXF` | [Manticore：用 Static Bulk-Synchronous Parallelism 加速 RTL 仿真](papers/ZFMDNBXF-emami-2023-manticore-static-bsp.md) | — |
+| 2023 | `ZFMDNBXF` | [Manticore: Hardware-Accelerated RTL Simulation with Static Bulk-Synchronous Parallelism](papers/ZFMDNBXF-emami-2023-manticore-static-bsp.md) | 10.1145/3623278.3624750 |
 | 2023 | `P7CRNXAX` | [Massively Parallel Modeling of Battery Energy Storage Systems for AC/DC Grid High-Performance Transient Simulation](papers/P7CRNXAX-lin-2022-massively-parallel-modeling-of-battery-energy-storage-systems-for-ac-dc-grid.md) | 10.1109/tpwrs.2022.3196286 |
 | 2023 | `VJ32BAX6` | [Modeling Methodology Based on Fast and Refined Neural Networks for Non-Isolated DC–DC Converters With Configurable Parameter Settings](papers/VJ32BAX6-ge-2023-modeling-methodology-fast-refined.md) | 10.1109/jetcas.2023.3251692 |
 | 2023 | `TSXICTYN` | [MSDF-SGD：面向任意精度训练的最高有效位优先随机梯度下降](papers/TSXICTYN-song-msdfsgdmost-significant-digit-first2023.md) | — |
