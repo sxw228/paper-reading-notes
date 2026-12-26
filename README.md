@@ -519,6 +519,7 @@
 | 2020 | `65GH88NM` | [Real-Time Simulation-Based Testing of Modern Energy Systems: A Review and Discussion](papers/65GH88NM-benigni-real-time-simulation-based-testing2020a.md) | 10.1109/mie.2019.2957996 |
 | 2020 | `C6WAFSRS` | [Review of Real-time Simulation of Power Electronics](papers/C6WAFSRS-li-review-realtime-simulation2020.md) | 10.35833/mpce.2018.000560 |
 | 2020 | `RSKIIMX9` | [SPORES: Sum-Product Optimization via Relational Equality Saturation for Large Scale Linear Algebra](papers/RSKIIMX9-spores-relational-equality-saturation.md) | 10.14778/3407790.3407799 |
+| 2020 | `8T74QJF5` | [Towards Higher Performance and Robust Compilation for CGRA Modulo Scheduling](papers/8T74QJF5-robust-cgra-modulo-scheduling.md) | 10.1109/tpds.2020.2989149 |
 | 2020 | `48FKD8EU` | [Use of efficient task allocation algorithm for parallel real-time EMT simulation](papers/48FKD8EU-bruned-use-efficient-task2020b.md) | 10.1016/j.epsr.2020.106604 |
 | 2019 | `P2SAJ8VM` | [A Fast and Stable Method for Modeling Generalized Nonlinearities in Power Electronic Circuit Simulation and Its Real-Time Implementation](papers/P2SAJ8VM-huang-fast-stable-method2018.md) | 10.1109/tpel.2018.2851570 |
 | 2019 | `WV2NL3DR` | [A Generalized Associated Discrete Circuit Model of Power Converters in Real-Time Simulation](papers/WV2NL3DR-wang-generalized-associated-discrete2019.md) | 10.1109/tpel.2018.2845658 |
@@ -710,7 +711,6 @@
 | — | `M99XG4W2` | [Ansor: Generating High-Performance Tensor Programs for Deep Learning](papers/M99XG4W2-ansor-tensor-programs.md) | — |
 | — | `UIAINUF3` | [Better Together: Unifying Datalog and Equality Saturation](papers/UIAINUF3-egglog-better-together.md) | — |
 | — | `MP9ZE98M` | [Heterogeneous Real-Time Co-Emulation for Communication-Enabled Global Control of AC/DC Grid Integrated With Renewable Energy](papers/MP9ZE98M-zotero-item-941.md) | — |
-| — | `8T74QJF5` | [Towards Higher Performance and Robust Compilation for CGRA Modulo Scheduling](papers/8T74QJF5-robust-cgra-modulo-scheduling.md) | — |
 
 ## 维护
 
