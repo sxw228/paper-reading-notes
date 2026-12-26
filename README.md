@@ -491,7 +491,7 @@
 | 2019 | `WV2NL3DR` | [A Generalized Associated Discrete Circuit Model of Power Converters in Real-Time Simulation](papers/WV2NL3DR-wang-generalized-associated-discrete2019.md) | — |
 | 2019 | `V68XCBXG` | [A Network Analysis Modeling Method of the Power Electronic Converter for Hardware-in-the-Loop Application](papers/V68XCBXG-liu-network-analysis-modeling.md) | 10.1109/TTE.2019.2932959 |
 | 2019 | `YQDA3CV2` | [A new SRF-based power angle control method for UPQC-DG to integrate solar PV into grid](papers/YQDA3CV2-patel-new-srfbased-power2019.md) | 10.1002/etep.2667 |
-| 2019 | `IGYGRYEQ` | [A parallel modular computing approach to real-time simulation of multiple fuel cells hybrid power system](papers/IGYGRYEQ-zhang-parallel-modular-computing2019.md) | — |
+| 2019 | `IGYGRYEQ` | [A parallel modular computing approach to real-time simulation of multiple fuel cells hybrid power system](papers/IGYGRYEQ-zhang-parallel-modular-computing2019.md) | 10.1002/er.4515 |
 | 2019 | `HU6EPHSB` | [Adaptive Power System Emergency Control using Deep Reinforcement Learning](papers/HU6EPHSB-huang-2019-adaptive-power-system-emergency.md) | 10.48550/arxiv.1903.03712 |
 | 2019 | `BB9CSDWX` | [An Efficient Hierarchical Zonal Method for Large-Scale Circuit Simulation and Its Real-Time Application on More Electric Aircraft Microgrid](papers/BB9CSDWX-huang-efficient-hierarchical-zonal2019a.md) | 10.1109/tie.2018.2870366 |
 | 2019 | `N35N4HZE` | [An FPGA-Based IGBT Behavioral Model With High Transient Resolution for Real-Time Simulation of Power Electronic Circuits](papers/N35N4HZE-bai-fpgabased-igbtbehavioral2019.md) | — |
