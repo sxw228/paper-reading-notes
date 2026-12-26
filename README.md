@@ -336,7 +336,7 @@
 | 2023 | `PCB9KZG3` | [Parallel kernel solver of an FPGA-based real-time simulator for active distribution networks](papers/PCB9KZG3-li-2022-parallel-kernel-solver.md) | 10.1049/rpg2.12462 |
 | 2023 | `B66UA99I` | [Parallelization of EMT simulations for integration of inverter-based resources](papers/B66UA99I-ouafi-2023-parallelization-emt-simulations-integration.md) | 10.1016/j.epsr.2023.109641 |
 | 2023 | `PIZZEKQZ` | [Physics-Informed Neural Network Based Online Impedance Identification of Voltage Source Converters](papers/PIZZEKQZ-zhang-2023-physics-informed-neural-network-online-impedance-identification-voltage.md) | 10.1109/TIE.2022.3177791 |
-| 2023 | `SKEEWQ9V` | [Portal Analysis Approach Used for the Efficient Electromagnetic Transient (EMT) Simulation of Power Electronic Systems](papers/SKEEWQ9V-gao-portal-analysis-approach2023.md) | — |
+| 2023 | `SKEEWQ9V` | [Portal Analysis Approach Used for the Efficient Electromagnetic Transient (EMT) Simulation of Power Electronic Systems](papers/SKEEWQ9V-gao-portal-analysis-approach2023.md) | 10.1109/tpwrd.2023.3305035 |
 | 2023 | `3JKFFHEW` | [Power flow decoupling method of triple-active-bridge converter for islanding mode operation in DC microgrid systems](papers/3JKFFHEW-bempah-2022-power-flow-decoupling-triple.md) | 10.1007/s43236-022-00528-5 |
 | 2023 | `WZD5RAVE` | [Power System Recovery from Momentary Cessation with Transient Stability Improvement](papers/WZD5RAVE-savastianov-2023-power-system-recovery-from-momentary-cessation-transient-stability.md) | — |
 | 2023 | `CKMGIXXY` | [Real-Time HIL Emulation of DRM With Machine Learning Accelerated WBG Device Models](papers/CKMGIXXY-zhang-real-time-hilemulation2023.md) | 10.1109/OJPEL.2023.3297449 |
