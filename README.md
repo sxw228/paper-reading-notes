@@ -146,7 +146,7 @@
 | 2025 | `QGBJPJEI` | [CRUSH: A Credit-Based Approach for Functional Unit Sharing in Dynamically Scheduled HLS](papers/QGBJPJEI-crush-dynamic-hls.md) | 10.1145/3669940.3707273 |
 | 2025 | `WIC6Y9WI` | [Data-driven dynamic modeling for inverter-based resources using neural networks](papers/WIC6Y9WI-yang-data-driven-dynamic-modeling2025.md) | 10.1038/s41467-025-66604-z |
 | 2025 | `23XSBNW6` | [Data-Driven Modeling of Modular Multilevel Converters Based on HHT and CNN-LSTM-AM Neural Network](papers/23XSBNW6-data-driven-mmc-hht-cnn-lstm-am.md) | 10.1109/TIE.2024.3433509 |
-| 2025 | `39XCSPF6` | [Data-Enabled Finite State Predictive Control for Power Converters via Adaline Neural Network](papers/39XCSPF6-wu-2025-data-enabled-finite-state-predictive-control.md) | — |
+| 2025 | `39XCSPF6` | [Data-Enabled Finite State Predictive Control for Power Converters via Adaline Neural Network](papers/39XCSPF6-wu-2025-data-enabled-finite-state-predictive-control.md) | 10.1109/tie.2024.3413837 |
 | 2025 | `8KSTAJ2W` | [Demonstration of Grid-Forming Controls in Hybrid AC/DC Grid in a Real-Time PHiL Environment](papers/8KSTAJ2W-2025-grid-forming-hybrid-acdc-phil.md) | 10.3390/electronics14040730 |
 | 2025 | `ZT7XG5D8` | [Discretized Impedance-Based Modeling of Converter-Interfaced Energy Resources for State-Variable-Based Real-Time EMT Simulators](papers/ZT7XG5D8-vahabzadeh-2025-discretized-impedance-modeling-converter.md) | 10.1109/OJPEL.2024.3525019 |
 | 2025 | `B9CEUDKD` | [Electromagnetic Oscillation Stabilizer for Large-Scale Power Electronics-Dominated Power Systems in LTP Framework - Part I: Functional Derivative-Based Measures of Modal Controllability and Observability](papers/B9CEUDKD-du-2025-electromagnetic-oscillation-stabilizer-large-scale-power.md) | — |
