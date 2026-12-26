@@ -176,6 +176,7 @@
 | 2025 | `2QU5U53K` | [Fast Transient Simulation of System-Level Power Delivery Networks via Parallel Waveform Relaxation](papers/2QU5U53K-moglia-2025-fast-transient-simulation-system-level-power.md) | 10.1109/tcpmt.2024.3410146 |
 | 2025 | `6JIN636Z` | [Fault Current Limiting Control of Solid-State Circuit Breakers for Protection Coordination in DC Distribution](papers/6JIN636Z-2025-fault-current-limiting-control-of-solid-state-circuit-breakers-for-protection-coordination-in-d.md) | 10.1109/ECCE58356.2025.11260405 |
 | 2025 | `RN4D47F6` | [Few-Shot Data-Driven Modeling of Unified Grid Tied VSCs for Multioperation Impedance Identification Based on PINN](papers/RN4D47F6-few-shot-unified-vsc-impedance-pinn.md) | 10.1109/tie.2024.3508059 |
+| 2025 | `E8KGE3K6` | [FexMo: Enabling Fuse Execution Mode for Multi-task CGRAs](papers/E8KGE3K6-fexmo-multitask-cgra.md) | 10.1145/3725843.3756019 |
 | 2025 | `TVEYNHN9` | [Fine-grained hardware resource optimization and design for FPGA-based real-time simulation of large-scale renewable energy generations](papers/TVEYNHN9-li-2025-fine-grained-hardware-resource-optimization.md) | 10.1016/j.ijepes.2025.110754 |
 | 2025 | `3HJ3S9GJ` | [Flexible, Scalable FPGA-based Real-Time Simulation Model for Solid-State Transformer Studies](papers/3HJ3S9GJ-2025-flexible-scalable-fpga-based-real-time-simulation-model-for-solid-state-transformer-studies.md) | 10.1109/ECCE58356.2025.11260145 |
 | 2025 | `UXCRX7BC` | [FPGA Accelerated Large-Scale State-Space Equations for Multi-Converter Systems](papers/UXCRX7BC-fpga-accelerated-large-scale-state-space-equations.md) | 10.3390/electronics14193966 |
@@ -701,7 +702,6 @@
 | — | `M99XG4W2` | [Ansor: Generating High-Performance Tensor Programs for Deep Learning](papers/M99XG4W2-ansor-tensor-programs.md) | — |
 | — | `UIAINUF3` | [Better Together: Unifying Datalog and Equality Saturation](papers/UIAINUF3-egglog-better-together.md) | — |
 | — | `NBCEH6H6` | [Fast and Optimal Extraction for Sparse Equality Graphs](papers/NBCEH6H6-fast-optimal-egraph-extraction.md) | — |
-| — | `E8KGE3K6` | [FexMo: Enabling Fuse Execution Mode for Multi-task CGRAs](papers/E8KGE3K6-fexmo-multitask-cgra.md) | — |
 | — | `TDSNVDUI` | [Free Join: Unifying Worst-Case Optimal and Traditional Joins](papers/TDSNVDUI-free-join.md) | — |
 | — | `MP9ZE98M` | [Heterogeneous Real-Time Co-Emulation for Communication-Enabled Global Control of AC/DC Grid Integrated With Renewable Energy](papers/MP9ZE98M-zotero-item-941.md) | — |
 | — | `JHKPT5RD` | [Large-scale periodic scheduling in time-sensitive networks](papers/JHKPT5RD-large-scale-periodic-scheduling-tsn.md) | — |
