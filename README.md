@@ -442,6 +442,7 @@
 | 2022 | `6ZEYBA3W` | [直驱风力发电单元的电磁暂态半隐式延迟解耦与仿真方法](papers/6ZEYBA3W-yao-shu-jun-zhi-qu-feng-li-fa-dian-dan-yuan-de-dian-ci-zan-tai-ban-yin-shi-yan-chi-jie-ou-yu-fang-zhen-fang-fa2022.md) | 10.13334/j.0258-8013.pcsee.211026 |
 | 2021 | `X94X5Q8F` | [A Low Latency Parallel Bus Interface for High-Speed multi-FPGA RT-Simulations](papers/X94X5Q8F-difronzo-2021-low-latency-parallel-bus-multi-fpga.md) | 10.1109/ESTS49166.2021.9512344 |
 | 2021 | `UU5787M5` | [A Multiport DC Solid-State Transformer for MVDC Integration Interface of Multiple Distributed Energy Sources and DC Loads in Distribution Network](papers/UU5787M5-zhuang-2021-a-multi-port-dc-solid-state-transformer-for-mvdc-integration-interface-of.md) | 10.1109/TPEL.2021.3105528 |
+| 2021 | `5U6PBZ3T` | [A Pulse-Source-Pair-Based AC/DC Interactive Simulation Approach for Multiple-VSC Grids](papers/5U6PBZ3T-yu-2020-pulse-source-pair-acdc.md) | 10.1109/tpwrd.2020.2984275 |
 | 2021 | `FPWIN5VD` | [A Review of Solid-State Circuit Breakers](papers/FPWIN5VD-2021-a-review-of-solid-state-circuit-breakers.md) | 10.1109/TPEL.2020.3003358 |
 | 2021 | `TN8II5N7` | [A Review on the Device-Level Real-Time Simulation of Power Electronic Converters: Motivations for Improving Performance](papers/TN8II5N7-bai-2021-review-device-level-real.md) | 10.1109/mie.2020.2989834 |
 | 2021 | `AMTY4M96` | [Accurate and Stable Hardware-in-the-Loop (HIL) Real-Time Simulation of Integrated Power Electronics and Power Systems](papers/AMTY4M96-lauss-accurate-stable-hardwareinthe-loop2021.md) | 10.1109/tpel.2020.3040071 |
@@ -493,7 +494,6 @@
 | 2020 | `PFVR444G` | [A General Interpolated Model of Voltage Source Converters for Real-time Simulation and HIL Test Applications](papers/PFVR444G-li-2020-general-interpolated-model-voltage.md) | 10.1109/ecce44975.2020.9235715 |
 | 2020 | `EZGA894Q` | [A Latency-Insensitive Design Approach to Programmable FPGA-Based Real-Time Simulators](papers/EZGA894Q-montano-2020-latency-insensitive-programmable-fpga-real-time-simulators.md) | 10.3390/electronics9111838 |
 | 2020 | `3I3CW3CP` | [A multi-area Thevenin equivalent based multi-rate co-simulation for control design of practical LCC HVDC system](papers/3I3CW3CP-li-2020-multi-area-thevenin-equivalent.md) | 10.1016/j.ijepes.2019.105479 |
-| 2020 | `5U6PBZ3T` | [A Pulse-Source-Pair-Based AC/DC Interactive Simulation Approach for Multiple-VSC Grids](papers/5U6PBZ3T-yu-2020-pulse-source-pair-acdc.md) | 10.1109/TPWRD.2020.2984275 |
 | 2020 | `M99XG4W2` | [Ansor: Generating High-Performance Tensor Programs for Deep Learning](papers/M99XG4W2-ansor-tensor-programs.md) | — |
 | 2020 | `9DBTAXC4` | [Black-Box Modelling of a DC-DC Buck Converter Based on a Recurrent Neural Network](papers/9DBTAXC4-duenas-2020-black-box-modelling-dc.md) | 10.1109/icit45562.2020.9067098 |
 | 2020 | `6VBBGPVG` | [Comprehensive Modeling of Large Photovoltaic Systems for Heterogeneous Parallel Transient Simulation of Integrated AC/DC Grid](papers/6VBBGPVG-lin-2020-large-pv-heterogeneous-gpu-emt.md) | 10.1109/tec.2020.2966729 |
