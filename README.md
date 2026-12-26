@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（555）
+## 全部精读卡（556）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -54,6 +54,7 @@
 | 2026 | `B55NXSRW` | [Design and Implementation of a Large Language Model-Driven Electromagnetic Transient Simulation System Based on the Model Context Protocol](papers/B55NXSRW-gao-2026-mcp-emt-simulation-system.md) | 10.1109/psgec70194.2026.11719174 |
 | 2026 | `SPJSSUQW` | [Discovering Unknown Inverter Governing Equations via Physics-Informed Sparse Machine Learning](papers/SPJSSUQW-zheng-2026-unknown-inverter-equations.md) | 10.1109/tpel.2026.3708624 |
 | 2026 | `SQXA23AX` | [Dissipation-Based Dynamics-Aware Learning Scheme for Transient Stability Analysis of Networked Black-Box Grid-Forming Inverters](papers/SQXA23AX-liu-2026-dissipation-dynamics-aware-learning.md) | 10.1109/tpel.2025.3612948 |
+| 2026 | `SU96U9SG` | [Dynamic Validation of CNN-Based Surrogate Models for Inverter-Based Resources in Open-Source Solvers](papers/SU96U9SG-subedi-2026-dynamic-validation-cnn-surrogate.md) | 10.1109/oajpe.2026.3666455 |
 | 2026 | `VUIJ38A8` | [EagerlyElastic: Correct-by-Construction Eager Execution in Dynamically-Scheduled HLS](papers/VUIJ38A8-eagerlyelastic-dynamic-hls.md) | 10.1145/3748173.3779196 |
 | 2026 | `DB48HZNK` | [Electromagnetic Transient Equivalent Modeling and Real-Time Simulation Method for Bidirectional DC/DC Converters](papers/DB48HZNK-xu-2025-bdc-constant-admittance.md) | 10.1109/TIA.2025.3574123 |
 | 2026 | `TVAXKMEX` | [Enhancing Power Grid Model Generation With Large Language Models via Progressive Fine-Tuning](papers/TVAXKMEX-deng-2026-power-grid-progressive-finetuning.md) | 10.1109/TPWRS.2026.3723876 |
