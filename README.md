@@ -395,7 +395,7 @@
 | 2022 | `BPS56KS3` | [An Event-Driven Parallel Acceleration Real-Time Simulation for Power Electronic Systems Without Simulation Distortion in Circuit Partitioning](papers/BPS56KS3-zheng-event-driven-parallel-acceleration2022a.md) | 10.1109/TPEL.2022.3191877 |
 | 2022 | `VV9VXZU2` | [An Isolated Multilevel DC–DC Converter Topology With Hybrid Resonant Switching for EV Fast Charging Application](papers/VV9VXZU2-rathore-2022-an-isolated-multilevel-dc-dc-converter-topology-with-hybrid-resonant.md) | 10.1109/TIA.2022.3168504 |
 | 2022 | `28WF29I5` | [Analysis of the aliasing effect caused in hardware-in-the-loop when reading PWM inputs of power converters](papers/28WF29I5-zamiri-2021-aliasing-effect.md) | 10.1016/j.ijepes.2021.107678 |
-| 2022 | `BUWCJ43B` | [ChordMap: Automated Mapping of Streaming Applications Onto CGRA](papers/BUWCJ43B-chordmap-streaming-cgra.md) | 10.1109/TCAD.2021.3058313 |
+| 2022 | `BUWCJ43B` | [ChordMap: Automated Mapping of Streaming Applications Onto CGRA](papers/BUWCJ43B-chordmap-streaming-cgra.md) | 10.1109/tcad.2021.3058313 |
 | 2022 | `M3DQ26J6` | [Closed-Loop Interconnected Model of Multi-Inverter-Paralleled System and Its Application to Impact Assessment of Interactions on Damping Characteristics](papers/M3DQ26J6-liao-2022-closed-loop-interconnected-model-of-multi-inverter-paralleled-system-and-its.md) | 10.1109/TSG.2022.3194148 |
 | 2022 | `2DMZSU5N` | [Comparison and Selection of Grid-Tied Inverter Models for Accurate and Efficient EMT Simulations](papers/2DMZSU5N-sano-comparison-selection-grid-tied2021.md) | 10.1109/tpel.2021.3117633 |
 | 2022 | `9XPKVH4Z` | [DASS: Combining Dynamic & Static Scheduling in High-Level Synthesis](papers/9XPKVH4Z-dass-dynamic-static-hls.md) | 10.1109/tcad.2021.3065902 |
