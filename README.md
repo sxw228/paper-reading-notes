@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（609）
+## 全部精读卡（610）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -149,6 +149,7 @@
 | 2025 | `TPGUAMTS` | [Converter Dynamics Prediction Beyond Training Data Using Heterogeneous-Physics-Informed GNN](papers/TPGUAMTS-khamis-2025-converter-dynamics-prediction-beyond.md) | 10.1109/ecce58356.2025.11259933 |
 | 2025 | `QGBJPJEI` | [CRUSH: A Credit-Based Approach for Functional Unit Sharing in Dynamically Scheduled HLS](papers/QGBJPJEI-crush-dynamic-hls.md) | 10.1145/3669940.3707273 |
 | 2025 | `WIC6Y9WI` | [Data-driven dynamic modeling for inverter-based resources using neural networks](papers/WIC6Y9WI-yang-data-driven-dynamic-modeling2025.md) | 10.1038/s41467-025-66604-z |
+| 2025 | `C5Q8DJWV` | [Data-driven model discovery and model selection for noisy biological systems](papers/C5Q8DJWV-wu-2025-data-driven-model-discovery.md) | 10.1371/journal.pcbi.1012762 |
 | 2025 | `23XSBNW6` | [Data-Driven Modeling of Modular Multilevel Converters Based on HHT and CNN-LSTM-AM Neural Network](papers/23XSBNW6-data-driven-mmc-hht-cnn-lstm-am.md) | 10.1109/TIE.2024.3433509 |
 | 2025 | `2UFSUUF3` | [Data-Driven Output Feedback Control for Linear Time-Delay Systems](papers/2UFSUUF3-jia-2025-data-driven-output-feedback.md) | 10.1109/ddcls66240.2025.11065039 |
 | 2025 | `9S9UP87P` | [Data-Driven State-Space Modeling for Small-Signal Stability Analysis of Black-Box Power Converters](papers/9S9UP87P-reyes-2025-data-driven-state-space.md) | 10.1109/isgteurope64741.2025.11305456 |
