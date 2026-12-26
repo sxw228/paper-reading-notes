@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（579）
+## 全部精读卡（580）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -341,6 +341,7 @@
 | 2022 | `FF6MDWXT` | [A Medium Voltage Input Multiport Isolated Output DC Transformer With Power Self-Balancing and Output Fault Isolation](papers/FF6MDWXT-guan-2022-a-medium-voltage-input-multiport-isolated-output-dc-transformer-with-power.md) | 10.1109/TPEL.2022.3230850 |
 | 2022 | `BUKM648G` | [A Multivariable Phase-Locked Loop-Integrated Controller for Enhanced Performance of Voltage Source Converters Under Weak Grid Conditions](papers/BUKM648G-hoseinizadeh-2022-a-multivariable-phase-locked-loop-integrated-controller-for-enhanced.md) | — |
 | 2022 | `BWKRWMKH` | [A Novel Resilient Control of Grid-Integrated Solar PV-Hybrid Energy Storage Microgrid for Power Smoothing and Pulse Power Load Accommodation](papers/BWKRWMKH-behera-2022-a-novel-resilient-control-of-grid-integrated-solar-pv-hybrid-energy.md) | 10.1109/TPEL.2022.3217144 |
+| 2022 | `P6ZCXK49` | [A Programmatical Method for Real-time Simulation of Black-box LSTM-based Models of Power Electronic Converters in Hypersim](papers/P6ZCXK49-qashqai-2022-programmatical-real-time-simulation.md) | 10.1109/oncon56984.2022.10126710 |
 | 2022 | `AKPA8JGT` | [A Review of Real Time Digital Simulations: Theory and Applications for the Energy Transition](papers/AKPA8JGT-cubides-2022-review-real-time-digital.md) | 10.1109/tla.2022.9885167 |
 | 2022 | `NQV723Z7` | [A Review of Recent Best Practices in the Development of Real-Time Power System Simulators from a Simulator Manufacturer’s Perspective](papers/NQV723Z7-sidwall-review-recent-best2022.md) | — |
 | 2022 | `4CJFU6DG` | [A Topology-Reconfigurable LLC Resonant Converter for Wide Output Range Applications](papers/4CJFU6DG-li-2022-a-topology-reconfigurable-llc-resonant-converter-for-wide-output-range.md) | 10.1109/TVT.2022.3178712 |
