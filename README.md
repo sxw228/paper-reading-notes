@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（681）
+## 全部精读卡（682）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -684,6 +684,7 @@
 | 1992 | `X39IQQMX` | [Real-Time Digital Simulator for Power System Analysis on a Hypercube Computer](papers/X39IQQMX-taoka-realtime-digital-simulator1992a.md) | 10.1109/59.141680 |
 | 1991 | `DC7HAQGF` | [Computer Simulation of a Converter-Fed DC Drive Using the Transmission-Line Modeling Technique](papers/DC7HAQGF-hui-1991-computer-simulation-converter-fed.md) | 10.1109/63.97763 |
 | 1991 | `QNSJH7TM` | [Power Converter Simulation Module Connected to the EMTP](papers/QNSJH7TM-mahseredjian-power-converter-simulation1991.md) | 10.1109/59.76692 |
+| 1990 | `H5XI29H9` | [A Discrete Approach to the Modeling of Power Electronic Switching Networks](papers/H5XI29H9-hui-1990-discrete-modeling-power-electronic.md) | 10.1109/63.60682 |
 | 1990 | `WMRKXT92` | [A REAL TIME POWER SYSTEM SIMULATION LABORATORY ENVIRONMENT](papers/WMRKXT92-foley-real-time-power1990a.md) | 10.1109/59.99392 |
 | 1990 | `TUDTMNXF` | [Highly Parallel Sparse Cholesky Factorization](papers/TUDTMNXF-gilbert-schreiber-1992-highly-parallel-sparse-cholesky.md) | 10.1137/0913067 |
 | 1989 | `TI7M8DT3` | [Parallel Tree Contraction Part I: Fundamentals](papers/TI7M8DT3-miller-1989-parallel-tree-contraction-part-1-fundamentals.md) | — |
