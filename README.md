@@ -467,7 +467,7 @@
 | 2020 | `X9QJWTZ4` | [Coupled Multirate Infinitesimal GARK Schemes for Stiff Systems with Multiple Time Scales](papers/X9QJWTZ4-roberts-2020-coupled-mri-gark.md) | 10.1137/19M1266952 |
 | 2020 | `NXQT6MI2` | [Definition and Classification of Power System Stability – Revisited & Extended](papers/NXQT6MI2-hatziargyriou-2020-power-system-stability-revisited.md) | 10.1109/TPWRS.2020.3041774 |
 | 2020 | `XTMQVVBV` | [egg: Fast and Extensible Equality Saturation](papers/XTMQVVBV-egg-equality-saturation.md) | 10.1145/3434304 |
-| 2020 | `77AIWIPB` | [Electrothermal Transient Behavioral Modeling of Thyristor-Based Ultrafast Mechatronic Circuit Breaker for Real-Time DC Grid Emulation](papers/77AIWIPB-lin-electrothermal-transient-behavioral2020a.md) | — |
+| 2020 | `77AIWIPB` | [Electrothermal Transient Behavioral Modeling of Thyristor-Based Ultrafast Mechatronic Circuit Breaker for Real-Time DC Grid Emulation](papers/77AIWIPB-lin-electrothermal-transient-behavioral2020a.md) | 10.1109/tie.2019.2905824 |
 | 2020 | `WEGH54HG` | [FPGA-based hardware-in-the-loop real-time simulation implementation for high-speed train electrical traction system](papers/WEGH54HG-guo-2020-fpga-hil-real-time-simulation-high-speed-train-traction.md) | 10.1049/iet-epa.2019.0655 |
 | 2020 | `QWGMUZH5` | [FPGA-based real-time simulation for EV station with multiple high-frequency chargers based on C-EMTP algorithm](papers/QWGMUZH5-li-fpgabased-realtime-simulation2020a.md) | 10.1186/s41601-020-00171-x |
 | 2020 | `82D4M8TI` | [FPGA-Based Real-Time Simulation for Multiple Energy Storage Systems](papers/82D4M8TI-tang-2020-multiple-energy-storage-systems.md) | — |
