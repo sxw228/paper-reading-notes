@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（651）
+## 全部精读卡（652）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -562,6 +562,7 @@
 | 2017 | `9CF9ZMWV` | [An Efficient FPGA-Based Direct Linear Solver](papers/9CF9ZMWV-jiang-2017-efficient-fpga-direct-linear.md) | 10.1109/naecon.2017.8268762 |
 | 2017 | `VJM8SKS5` | [Behavioral Device-Level Modeling of Modular Multilevel Converters in Real Time for Variable-Speed Drive Applications](papers/VJM8SKS5-lin-behavioral-device-level-modeling2017.md) | 10.1109/jestpe.2017.2673818 |
 | 2017 | `27W8T9ID` | [CPU/FPGA-Based Real-Time Simulation of a Two-Terminal MMC-HVDC System](papers/27W8T9ID-ould-bachir-2015-cpu-fpga-mmc-hvdc.md) | 10.1109/TPWRD.2015.2508381 |
+| 2017 | `R3MQR48W` | [Dynamic Phasors to Enable Distributed Real-Time Simulation](papers/R3MQR48W-mirz-2017-dynamic-phasors-enable-distributed.md) | 10.1109/iccep.2017.8004805 |
 | 2017 | `LEPB3LJE` | [Dynamic Variable Time-Stepping Schemes for Real-Time FPGA-Based Nonlinear Electromagnetic Transient Emulation](papers/LEPB3LJE-shen-dynamic-variable-time-stepping2017.md) | 10.1109/tie.2017.2652403 |
 | 2017 | `5XXPCXPG` | [Impedance Decoupling in DC Distributed Systems to Maintain Stability and Dynamic Performance](papers/5XXPCXPG-aldhaheri-2017-impedance-decoupling-dc-distributed.md) | 10.3390/en10040470 |
 | 2017 | `VUCVVSC7` | [Linear time complexity sorting algorithms for electromagnetic transient simulation of MMC-HVdc system](papers/VUCVVSC7-xu-2017-linear-sorting-mmc-hvdc.md) | 10.1049/iet-gtd.2017.0397 |
