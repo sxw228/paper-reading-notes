@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（617）
+## 全部精读卡（618）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -253,6 +253,7 @@
 | 2024 | `RMHNNZAK` | [Adaptive Neuron Adjustment for Transient Accuracy Enhancement in FPGA-Based Power Electronics Simulation](papers/RMHNNZAK-adaptive-neuron-fpga-simulation.md) | 10.23919/ICEMS60997.2024.10921361 |
 | 2024 | `IGA4MHRU` | [Adaptive Synchronization Interface With Key-Frame Prediction Method for Accelerating Power Electronics Co-Simulation](papers/IGA4MHRU-2024-adaptive-sync-keyframe-prediction.md) | 10.1109/jestpe.2024.3425630 |
 | 2024 | `2HRFCGK4` | [Admittance-Based Modeling for Electromagnetic Transient and Stability Analysis of Power-Electronic-Based Energy Conversion Systems](papers/2HRFCGK4-vahabzadeh-2024-admittance-modeling-electromagnetic-transient-stability-analysis-power.md) | 10.1109/TEC.2024.3373794 |
+| 2024 | `RRNR8T3D` | [Aggregate data-driven dynamic modeling of active distribution networks with DERs for voltage stability studies](papers/RRNR8T3D-subedi-2024-aggregate-datadriven-dynamic-modeling.md) | 10.1049/rpg2.13063 |
 | 2024 | `4HPA7DVH` | [An Admittance-Reshaping Control Method for Improving the Stability of Multi-Parallel Grid-Connected Converters](papers/4HPA7DVH-li-2025-admittance-reshaping.md) | 10.1109/TPEL.2024.3519167 |
 | 2024 | `KSDKQ9U8` | [An Efficient Electromagnetic Transient Modeling Method Based on Unit Division and Parallel Simulation Framework for Large-scale Photovoltaic Power Stations](papers/KSDKQ9U8-xu-efficient-electromagnetic-transient2024.md) | 10.1109/PEPSC63375.2024.10823475 |
 | 2024 | `6I9KI3B7` | [An Efficient Half-Bridge MMC Model for EMTP-Type Simulation Based on Hybrid Numerical Integration](papers/6I9KI3B7-gao-efficient-half-bridge-mmc2023.md) | 10.1109/TPWRS.2023.3262584 |
