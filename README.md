@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（601）
+## 全部精读卡（602）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -132,6 +132,7 @@
 | 2025 | `8DV2KU2R` | [Advancing Dynamic Modeling of Grid-Connected PV Inverter Using Bi-LSTM-Based AI Model](papers/8DV2KU2R-subedi-2025-advancing-dynamic-modeling-grid.md) | 10.1109/ecce58356.2025.11260177 |
 | 2025 | `MZ9SHKEA` | [AI-accelerated physics-informed transient real-time digital-twin of SMR-based multi-domain submarine power distribution](papers/MZ9SHKEA-zhang-2025-ai-accelerated-physics-informed.md) | 10.1016/j.energy.2025.138753 |
 | 2025 | `C4GXR78J` | [An Accurate SiC MOSFET Transient Modeling Method for the FPGA-Based Real-Time Simulation of Power Electronic Converters](papers/C4GXR78J-2025-sic-mosfet-transient-fpga-modeling.md) | 10.1109/OJPEL.2025.3538881 |
+| 2025 | `3GW25MFE` | [An ADC Switch Model Based on Root Matching Method in Electromagnetic Transient Simulation for Power Electronic System](papers/3GW25MFE-du-2025-adc-switch-model-root.md) | 10.1002/cta.4560 |
 | 2025 | `69CY3T2T` | [An Equivalent Switching Model for FPGA-Based Real-Time Simulation of SiC MOSFET Transient Behaviors in Power Electronic Converters](papers/69CY3T2T-wang-2025-equivalent-switching-model-fpga-real-time.md) | 10.1109/TPEL.2025.3573128 |
 | 2025 | `HGT3A92C` | [An Extendable High-Voltage Gain Soft-Switching Bidirectional DC–DC Converter With Coupled Inductor](papers/HGT3A92C-yuan-2025-extendable-high-voltage-gain-soft-switching.md) | — |
 | 2025 | `L4X5PMZV` | [An FPGA-accelerated multi-level AI-integrated simulation framework for multi-time domain power systems with high penetration of power converters](papers/L4X5PMZV-liu-2025-fpga-accelerated-multi-level.md) | 10.1016/j.egyai.2025.100574 |
