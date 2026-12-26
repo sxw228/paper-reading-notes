@@ -556,7 +556,7 @@
 | 2015 | `3EZ2PA2B` | [Multivariable Droop Control of Synchronous Current Converters in Weak Grids/Microgrids With Decoupled dq-Axes Currents](papers/3EZ2PA2B-ashabani-2015-multivariable-droop-control-synchronous.md) | 10.1109/tsg.2015.2392373 |
 | 2015 | `XFCSIJAJ` | [Parallel Scheduling of Task Trees with Limited Memory](papers/XFCSIJAJ-eyraud-dubois-2015-task-trees-limited-memory.md) | — |
 | 2015 | `CTQUEIHA` | [Real-Time Simulation of MMCs Using CPU and FPGA](papers/CTQUEIHA-saad-real-time-simulation-mmcs2013a.md) | 10.1109/TPEL.2013.2282600 |
-| 2015 | `Z36387C2` | [Real-Time Simulation Technologies for Power Systems Design, Testing, and Analysis](papers/Z36387C2-omarfaruque-real-time-simulation-technologies2015.md) | — |
+| 2015 | `Z36387C2` | [Real-Time Simulation Technologies for Power Systems Design, Testing, and Analysis](papers/Z36387C2-omarfaruque-real-time-simulation-technologies2015.md) | 10.1109/jpets.2015.2427370 |
 | 2015 | `HQ36QJRB` | [The Limitations of Digital Simulation and the Advantages of PHIL Testing in Studying Distributed Generation Provision of Ancillary Services](papers/HQ36QJRB-kotsampopoulos-limitations-digital-simulation2015a.md) | 10.1109/TIE.2015.2414899 |
 | 2014 | `BNFRNR38` | [A General Framework for FPGA-Based Real-Time Emulation of Electrical Machines for HIL Applications](papers/BNFRNR38-tavana-general-framework-fpgabased2014a.md) | — |
 | 2014 | `K7FGD3VE` | [A Parallel Approach to Real-Time Simulation of Power Electronics Systems](papers/K7FGD3VE-benigni-parallel-approach-real-time2014.md) | 10.1109/TPEL.2014.2361868 |

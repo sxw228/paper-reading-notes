@@ -1,130 +1,79 @@
 # Real-Time Simulation Technologies for Power Systems Design, Testing, and Analysis
 
-- 作者：IEEE PES Task Force on Real-Time Simulation of Power and Energy Systems（M. O. Faruque 等）
-- 出处：IEEE Power and Energy Technology Systems Journal, Vol. 2, No. 2
-- 年份：2015
-- DOI：10.1109/JPETS.2015.2427370
-- Zotero key：Z36387C2
+**作者**：IEEE PES Task Force on Real-Time Simulation of Power and Energy Systems（M. O. Faruque, T. Strasser, G. Lauss, V. Jalili-Marandi, P. Forsyth, C. Dufour, V. Dinavahi, A. Monti, P. Kotsampopoulos, J. A. Martinez, K. Strunz, M. Saeedifard, X. Wang, D. Shearer, M. Paolone, R. Brandl, M. Matar, A. Davoudi, and R. Iravani；通信作者：T. Strasser）
+**出处**：IEEE Power and Energy Technology Systems Journal, Vol. 2, No. 2, pp. 63–73
+**年份**：2015
+**DOI**：10.1109/jpets.2015.2427370
+**Zotero key**：Z36387C2
+**卡片形态**：`P1 事实与证据索引卡`（源 PDF 物理页数：11 页）
 
-> 公式、报告数字和关键事实均直接取自源 PDF，并在本卡引用范围内绑定可定位证据；未引用内容未做全篇转换或认证。
+> **使用边界声明**：本卡仅作真相索引，不包含对标评价或审稿批判；涉及版面说服力、立论评估或课题对标时，须回查下表对应源 PDF 页并另建研究线笔记。
 
-## § 1 — 研究问题与重要性
+## 1. 核心问题、方法机制与精确边界
 
-这篇论文不是提出一种新的实时仿真算法，而是由 IEEE PES Task Force 给出的技术综述。它要回答的核心问题是：电力系统的 digital real-time simulation（DRTS）究竟由哪些硬件、软件、求解器、通信和 I/O 环节组成，不同技术路线分别适合哪些系统尺度与时间尺度，以及工程人员应如何理解现有平台之间的差异。作者给出的最基本判据是，仿真器必须在一个真实时钟步长内完成该步模型求解；若执行时间 \(T_e\) 超过选定步长，就发生 overrun，仿真不再是实时的。这个判据和 Fig. 1 位于 PDF 物理页 1。[pdf:E01]
+### 核心问题
+本 IEEE PES 特别工作组综述面向电力系统及装备设计、分析与测试，梳理数字实时仿真（DRTS）概念、硬件、OS、通信、I/O、建模求解机制及主流工业与学术平台特征；工程应用另文阐述 [pdf:p1 Abstract] [pdf:p8 Sec. VI]。
 
-它的重要性来自“模型正确”与“按时算完”是两个不同约束。离线 EMT 程序即使最终波形准确，也可能在一个开关周期过去以后才算出结果；这时它无法与真实控制器、继电保护或功率装置闭环交互。HIL 把部分数字模型替换成真实硬件：CHIL 只交换控制与测量信号，不传输真实功率；PHIL 则通过功率放大接口向 hardware-under-test（HuT）送出电压或电流并接收反馈。Fig. 2 和相邻正文位于 PDF 物理页 2。[pdf:E02] 因此 DRTS 的工程价值不是单纯加速仿真，而是在原型尚不适合直接接入真实电网时，提供一个具有真实时间约束、真实 I/O 和可控故障条件的测试边界。
+### 方法机制
+- **DRTS 分类**：分全数字实时仿真（MIL、SIL、PIL，无外部 I/O）与硬件在环（HIL）两类 [pdf:p2 Sec. II]。HIL 接入被测实物（HuT），分无功率交换的 CHIL（含快速控制原型，经 A/D、D/A 交换控制与反馈信号）与含功率吞吐的 PHIL（经 D/A、功放、传感器、A/D 闭环并接功率源或负载）；继电保护 HIL 配放大器仅采样不换功 [pdf:p2 Fig. 2]。
+- **演进与共性**：由 DSP、RISC、CISC（1991 RTDS、DTNA）演进至通用多核集群（ARENE、NETOMAC、OPAL-RT、dSPACE、HYPERSIM）及 FPGA、GPU 辅助平台 [pdf:p2–p3 Sec. III]。多数 DRTS 共含并行多核目标机、离线建模编译监控宿主机、I/O 终端及分离的机间与宿靶通信网 [pdf:p3 Sec. V.A]。
+- **算力权衡与解耦**：固定算力下节点数与每秒步数反比；快慢动态采用多速率联合仿真，跨机架并行借行波延时大于单步长的输电线解耦，并用共享内存或高速总线降延迟 [pdf:p3 Fig. 3] [pdf:p5 Sec. V.B]。
+- **三类详述架构**：Type-A（RTDS）以定制 RISC 机架、RSCAD 与 Dommel EMTP 实时导纳分解衔接多步长及 FPGA 子网，支持 PSS/E 导入与混合仿真；Type-B（eMEGAsim）以商用多核 CPU、FPGA、核心屏蔽 OS 及 MATLAB/Simulink 配 ARTEMiS-SSN（预计算伴随矩阵、在线重分解、开关插值）支持 EMT、相量与混合仿真；VTB-RT 采用 DSP + 伴随 FPGA 集群与 C 代码生成器适配 DSP 或 Linux 集群 [pdf:p4–p8 Sec. V]。
 
-## § 2 — 前人工作与不足
+### 精确边界条件
+- **已覆盖范围**：1991–2015 年工业与学术 DRTS；Table 1 汇编 8 类平台 [pdf:p7 Table 1]，Section V 详述 RTDS、eMEGAsim、VTB-RT [pdf:p4–p8 Sec. V]。
+- **显式前置条件**：实时运行须 $T_e \le t_n$，超步即退化为离线仿真 [pdf:p1 Fig. 1]；行波解耦须线路延时大于单步长 [pdf:p3 Sec. IV]；ARTEMiS-SSN 有效于 <100 条三相母线 [pdf:p6 Sec. V.B]；RTDS ≥3 机架同步需全局总线集线器，>7 机架需 IRC 交换机（上限 60 机架）[pdf:p4–p5 Sec. V.B]。
+- **本文未涵盖或未报告**：无独立实验波形、误差或基准吞吐实测；无应用案例（另文发表）[pdf:p1 Abstract] [pdf:p8 Sec. VI]；无编号公式推导；未报告成本与 FPGA 资源占用；Table 1 多项以 `---` 留空 [pdf:p7 Table 1]。
 
-作者重建的技术谱系显示，早期 DRTS 依赖 DSP、RISC 或 CISC 等专用处理器；首个商业 RTDS 在 1991 年以 DSP 展示，并用于 HVDC 控制器评估。随后，标准多用途并行计算机、通用 CPU 集群以及 MATLAB/Simulink 建模环境逐渐进入实时仿真。相关历史叙述位于 PDF 物理页 2–3。[pdf:E02] [pdf:E03] 这说明“前人没有实时仿真”并不成立；论文面对的是已经存在多条路线、但缺少统一技术地图的问题。
+## 2. 关键公式、实验配置与核心量化表
 
-已有路线的不足主要有三层。第一，面向大电网的节点规模和面向电力电子的极小步长争夺同一计算预算；在固定算力下，步长越小，可容纳的系统通常越小，Fig. 3 直接展示了这种尺度—时间分辨率权衡。[pdf:E03] 第二，增加处理器或机架会引入通信时延，只有在模型能够被恰当分区时，并行算力才会转化为实时容量；作者特别提到利用传输线行波延迟解耦子网络，但这要求线路传播时间与仿真步长相容。[pdf:E03] 第三，平台资料分散在论文、产品文档和不同厂商的术语中。本文用 Table 1 把硬件、OS、通信、求解、应用和其他特性放到同一张表中，但它仍是文献综述而不是统一 benchmark。Table 1 位于 PDF 物理页 7。[pdf:E07]
+### 核心判据与架构配置（无编号公式，综述无独立实测）
+- **实时性与算力定义**：$T_e \le t_n$（具 Idle time）为实时，任一步 $T_e > t_n$ 为 Overrun（非实时）[pdf:p1 Fig. 1]；$\text{Computing capability} = \text{节点或母线数} \times \text{每秒步数}$ [pdf:p3 Fig. 3]。
+- **RTDS 配置**：Win 宿主（RSCAD）经 10/100 MB/s 以太网连 GTWIF（PPC405，VxWorks）；单机架并行背板最多 6 块 PB5 卡（12 颗 PowerPC RISC，专有裸机 OS），单卡至多 72 节点、单机架至多 2 个 72 节点网络解；GTIO 经 2-GB/s 光口拉远 ~75 m；配 GTSYNC、GTNET、GTFPGA（20–100 kHz）[pdf:p4–p6 Fig. 4]。
+- **eMEGAsim 配置**：Win/Linux 宿主，Xeon/AMD 多核目标机 + PCIe + 200 MHz FPGA（光耦 DIN/DOUT、AO/AI）；目标 OS 为 RedHawk、RedHat 或 QNX（1 核调度、余核免中断）；靶内共享内存，靶间 Dolphin SCI、InfiniBand、GbE、PCIe，宿靶 TCP/IP；I/O 分辨率 10 ns（单步多事件）[pdf:p4–p6 Fig. 5]。
+- **VTB-RT 配置**：处理器板含 1 颗 DSP、本地内存与伴随 FPGA（4×1-bit 串行、GbE、DIO & SYNC；DSP 具 4-bit 串行）；接口板含 8AI、8AO、16DIO 与 FPGA；背板配 FPGA 与 USB 宿主口，已演示数微秒级电力电子仿真 [pdf:p6–p8 Fig. 6]。
 
-## § 3 — 重建作者的思考路径
+### 核心量化表
 
-一个不预设本文结论的研究者，可以沿以下路径走到这篇综述的组织方式。
+**表 2.1：仿真层级、规模与步长需求** [pdf:p2–p6 Fig. 3]
 
-1. 先从物理闭环出发：真实控制器每个采样时刻都需要新的电压、电流或状态，因此仿真器的首要契约不是平均速度，而是每一步都在 deadline 之前完成；Fig. 1 把这一点转化为 \(T_e\) 与步长的逐步比较。[pdf:E01]
-2. 再观察被测对象的时间尺度并不统一。50/60 Hz 大电网允许相对较大的步长，而高频电力电子需要更小步长；作者还指出系统级相互作用未必需要与器件内部开关动态相同的极小步长，因此 multirate cosimulation 成为自然选择。该讨论和 Fig. 3 位于 PDF 物理页 3。[pdf:E03]
-3. 一旦采用多处理器、多速率或多机架，模型分区、数据依赖和通信延时就成为新的关键路径。算力不再是一个孤立数字，而是“求解器—分区—通信—同步”共同决定的可执行时序。[pdf:E03]
-4. 最后把真实硬件接入闭环：CHIL 需要确定性信号 I/O，PHIL 还多出功率接口、传感器、缩放和反馈环。于是硬件、OS、求解器、I/O 与 HIL 类型必须作为一个系统一起比较，而不能只看 CPU 或 FPGA 型号。[pdf:E02]
+| 仿真层级 | 节点或频率规模 | 步长或分辨率 | 页码 |
+|---|---|---|---|
+| 超大网暂态稳定 | ~1000+ 节点（相量 >10 000 母线/核） | 1–10 ms | [pdf:p3 Fig. 3] [pdf:p6 Sec. V.B] |
+| 大型网络 EMT（50/60 Hz） | ~100–1000 节点（DTNA 至 3 kHz） | <100 µs（正文 ~≤50 µs） | [pdf:p2–p3 Fig. 3] [pdf:p5 Sec. V.B] |
+| 小网与开关电路 EMT | ~10–100 节点（SSN <100 三相母线） | <20 µs（RTDS 1–4 µs；VTB 数 µs） | [pdf:p3 Fig. 3] [pdf:p5–p8 Sec. V] |
+| 高频电路 EMT（FPGA） | ~10 节点级（RTDS 20–100 kHz） | <1 µs（百 ns；时钟 1 µs–10 ns；I/O 10 ns） | [pdf:p3–p6 Sec. IV–V] |
 
-这条思考路径解释了作者为什么依次讨论类别、演进、计算能力、硬件、软件、通信、建模、求解与 I/O：它实际上是在逐层展开“一个实时步长如何闭合”。
+**表 2.2：8 类实时仿真器特性总览（译自嵌入图 Table 1；8 者 Host OS 均为 Windows）** [pdf:p7 Table 1]
 
-## § 4 — 核心 Intuition
+| 平台 | 硬件、目标 OS 与软件 | 通信协议与 I/O | 建模与求解 | 应用与扩展 |
+|---|---|---|---|---|
+| **RTDS** [13,14,36] | PB5 PowerPC RISC、GTFPGA；VxWorks；RSCAD | 光纤、背板、全局总线、GbE、DNP3、IEC61850、TCP/IP、C37.118、GTNET | EMTP 库、小步长模型、Dommel 节点法 | 电网、电力电子、控制、HIL；多速率 |
+| **eMEGAsim** [23,38] | 多核 CPU、FPGA、商用主板；Linux 基（QNX、RedHat）；Simulink、RT-LAB | 共享内存、GbE、Dolphin、IEC61850、C37.118、DNP3、FPGA 与第三方 I/O | Simulink 与自研库、S-function（C、C++、Matlab、Fortran）、ARTEMIS-SSN | 电力电子、电网、汽车、多域、HIL；多速率、ePHASORsim、FPGA EMT [48] |
+| **HYPERSIM** [27,29] | CPU + SGI NUMAlink（至 2500 核），可接 FPGA；Linux 基；Hypersim | GbE、IEC 61850、PCIe 配 DSP 基 A/D 与 D/A | GUI 库；多积分规则状态空间法 | 含电力电子电网、控制、HIL；小网跑 eMEGAsim、自动任务映射 |
+| **dSPACE** [26] | CPU；QNX ROS | GbE、PCIe、专有协议、IOCNET | Simulink、Stateflow、AUTOSAR、C | 汽车、航电、工控实时控制与快速原型；Other `---` |
+| **VTB** [49–52] | DSP 集群或多核 CPU/FPGA；Linux | 原表 `---` | 修正阻性伴随法 | 电力系统；可多物理场 |
+| **xPC Target** [53] | CPU、FPGA；优化实时内核 | PMC、PCI、PCIe、cPCI、PC104、串口、TCP、UDP、CAN、J1939、ARINC 429、MIL-STD-1553 | Simulink、Stateflow、Simulink 与 HDL Coder、C | 快速原型、实时测试、HIL；多物理场 |
+| **rtX (ADI)** [54] | CPU；QNX RTOS；AdvantageDE | PCI、PXI、PCIe、PMC 等 | Advantage DE 接 Simulink、SystemBuild、C、Fortran、ADEPT、ALTIA | 航电、海事、飞行器、舰船电力；Other `---` |
+| **Typhoon RTDs** [55,56] | FPGA；目标 OS 写 FPGA | FPGA 模拟与数字 I/O、IEEE 1284C、RJ45 | Typhoon 原理图、SpiceShuttle、Matlab | 电力电子控制器测试；Other `---` |
 
-核心 intuition 是：实时仿真的本质不是让计算“总体上很快”，而是让每个固定步长中的求解、通信和 I/O 都确定性地在 deadline 内闭合。[pdf:E01] 当系统同时包含慢速电网和快速开关器件时，不应强迫整个模型使用同一最小步长，而应把模型按物理传播与数据依赖分区，让 CPU、并行处理器和 FPGA 分别承担适合的时间尺度，再以可控延迟同步。[pdf:E03] [pdf:E05]
+### 原稿口径微差注记
+- **详述数目**：Conclusion 称详述“三种”却括列 RTDS、eMEGAsim、HYPERSIM、VTB 四项 [pdf:p8 Sec. VI]，而 Section V 仅详述前二者与 VTB-RT，HYPERSIM 仅见沿革与 Table 1 [pdf:p3 Sec. III] [pdf:p7 Table 1]。
+- **目标 OS**：RTDS 正文与 Fig. 4 区分 GTWIF（VxWorks）与 PB5（专有裸机 OS）[pdf:p4–p5 Fig. 4]，Table 1 仅列 VxWorks [pdf:p7 Table 1]；eMEGAsim 正文并列 RedHawk、RedHat、QNX [pdf:p5 Sec. V.B]，Table 1 记 `Linux based (QNX, RedHat)` [pdf:p7 Table 1]。
+- **标注与引文**：Fig. 5 现 `L3 chache` 拼写微差且题写 `eMEGASIM` [pdf:p5 Fig. 5]；Fig. 6 `8 analog OUT` 框亦印 `ADC` [pdf:p6 Fig. 6]；RTDS 光口均写 `2-GB/s`（未分 B 与 b）[pdf:p4 Fig. 4] [pdf:p6 Sec. V.B]；单核 >10 000 母线相量仿真引文 [43] 实为 GPU 暂态稳定论文 [pdf:p6 Sec. V.B] [pdf:p9 Refs]。
 
-## § 5 — 具体方法与完整 Pipeline
+## 3. 视觉与证据地图（逐页回查索引）
 
-论文没有给出一个可直接下载运行的统一实现，而是总结了商业与实验室平台共有的 pipeline。以“用真实数字控制器测试一个仿真中的电力电子变换器”为例，可重建如下流程：
-
-1. **确定 HIL 边界。** 将功率电路留在实时仿真器中，把控制板作为 HuT；控制板接收仿真的反馈信号并返回 gate/control 信号，这就是 Fig. 2 左侧的 CHIL。若真实装置需要吸收或输出功率，则要增加功率放大器和传感器，转为 PHIL。[pdf:E02]
-2. **建立模型并选择离散求解。** Type-A 平台采用 Dommel EMTP-type 方法离散电路元件并求解节点导纳网络；Type-B 平台可使用严格 fixed-step 的 ARTEMiS-SSN。后者预计算由 state-space 方程得到的 nodal companion matrices，并结合在线节点导纳矩阵重分解及开关事件插值。方法说明位于 PDF 物理页 6。[pdf:E06]
-3. **按时间尺度和依赖关系分区。** 大电网子系统可以使用约几十微秒量级的步长，而高频开关子网络使用更小步长。RSCAD 路线允许 1–4 µs 的小步长子网络，经 transmission line model（TLM）或接口变压器与约 50 µs 的大步长系统连接；FPGA 子系统还可进入数百纳秒量级。该平台描述位于 PDF 物理页 5。[pdf:E05]
-4. **映射到执行硬件。** Type-A 以定制机架和 PowerPC 处理器卡为主，并可用 FPGA 辅助高频电路；Type-B 以通用多核 CPU、Linux real-time 配置和 FPGA I/O/局部模型为主。Fig. 4、Fig. 5 及其相邻正文位于 PDF 物理页 4–5。[pdf:E04] [pdf:E05]
-5. **编译、装载与同步。** host computer 离线准备模型，编译后装载到 target；多个 target 通过通信网络交换子系统数据，host 另有监控链路。论文把这些列为 DRTS 的共同结构，见 PDF 物理页 3。[pdf:E03]
-6. **闭合 I/O。** 仿真器通过 analog、digital、PWM、timer 或 encoder 等 I/O 与控制板交换信号。论文所述 Type-B I/O 可在 10 ns 分辨率下检测外部事件，并能在一个仿真步内捕获或产生多个事件；这是一项平台能力陈述，不等于所有平台都达到该指标。[pdf:E06]
-7. **逐步运行并监测 overrun。** 每一步执行模型更新、子系统通信、I/O 采样与输出；只有执行时间不超过该步的真实时钟窗口，闭环才保持实时。[pdf:E01]
-
-FPGA 在这条 pipeline 中不是“替代所有 CPU”的默认答案。论文展示的角色包括高频子电路求解、I/O conditioning、精细事件时间戳、同步和 coprocessing；Table 1 也显示不同平台对 FPGA 的使用方式并不相同。[pdf:E05] [pdf:E06] [pdf:E07]
-
-## § 6 — 核心数学推导（无形式化数学则跳过）
-
-本文没有提出新的编号公式、定理或完整数学推导，因此不存在需要复现的“核心推导”。最重要的形式化关系只有实时 deadline 契约。用解释性写法重述 PDF 物理页 1 的文字与 Fig. 1：
-
-\[
-T_e(k) \le \Delta t \quad \text{对每一个仿真步 } k
-\]
-
-其中 \(T_e(k)\) 是第 \(k\) 步从输入采样到输出就绪所需的执行时间，\(\Delta t\) 是固定仿真步长。只要某一步 \(T_e(k)>\Delta t\)，就发生 overrun；增大步长或简化模型能恢复时序，但前者会降低时间分辨率，后者会改变模型保真度。[pdf:E01] 这条不等式是对作者文字判据的解释性重写，不是论文中的编号公式。
-
-论文还把计算能力描述为“节点/母线数量 × 每秒时间步数”。若写成 \(C=N_{\text{bus}}/\Delta t\)，其物理意义是：同一算力预算下，想解析更快的开关动态，就要减小 \(\Delta t\)，于是能实时容纳的 \(N_{\text{bus}}\) 往往下降。Fig. 3 用概念图表达了这一关系，而不是给出可跨平台比较的精确性能定律。[pdf:E03]
-
-在数值层面，EMTP-type 求解把动态元件离散为每步可更新的等效支路，再组装为 nodal admittance 方程；开关改变拓扑或导纳后，需要在 deadline 内完成相应更新或重分解。ARTEMiS-SSN 用固定步长高阶离散、预计算 companion matrices、事件插值和在线重分解来降低每步的不确定计算量。[pdf:E06] 论文只给出方法级描述，没有给出误差阶、稳定域或复杂度证明。
-
-## § 7 — 实验设计与结论
-
-这篇 task force paper 没有开展受控实验，也没有提供统一模型、统一硬件、误差曲线、latency 分布或资源利用率对比。因此应把它的验证结构理解为“分类与证据汇总”，不能把 Table 1 当成性能 benchmark。
-
-- **问题：什么条件区分实时与非实时？** → **证据设计：** 用 Fig. 1 比较每一步执行时间与真实时钟步长 → **答案：** deadline 内完成是实时，任一步超时即出现 overrun。[pdf:E01]
-- **问题：不同 HIL 形态交换什么？** → **证据设计：** 用 Fig. 2 对照 CHIL 与 PHIL 的闭环结构 → **答案：** CHIL 交换低功率控制/测量信号；PHIL 还需要功率接口、放大器和传感反馈。[pdf:E02]
-- **问题：系统规模与步长如何冲突？** → **证据设计：** 用 Fig. 3 汇总不同仿真对象的节点规模与目标步长 → **答案：** 大电网偏向较大步长与更多节点，电力电子偏向更小步长与更小系统；多速率是折中方向。[pdf:E03]
-- **问题：现有平台的技术栈有哪些主要差别？** → **证据设计：** Table 1 按硬件、OS、通信、建模与求解、应用逐行比较八类平台 → **答案：** 平台覆盖从定制 PowerPC/DSP 到通用 CPU 与 FPGA，但能力口径、应用目标和软件生态并不统一。[pdf:E07]
-- **问题：作者最终能下多强的结论？** → **证据设计：** 汇总平台资料与文献 → **答案：** 作者认为只有少数平台能处理大系统，多数平台更适合小系统或实时控制器；多数平台支持外部硬件 HIL，且不少平台可用于 multirate/multiphysics cosimulation。结论位于 PDF 物理页 8。[pdf:E08]
-
-不得外推的范围同样重要：本文没有证明任一平台在相同 EMT 模型上更准确、更稳定或更节省资源，也没有测试 PHIL 闭环的功率放大器延迟与稳定裕度。它给出的是 2015 年时点的技术地图和选型语言，而不是可复现的冠军排序。
-
-## § 8 — Take-aways
-
-**用 5 句话总结：**
-
-1. DRTS 的硬约束是每个固定步长都按时完成，而不是平均吞吐量足够高。[pdf:E01]
-2. CHIL 与 PHIL 的关键区别在于是否通过功率接口与 HuT 交换真实功率。[pdf:E02]
-3. 大电网规模、开关时间分辨率和通信延迟共同决定可实时运行的模型边界。[pdf:E03]
-4. CPU、DSP、GPU 与 FPGA 应按求解、I/O、同步和时间尺度分工，而不是只比较峰值算力。[pdf:E04] [pdf:E06]
-5. 本文最有价值的产物是技术分类和 Table 1，但缺少统一 benchmark，不能据此直接下平台性能排名。[pdf:E07]
-
-**用 3 句话总结：**
-
-1. 真实时间是一个端到端 deadline：求解、通信和 I/O 任一环节超时，HIL 闭环就失去实时性。[pdf:E01]
-2. multirate、物理上可解释的分区和异构硬件映射，是同时覆盖慢速电网与快速电力电子动态的主要工程思路。[pdf:E03] [pdf:E05]
-3. 论文建立了 2015 年的平台地图，但没有用共同模型实测精度、时延和资源，因此适合做技术导航，不适合做最终采购或架构决策。[pdf:E07]
-
-**用 1 句话总结：**
-
-实时电力系统仿真的核心是以确定性时序把物理模型、数值求解、并行通信、异构计算与真实 I/O 共同闭合在每一个仿真步内。[pdf:E01] [pdf:E06]
-
-## § 9 — 最脆弱的假设
-
-最脆弱的假设是：来自不同论文和厂商资料的“节点数、步长、硬件、求解器与应用能力”可以在缺少统一模型和统一测量协议时，可靠地支持平台比较。Table 1 的确把八类实时仿真器放进了同一字段框架，但各行描述混合了产品能力、研究原型、软件特性和应用案例，且没有共同的 EMT 网络、开关事件集、误差指标或 deadline 统计。[pdf:E07]
-
-这个假设一旦不成立，论文的核心价值不会完全消失——术语和架构地图仍然有用——但其选型指导会显著失效。例如“更小步长”可能来自更简单的模型，“更多母线”可能来自 phasor 而非 EMT 求解，“支持 FPGA”也可能只指 I/O conditioning 而非求解器映射。论文自己区分了 EMTP、phasor、hybrid 和不同 I/O 角色，却没有把这些差异归一化为可比较的 accuracy–deadline contract。[pdf:E05] [pdf:E06]
-
-作者提供的支撑主要是平台架构描述、文献引用和汇总表；缺失的关键证据是一套跨平台可执行的模型、输入事件、参考波形、误差容限、最坏执行时间和 overrun 统计。基于这些证据，本节判断属于“基于证据的批评”，不是作者明示的 limitation。
-
-## § 10 — 最小复现实验
-
-一周内最值得做的不是复现整个平台，而是验证本文最核心的工程主张：**把快速电力电子子系统与慢速电网子系统做 multirate 分区，是否真的能在保持波形误差可接受的同时消除 overrun。**
-
-可选一个两母线 RLC 电网加 PWM 两电平变换器和数字电流控制器的最小模型。先用离线小步长仿真产生 reference；再实现两个实时版本：A 为整个模型统一使用 50 µs，B 为电网使用 50 µs、变换器使用 2 µs，并通过一个明确的跨分区接口交换端口量。50 µs 与 1–4 µs 是论文所述平台时间尺度的代表值，不是本文实测结果。[pdf:E05]
-
-需要记录四类量：每一步的执行时间分布与最大值、overrun 次数、开关时刻误差、相对离线 reference 的电流/电压 NRMSE。建议预注册一个工程判据，例如连续运行 10 分钟零 overrun、最坏执行时间保留至少 20% 裕量、稳态 NRMSE 不超过 2%；这些阈值是复现实验的设计选择，不是论文报告数字。若 B 在快速事件附近显著降低误差且满足 deadline，而 A 不能同时满足两者，就支持“多速率分区缓解时间尺度冲突”；若接口延迟或强耦合使 B 更不稳定、更不准确或仍频繁超时，就反驳这一主张的普适性。
-
-若已有 FPGA，可把 2 µs 子系统映射到 FPGA；没有 FPGA 也可以先在同一 CPU 的两个固定速率任务上验证分区逻辑。这样能把“异构硬件是否必要”与“多速率分区是否有效”分开，不会把硬件加速和算法分区混成一个结论。
-
-## § 11 — 最强反例设计
-
-最强反例不是简单增加模型规模，而是构造一个**无法借助传播延迟安全解耦、并且在同一时刻出现大量拓扑变化的强耦合网络**。例如，将多个高速变换器并联在同一低阻抗母线上，把分区边界放在电气距离很短、传播延迟小于仿真步长的位置，然后触发同步 PWM 边沿、故障投入与保护动作。论文提出利用与步长相容的传输线行波延迟来解耦子网络；这个反例正好移除该条件。[pdf:E03]
-
-测试时让跨分区接口分别采用一步延迟、预测插值和同一步迭代三种策略，并同时测量 deadline miss、能量不平衡、开关事件时间误差以及 PHIL 场景中的闭环稳定裕度。若一步延迟导致虚假阻尼或数值发散，同步迭代又因通信和矩阵重分解超过 deadline，那么“增加并行节点并采用 multirate 即可扩展”的直觉就被实质性挑战。论文承认通信会增加时延，也指出离散事件同步是 DRTS 的重大挑战，但只列举已有方法，没有给出这种 stress condition 下的统一验证。[pdf:E03] [pdf:E06]
-
-这个反例还提供了一个替代解释：表面上的实时容量提升可能并非来自更好的求解，而是来自把跨边界耦合延迟近似掉。只要在弱耦合案例中测试，就看不出这一代价；强耦合、事件密集和 PHIL 延迟叠加时才会暴露。
-
-## § 12 — Follow-up Research Idea
-
-**候选研究方向：面向 accuracy–deadline–stability 三重契约的自动分区与异构实时编译。** 这不是再做一张更长的平台表，而是把研究目标从“平台宣称支持多大模型、多小步长”改为：给定模型、事件分布、I/O 延迟和硬件资源，自动生成一个可验证的 CPU/FPGA、多速率、跨分区调度方案，并同时预测最坏执行时间、数值误差和 HIL 闭环稳定边界。
-
-（a）驱动它的未满足需求，是现有平台比较缺少共同的 accuracy–deadline contract；同一个“50 µs”无法说明模型复杂度、误差和事件密度。[pdf:E03] [pdf:E07]（b）它可能产生本领域认可的价值，因为电力系统实时仿真最终必须同时满足物理保真、确定性时序和实际 I/O，而不能只优化其中一个。（c）可借鉴相邻领域的 worst-case execution time analysis、real-time scheduling、hardware/software co-design、robust control 与 hybrid-system reachability，把数值误差和 deadline miss 传播到闭环风险，而不是只给平均耗时。（d）第一个证伪实验是在未参与编译优化的强耦合多变换器模型上制造 event storm；若该方法不能比“按节点数均分”的基线更准确地预测 overrun 与波形误差，或生成方案仍在 PHIL 延迟扰动下失稳，就应判定核心想法失败。（e）它与本文的实质区别是从静态技术综述转向可执行、可证伪的联合编译与验收框架；本文只总结平台组件、求解方法和应用边界，并明确把具体应用留给后续论文。[pdf:E01] [pdf:E08]
-
-截至本卡的 PDF-first 阅读范围，没有对 2015 年后的自动分区、WCET-aware EMT 编译或 HIL 稳定性联合设计文献做系统检索，因此这是基于本文脆弱假设提出的候选想法，不声称 novelty。
+| 源 PDF 页 | 节次与资产 | 展示内容与关键证据 | 建议直看场景 |
+|---|---|---|---|
+| 1 [pdf:p1 Fig. 1] | 题名、Sec. I | 19 人工作组脚注、通信作者、$T_e, t_n$；Fig. 1 实时与超步时序 | 核对署名、分册声明与实时判据 |
+| 2 [pdf:p2 Fig. 2] | Sec. II–III | 全数字与 HIL 分类；Fig. 2 CHIL 与 PHIL 框图；1991 RTDS、DTNA | 引用 CHIL 与 PHIL 接口拓扑 |
+| 3 [pdf:p3 Fig. 3] | Sec. III–V.A | PC 集群与 FPGA/GPU；Fig. 3 等算力曲线与节点—步长四档图；四大共性 | 直看 Fig. 3(b) 缺失刻度映射 |
+| 4 [pdf:p4 Fig. 4] | Sec. V.B.1–2 | Type-A/B 硬件概述；Fig. 4 RTDS 机架（GTWIF、6×PB5、GTSYNC、IRC、GTIO） | 核查 RTDS 互联与同步架构 |
+| 5 [pdf:p5 Fig. 5] | Sec. V.B.2–4 | Fig. 5 eMEGASIM（CPU、PCIe、200 MHz FPGA、Dolphin SCI）；核心屏蔽与建模库 | 核查 eMEGAsim 硬件与多步长子网 |
+| 6 [pdf:p6 Fig. 6] | Sec. V.B.4–V.C | Dommel 与 ARTEMiS-SSN、混合/相量、I/O（75 m、10 ns）；Fig. 6 VTB-RT 架构 | 核查求解器、I/O 规格与 VTB-RT 图 |
+| 7 [pdf:p7 Table 1] | Sec. V.C | 8 类实时仿真器 7 维横向对比整页嵌入图（文本层完全缺失表内文字） | **必看原图页**：核对 Table 1 原文 |
+| 8 [pdf:p8 Sec. VI] | Sec. V.C–VI、Refs [1–7] | VTB-RT 微秒级仿真与 C 生成器、结论预告、19 人单位邮箱及前 7 篇文献 | 核对结论微差与成员单位 |
+| 9 [pdf:p9 Refs] | Refs [8–42] | 早期 DSP/集群、RTDS、OPAL-RT、HYPERSIM、FPGA/GPU 与 SSN 文献 | 追引平台与求解算法原论文 |
+| 10 [pdf:p10 Refs] | Refs [42–56]、传记 1–15 | GPU 暂态、多开关、VTB、xPC、ADI、Typhoon 文献与前 15 人传记 | 追溯 VTB/Typhoon 与主席背景 |
+| 11 [pdf:p11 Bio] | 传记 16–19 | 末 4 位作者传记及印刷末页 73 | 确认全文收尾无附录遗漏 |
