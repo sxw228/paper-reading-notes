@@ -183,7 +183,7 @@
 | 2025 | `AAD83HX3` | [FPGA Implementation of Nonlinear Model Predictive Control for a Boost Converter with a Partially Saturating Inductor](papers/AAD83HX3-ravera-2025-fpga-implementation-nonlinear-model.md) | 10.3390/electronics14050941 |
 | 2025 | `2DIG4MQW` | [FPGA-Based modelling and embedded real-time simulation of low-voltage DC distribution system with multiple DESs](papers/2DIG4MQW-wang-2025-fpga-modelling-embedded-real.md) | 10.1016/j.epsr.2025.111621 |
 | 2025 | `VU6WQA4S` | [FPGA-Based Real-Time X-in-the-Loop Simulation Testbench for Dynamic Wireless Power Transfer System With Stochastic and Nonlinear Inductance](papers/VU6WQA4S-zheng-2025-fpga-real-time-x-loop-simulation.md) | 10.1109/tte.2024.3410683 |
-| 2025 | `H3BRQ8XX` | [From Static to Quasi-Dynamic: Reconsidering Scheduling and Memory in SDF Compilers](papers/H3BRQ8XX-quasi-dynamic-sdf-scheduling.md) | 10.1109/SBAC-PADW69789.2025.00012 |
+| 2025 | `H3BRQ8XX` | [From Static to Quasi-Dynamic: Reconsidering Scheduling and Memory in SDF Compilers](papers/H3BRQ8XX-quasi-dynamic-sdf-scheduling.md) | 10.1109/sbac-padw69789.2025.00012 |
 | 2025 | `WKJURDUK` | [Hardware-in-the-Loop Real-Time Transient Emulation of Large-Scale Renewable Energy Installations Based on Hybrid Machine Learning Modeling](papers/WKJURDUK-chen-2025-hil-hybrid-ml-large-scale-renewables.md) | 10.1109/JESTIE.2024.3434364 |
 | 2025 | `S6VU8IS7` | [Hardware-in-the-Loop Simulation of ANPC Based on Modified Predictor–Corrector Method](papers/S6VU8IS7-hardware-in-the-loop-simulation-of-anpc.md) | 10.3390/sym17122121 |
 | 2025 | `BF67SD5X` | [Hierarchical Control of DC Coupled Fast EV Charging Station](papers/BF67SD5X-sharida-2025-hierarchical-control-dc-coupled-fast-ev.md) | — |
