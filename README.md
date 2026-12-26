@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（643）
+## 全部精读卡（644）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -512,6 +512,7 @@
 | 2020 | `48FKD8EU` | [Use of efficient task allocation algorithm for parallel real-time EMT simulation](papers/48FKD8EU-bruned-use-efficient-task2020b.md) | 10.1016/j.epsr.2020.106604 |
 | 2019 | `P2SAJ8VM` | [A Fast and Stable Method for Modeling Generalized Nonlinearities in Power Electronic Circuit Simulation and Its Real-Time Implementation](papers/P2SAJ8VM-huang-fast-stable-method2018.md) | 10.1109/tpel.2018.2851570 |
 | 2019 | `WV2NL3DR` | [A Generalized Associated Discrete Circuit Model of Power Converters in Real-Time Simulation](papers/WV2NL3DR-wang-generalized-associated-discrete2019.md) | 10.1109/tpel.2018.2845658 |
+| 2019 | `SKZ8B52Y` | [A Matrix-Inversion Technique for FPGA-Based Real-Time EMT Simulation of Power Converters](papers/SKZ8B52Y-hadizadeh-2019-matrix-inversion-technique-fpga.md) | 10.1109/tie.2018.2833058 |
 | 2019 | `V68XCBXG` | [A Network Analysis Modeling Method of the Power Electronic Converter for Hardware-in-the-Loop Application](papers/V68XCBXG-liu-network-analysis-modeling.md) | 10.1109/TTE.2019.2932959 |
 | 2019 | `YQDA3CV2` | [A new SRF-based power angle control method for UPQC-DG to integrate solar PV into grid](papers/YQDA3CV2-patel-new-srfbased-power2019.md) | 10.1002/etep.2667 |
 | 2019 | `IGYGRYEQ` | [A parallel modular computing approach to real-time simulation of multiple fuel cells hybrid power system](papers/IGYGRYEQ-zhang-parallel-modular-computing2019.md) | 10.1002/er.4515 |
