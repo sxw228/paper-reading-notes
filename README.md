@@ -344,6 +344,7 @@
 | 2023 | `KDH2T488` | [Extended Discrete-State Event-Driven Hardware-in-the-Loop Simulation for Power Electronic Systems Based on Virtual-Time-Ratio Regulation](papers/KDH2T488-zeng-extended-discrete-state-event-driven2023.md) | 10.1109/JESTPE.2023.3266348 |
 | 2023 | `F5D8K2X9` | [Fast DC Charging Infrastructures for Electric Vehicles: Overview of Technologies, Standards, and Challenges](papers/F5D8K2X9-franzese-2023-fast-dc-charging-infrastructures-electric-vehicles-overview-technologies.md) | 10.1109/TTE.2023.3239224 |
 | 2023 | `2ZKZGNBR` | [FPGA-Based Hardware-in-the-Loop (HIL) Emulation of Power Electronics Circuit Using Device-Level Behavioral Modeling](papers/2ZKZGNBR-baghdadi-2023-fpga-hardware-loop-hil.md) | 10.3390/designs7050115 |
+| 2023 | `TDSNVDUI` | [Free Join: Unifying Worst-Case Optimal and Traditional Joins](papers/TDSNVDUI-free-join.md) | 10.1145/3589295 |
 | 2023 | `F2HU8FFA` | [From Graph Theory to Graph Neural Networks (GNNs): The Opportunities of GNNs in Power Electronics](papers/F2HU8FFA-li-2023-gnn-opportunities-power-electronics.md) | 10.1109/ACCESS.2023.3345795 |
 | 2023 | `6JSNDWH8` | [HGBO-DSE: Hierarchical GNN and Bayesian Optimization based HLS Design Space Exploration](papers/6JSNDWH8-hgbo-dse-hls.md) | 10.1109/icfpt59805.2023.00017 |
 | 2023 | `KMA5XUKW` | [Impedance Reshaping Method of DFIG System Based on Compensating Rotor Current Dynamic to Eliminate PLL Influence](papers/KMA5XUKW-xiong-2023-impedance-reshaping-method-dfig-system-compensating-rotor-current.md) | 10.1109/tpel.2023.3346042 |
@@ -704,7 +705,6 @@
 | 1969 | `3MTIVAU5` | [Digital Computer Solution of Electromagnetic Transients in Single- and Multiphase Networks](papers/3MTIVAU5-dommel-digital-computer-solution1969.md) | 10.1109/tpas.1969.292459 |
 | — | `M99XG4W2` | [Ansor: Generating High-Performance Tensor Programs for Deep Learning](papers/M99XG4W2-ansor-tensor-programs.md) | — |
 | — | `UIAINUF3` | [Better Together: Unifying Datalog and Equality Saturation](papers/UIAINUF3-egglog-better-together.md) | — |
-| — | `TDSNVDUI` | [Free Join: Unifying Worst-Case Optimal and Traditional Joins](papers/TDSNVDUI-free-join.md) | — |
 | — | `MP9ZE98M` | [Heterogeneous Real-Time Co-Emulation for Communication-Enabled Global Control of AC/DC Grid Integrated With Renewable Energy](papers/MP9ZE98M-zotero-item-941.md) | — |
 | — | `JHKPT5RD` | [Large-scale periodic scheduling in time-sensitive networks](papers/JHKPT5RD-large-scale-periodic-scheduling-tsn.md) | — |
 | — | `BI74IUG2` | [ProGraML: A Graph-based Program Representation for Data Flow Analysis and Compiler Optimizations](papers/BI74IUG2-programl-program-representation.md) | — |
