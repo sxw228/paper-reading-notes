@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（605）
+## 全部精读卡（606）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -197,6 +197,7 @@
 | 2025 | `QTJ8TPPD` | [Partial Refactorization Techniques for Electromagnetic Transient Simulations](papers/QTJ8TPPD-bruned-2025-partial-refactorization.md) | 10.1109/TPWRD.2025.3574482 |
 | 2025 | `S4QT4BDU` | [PE-GPT: A New Paradigm for Power Electronics Design](papers/S4QT4BDU-lin-2025-pe-gpt-power-electronics-design.md) | 10.1109/TIE.2024.3454408 |
 | 2025 | `AF87BKAC` | [Physics Informed Neural Network—Estimated Circuit Parameter Adaptive Modulation of DAB](papers/AF87BKAC-dey-2025-physics-informed-neural-network-estimated-circuit.md) | 10.1109/tpel.2025.3574873 |
+| 2025 | `835UE6T3` | [Physics-Embedded Neural ODEs for Sim-to-Real Edge Digital Twins of Hybrid Power Electronics Systems](papers/835UE6T3-zheng-2025-physics-embedded-neural-odes.md) | 10.48550/arxiv.2508.02887 |
 | 2025 | `WKMTRQDG` | [Physics-Informed Learning of Proprietary Inverter Models for Grid Dynamic Studies](papers/WKMTRQDG-kwon-2025-physics-informed-learning-proprietary.md) | 10.48550/arxiv.2507.15259 |
 | 2025 | `4TTREEHR` | [Physics-Informed Neural Network Model Description for an SIMO Bidirectional Resonant Converter for Wide-Load Applications](papers/4TTREEHR-cobaleda-2025-physics-informed-neural-network.md) | 10.1109/jestpe.2025.3557529 |
 | 2025 | `C383FE7J` | [Physics-Informed Neural Networks in Grid-Connected Inverters: A Review](papers/C383FE7J-mahdouri-2025-physics-informed-neural-networks.md) | 10.3390/en18205441 |
