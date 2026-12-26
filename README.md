@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（582）
+## 全部精读卡（583）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -404,6 +404,7 @@
 | 2021 | `2DMZSU5N` | [Comparison and Selection of Grid-Tied Inverter Models for Accurate and Efficient EMT Simulations](papers/2DMZSU5N-sano-comparison-selection-grid-tied2021.md) | — |
 | 2021 | `QSWWGCX2` | [Compensation method for parallel real-time EMT studies](papers/QSWWGCX2-bruned-compensation-method-parallel2021b.md) | 10.1016/j.epsr.2021.107341 |
 | 2021 | `ZZ7QBXK3` | [Current-Source Solid-State DC Transformer Integrating LVDC Microgrid, Energy Storage, and Renewable Energy Into MVDC Grid](papers/ZZ7QBXK3-zheng-2021-current-source-solid-state-dc-transformer-integrating-lvdc-microgrid-energy.md) | 10.1109/TPEL.2021.3101482 |
+| 2021 | `9BD9DCSF` | [DCN V2: Improved Deep & Cross Network and Practical Lessons for Web-scale Learning to Rank Systems](papers/9BD9DCSF-wang-2021-dcn-v2-improved-deep.md) | 10.1145/3442381.3450078 |
 | 2021 | `G4HJD7JE` | [Determination of Optimal Shift Frequency for Shifted Frequency-Based Simulation](papers/G4HJD7JE-gao-2021-determination-of-optimal-shift-frequency-for-shifted-frequency-based.md) | 10.1109/TPWRS.2021.3076829 |
 | 2021 | `9B3XAXXH` | [Discrete State Event-Driven Simulation Approach With a State-Variable-Interfaced Decoupling Strategy for Large-Scale Power Electronics Systems](papers/9B3XAXXH-shi-2020-discrete-state-event-driven.md) | 10.1109/tie.2020.3044804 |
 | 2021 | `3VUS54M4` | [Dynamic equivalent modeling for power converter based on LSTM neural network in wide operating range](papers/3VUS54M4-li-2021-dynamic-equivalent-modeling-power.md) | 10.1016/j.egyr.2021.01.041 |
