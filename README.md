@@ -360,7 +360,7 @@
 | 2023 | `3PWIK7BV` | [基于 FPGA 的电力电子系统电磁暂态实时仿真通用解算器](papers/3PWIK7BV-zhou-bin-ji-yu-fpgade-dian-li-dian-zi-xi-tong-dian-ci-zan-tai-shi-shi-fang-zhen-tong-yong-jie-suan-qi2023.md) | 10.19595/j.cnki.1000-6753.tces.220918 |
 | 2023 | `EIT34EP6` | [面向多FPGA实时仿真器的资源优化配置方法](papers/EIT34EP6-fu-2023-multi-fpga-resource-optimization.md) | 10.7500/AEPS20221031016 |
 | 2022 | `CTE2V4RE` | [A Deep Learning-Based Modeling of a 270 V-to-28 V DC-DC Converter Used in More Electric Aircrafts](papers/CTE2V4RE-duenas-2022-a-deep-learning-based-modeling-of-a-270-v-to-28-v-dc-dc-converter-used-in.md) | 10.1109/TPEL.2021.3098468 |
-| 2022 | `G8FRSHQ9` | [A Discrete Small-Step Synthesis Real-Time Simulation Method for Power Converters](papers/G8FRSHQ9-li-discrete-small-step-synthesis2022a.md) | — |
+| 2022 | `G8FRSHQ9` | [A Discrete Small-Step Synthesis Real-Time Simulation Method for Power Converters](papers/G8FRSHQ9-li-discrete-small-step-synthesis2022a.md) | 10.1109/tie.2021.3076702 |
 | 2022 | `FMFFDIHC` | [A Full-Feedforward Technique to Mitigate the Grid Distortion Effect on Parallel Grid-Tied Inverters](papers/FMFFDIHC-khajeh-2022-a-full-feedforward-technique-to-mitigate-the-grid-distortion-effect-on.md) | 10.1109/TPEL.2022.3146235 |
 | 2022 | `QQTERPD8` | [A High Power Density Wide Range DC–DC Converter for Universal Electric Vehicle Charging](papers/QQTERPD8-mukherjee-2022-a-high-power-density-wide-range-dc-dc-converter-for-universal-electric.md) | 10.1109/TPEL.2022.3217092 |
 | 2022 | `FF6MDWXT` | [A Medium Voltage Input Multiport Isolated Output DC Transformer With Power Self-Balancing and Output Fault Isolation](papers/FF6MDWXT-guan-2022-a-medium-voltage-input-multiport-isolated-output-dc-transformer-with-power.md) | 10.1109/TPEL.2022.3230850 |
