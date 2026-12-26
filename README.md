@@ -452,6 +452,7 @@
 | 2021 | `W8X3ZHAV` | [Review of Methods to Accelerate Electromagnetic Transient Simulation of Power Systems](papers/W8X3ZHAV-subedi-2021-review-accelerate-electromagnetic-transient.md) | 10.1109/access.2021.3090320 |
 | 2021 | `GWCRGVPI` | [Simulation Credibility Assessment Methodology With FPGA-based Hardware-in-the-Loop Platform：中文精读](papers/GWCRGVPI-dai-2021.md) | — |
 | 2021 | `QJSQ8X97` | [Small Signal Modeling and Decoupled Controller Design for a Triple Active Bridge Multiport DC–DC Converter](papers/QJSQ8X97-biswas-2020-small-signal-modeling-decoupled.md) | 10.1109/TPEL.2020.3006782 |
+| 2021 | `E87DFKRD` | [Suppression of Chattering in the Real-Time Simulation of the Power Converter](papers/E87DFKRD-liu-suppression-chattering-real-time.md) | 10.1109/tpel.2021.3069099 |
 | 2021 | `ZPWPBDZZ` | [The Impact of Time Delays for Power Hardware-in-the-Loop Investigations](papers/ZPWPBDZZ-ihrens-impact-time-delays2021.md) | 10.3390/en14113154 |
 | 2021 | `PVZ8FUEY` | [一种面向实时仿真的两电平 VSC 建模方法](papers/PVZ8FUEY-lin-chang-yi-zhong-mian-xiang-shi-shi-fang-zhen-de-liang-dian-ping-vscjian-mo-fang-fa2021.md) | — |
 | 2021 | `BME3QXGI` | [基于 FPGA 的电力电子系统实时仿真算法](papers/BME3QXGI-wang-ran-ji-yu-fpgade-dian-li-dian-zi-xi-tong-shi-shi-fang-zhen-suan-fa2021.md) | — |
@@ -643,7 +644,6 @@
 | — | `P7MZXQQI` | [Rewrite Rule Inference Using Equality Saturation](papers/P7MZXQQI-ruler-rewrite-rule-inference.md) | — |
 | — | `ARHCXPXV` | [Scaling Program Synthesis Based Technology Mapping with Equality Saturation](papers/ARHCXPXV-scaling-technology-mapping-equality-saturation.md) | — |
 | — | `3CDPDF8K` | [Succinct Structure Representations for Efficient Query Optimization](papers/3CDPDF8K-succinct-query-optimization.md) | — |
-| — | `E87DFKRD` | [Suppression of Chattering in the Real-Time Simulation of the Power Converter](papers/E87DFKRD-liu-suppression-chattering-real-time.md) | — |
 | — | `8T74QJF5` | [Towards Higher Performance and Robust Compilation for CGRA Modulo Scheduling](papers/8T74QJF5-robust-cgra-modulo-scheduling.md) | — |
 
 ## 维护
