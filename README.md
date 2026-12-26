@@ -290,7 +290,7 @@
 | 2024 | `7PJRTE2M` | [Digital Twins for Modern Power Electronics: An investigation into the enabling technologies and applications](papers/7PJRTE2M-bai-2024-digital-twins-modern-power.md) | 10.1109/mele.2024.3423111 |
 | 2024 | `JHNTKSKD` | [DISC: Exploiting Data Parallelism of Non-Stencil Computations on CGRAs via Dynamic Iteration Scheduling](papers/JHNTKSKD-disc-dynamic-iteration-scheduling.md) | 10.1145/3676536.3676734 |
 | 2024 | `AU5F8PRZ` | [DMM-ESH Technique for Real-time Simulation of Three-level NPC Dual Active Bridge Converter](papers/AU5F8PRZ-yan-2024-dmm-esh-technique-real.md) | 10.1109/iecon55916.2024.10905616 |
-| 2024 | `9E2J63DH` | [FireAxe：面向大规模 RTL 设计的分区式 FPGA 加速仿真](papers/9E2J63DH-whangbo-2024-fireaxe-partitioned-fpga.md) | 10.1109/ISCA59077.2024.00044 |
+| 2024 | `9E2J63DH` | [FireAxe: Partitioned FPGA-Accelerated Simulation of Large-Scale RTL Designs](papers/9E2J63DH-whangbo-2024-fireaxe-partitioned-fpga.md) | 10.1109/ISCA59077.2024.00044 |
 | 2024 | `6SS8DG4H` | [FOSS: A Self-Learned Doctor for Query Optimizer](papers/6SS8DG4H-foss-query-optimizer.md) | 10.1109/icde60146.2024.00330 |
 | 2024 | `7BZSU9CP` | [FPGA-Based Implicit–Explicit Real-Time Simulation Solver for Railway Wireless Power Transfer With Nonlinear Magnetic Coupling Components](papers/7BZSU9CP-xu-2024-fpga-implicit-explicit-real-time-simulation-solver-railway.md) | 10.1109/TTE.2023.3332583 |
 | 2024 | `NGZA9TJT` | [FPGA-Based Real-Time Simulation of Five-Phase PMSM System for Fault Tolerant Controller-HIL Applications](papers/NGZA9TJT-bai-2024-fpga-real-time-simulation-five-phase-pmsm-system.md) | 10.1109/tia.2024.3439490 |
