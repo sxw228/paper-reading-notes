@@ -704,7 +704,7 @@
 | 1994 | `C4WRUI2U` | [Decoupled Simulation of DC-Linked Power Electronic Systems Using Transmission-Line Links](papers/C4WRUI2U-hui-1994-decoupled-simulation-dc-linked.md) | 10.1109/63.285497 |
 | 1993 | `63CW5JDI` | [Computation of Electro-Magnetic Transients Using Dual or Multiple Time Steps](papers/63CW5JDI-1993-computation-of-electromagnetic-transients-using-dual-or-multiple-time-steps.md) | 10.1109/59.260867 |
 | 1992 | `DTXXBU2G` | [A REAL TIME DIGITAL SIMULATOR FOR TESTING RELAYS](papers/DTXXBU2G-mclaren-real-time-digital1992.md) | 10.1109/61.108909 |
-| 1992 | `HQTCN65V` | [Maximally Fast and Arbitrarily Fast Implementation of Linear Computations](papers/HQTCN65V-potkonjak-1992-fast-linear-computations.md) | — |
+| 1992 | `HQTCN65V` | [Maximally Fast and Arbitrarily Fast Implementation of Linear Computations](papers/HQTCN65V-potkonjak-1992-fast-linear-computations.md) | 10.1109/iccad.1992.279356 |
 | 1992 | `X39IQQMX` | [Real-Time Digital Simulator for Power System Analysis on a Hypercube Computer](papers/X39IQQMX-taoka-realtime-digital-simulator1992a.md) | 10.1109/59.141680 |
 | 1991 | `DC7HAQGF` | [Computer Simulation of a Converter-Fed DC Drive Using the Transmission-Line Modeling Technique](papers/DC7HAQGF-hui-1991-computer-simulation-converter-fed.md) | 10.1109/63.97763 |
 | 1991 | `QNSJH7TM` | [Power Converter Simulation Module Connected to the EMTP](papers/QNSJH7TM-mahseredjian-power-converter-simulation1991.md) | 10.1109/59.76692 |
