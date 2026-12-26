@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（631）
+## 全部精读卡（632）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -315,6 +315,7 @@
 | 2023 | `44RJP3FJ` | [A Survey of Power System State Estimation Using Multiple Data Sources: PMUs, SCADA, AMI, and Beyond](papers/44RJP3FJ-cheng-2023-survey-power-system-state-estimation-multiple-data-sources.md) | 10.1109/TSG.2023.3286401 |
 | 2023 | `ENTJJJZG` | [A Widely Applicable Modeling and Efficient Simulation Method for Power Electronics Grids Based on Unit Switching Circuits](papers/ENTJJJZG-wang-2023-widely-applicable-modeling-efficient-simulation-method-power-electronics.md) | 10.1109/TSG.2023.3261440 |
 | 2023 | `HQWT4KH3` | [A Zero-knowledge ANN-based Waveform and Critical Parameter Calculator for Resonant Converters](papers/HQWT4KH3-xiao-2023-zero-knowledge-ann-waveform.md) | 10.1109/iecon51785.2023.10312704 |
+| 2023 | `7FJASKBU` | [An Adaptive Word-Length Selection Method to Optimize Hardware Resources for FPGA-Based Real-Time Simulation of Power Converters](papers/7FJASKBU-zhao-2023-adaptive-word-length-selection.md) | 10.1109/access.2023.3328919 |
 | 2023 | `9JJGN3GT` | [An Event-Driven Real-Time Simulation for Power Electronics Systems Based on Discrete Hybrid Time-Step Algorithm](papers/9JJGN3GT-zheng-event-driven-real-time-simulation2022.md) | 10.1109/tie.2022.3187594 |
 | 2023 | `NE5PGQA4` | [An FPGA-Based Hierarchical Parallel Real-Time Simulation Method for Cascaded Solid-State Transformer](papers/NE5PGQA4-li-fpgabased-hierarchical-parallel2023a.md) | 10.1109/TIE.2022.3181408 |
 | 2023 | `C5DJZKNP` | [ANN-Aided Data-Driven IGBT Switching Transient Modeling Approach for FPGA-Based Real-Time Simulation of Power Converters](papers/C5DJZKNP-zotero-item-1086.md) | 10.1109/tte.2022.3201656 |
