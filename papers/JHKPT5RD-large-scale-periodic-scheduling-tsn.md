@@ -1,165 +1,86 @@
 # Large-scale periodic scheduling in time-sensitive networks
 
-- 作者：Marek Vlk、Kateřina Brejchová、Zdeněk Hanzálek、Siyu Tang
-- 出处：*Computers & Operations Research*, 137 (2022), 105512
-- 年份：2022（2021 年在线发表）
-- DOI：10.1016/j.cor.2021.105512
-- Zotero key：JHKPT5RD
-- 证据说明：公式、报告数字和关键事实均直接取自源 PDF，并在本卡引用范围内绑定可定位证据；未引用内容未做全篇转换或认证。
+**作者**：Marek Vlk, Kateřina Brejchová, Zdeněk Hanzálek, Siyu Tang
+**出处**：Computers & Operations Research, Vol. 137, 105512
+**年份**：2022
+**DOI**：10.1016/j.cor.2021.105512
+**Zotero key**：JHKPT5RD
 
-## § 1 — 研究问题与重要性
+> **使用边界声明**：本卡仅索引论文事实与证据。课题对比与审稿判断另写研究线笔记，并回查源 PDF。
 
-**论文直接陈述。** 论文解决的是 IEEE 802.1Qbv Time-Sensitive Networking（TSN）中的离线周期调度：给定网络拓扑、已确定的 flow 路径、每条 flow 的 period、release date、deadline、payload，以及交换机队列和链路参数，给每个 frame 的第一次周期出现分配发送起点和 egress queue，使其所有周期副本同时满足 release/deadline、链路互斥、逐跳 precedence、zero-jitter 和 frame isolation constraint（FIC）。IEEE 标准规定了 gate 和 queue 如何按时间表工作，却不规定怎样计算这个时间表；因此，调度器本身是把确定性 Ethernet 从规范变成可部署配置的关键环节。[pdf:E01]（PDF 物理页 1，Abstract 与 Section 1）
+## 1. 核心问题、方法机制与精确边界
 
-重要性不只是“快一点”。工业控制和航空网络要让消息延迟及其抖动可预期；网络规模增大后，如果设计阶段算不出一张可行表，IEEE 802.1Qbv 的实时能力就无法使用。作者给出的既有结果显示，精调的 SMT/ILP 方法在数十节点、数十至数百 flow 时就可能耗费数小时，而本文要把问题推进到 2000 个节点、超过 10,000 条 flow 和 90,000 余个 frame occurrence 的量级。[pdf:E01]（PDF 物理页 1，Introduction）
+### 核心问题
+本文求解 IEEE 802.1Qbv TSN 时间触发（TT）周期流量离线静态调度问题，扩展 Graham 记法为 $\text{PD}|T_i, r_i, d_i, \overline{jit}_i=0, \text{prec}, \star|-$，即专用链路、周期、释放/截止期、零抖动、路径先后与帧隔离约束（FIC）下的无目标可行性判定 [pdf:p1 Sec. 1] [pdf:p3 Sec. 3.2]。针对既有 SMT/ILP 仅能处理约 4–10 交换机、数十至 250 流的瓶颈，提出不依赖第三方求解器的专用算法 EPIC（Efficient Probing Instructed by Conflicts），在 1 h 时限内求解 2000 节点、逾 10000 流实例 [pdf:p1–p2 Sec. 1]。
 
-## § 2 — 前人工作与不足
+### 方法机制
+1. **模型与前置路径**：网络建模为有向图 $G=(V,E)$，链路与出口队列为调度资源，交换机并行硬件不竞争资源 [pdf:p3 Sec. 3.1]。预处理以 BFS 按最小跳数固定路径（复杂度 $O(|F|(|V|+|E|))$）；因零抖动，仅需为每流各链路首次帧发生 $f_{i,a,b}$ 分配整数开始时刻 $s_{i,a,b}$ 与队列号 $\lambda_{i,a,b}$ [pdf:p3 Sec. 3.2]。
+2. **完备版 EPIC**：在部分调度空间顺序赋值 $(s,\lambda)$，传播起止时刻收紧时间窗 $[est,lst]$ 以保证约束 (1) 与 (3) [pdf:p6–p7 Sec. 5.1]。动态变量选择按准则 $crit$ 从小到大挑帧：分子静态预计算（截止期、松弛度与路径次序，保证按路径顺序赋值），分母为冲突计数 $conflicts$（随回跳递增） [pdf:p8 Sec. 5.2.2]。
+3. **一致性检查与回跳重启**：仅对同链路已分配帧查 FIC (4) 与链路约束 (2) [pdf:p8–p9 Sec. 5.2.4]。FIC 违背时将前驱 $prec(m'), prec(k)$ 入全局冲突集 $gs$ 并递增队列，用尽则置 $s\leftarrow\infty$ 回跳；资源重叠时用 Bézout 恒等式模 $g=\gcd(T_i,T_j)$ 跳过重叠并将 $m'$ 入 $cs[k]$ [pdf:p8–p9 Alg. 2]。域尽时跳回 $cs[k],gs$ 最大索引 $m$ 并合并冲突集；配合指数重启（初值 64、倍率 1.3，保留冲突计数）优先调度高冲突帧 [pdf:p7–p9 Sec. 5.2.1–5.2.5]。
+4. **启发式加速**：`EPIC_H` 省略 $gs$（FIC 冲突入 $cs[k]$）；`EPIC_T` 在 `EPIC_H` 上将 $val++$ 放大为 $(s+T_i/100,0)$；`EPIC_C` 在 `EPIC_H` 上用长度 $|allFrames|/10$ 的环形缓冲监测索引 $k$ 多样性 $numDiff$，陷入振荡时自适应放大步进 $delta$ [pdf:p10–p11 Sec. 5.3, Sec. 6.1]。
 
-**相关文献中的已有结论，按本文综述。** 早期 TSN scheduler 多把约束编码成 SMT、ILP 或 constraint programming，再交给通用 solver。论文列举的代表性规模包括：Craciunas 等的 SMT scheduler 在 5 个 switch、7 个 end-station、最多 100 条 flow（1490 个 occurrence）上用到 5 小时；Oliver 等在 10 个 switch、50 个 end-station、最多 50 条 flow（264 个 occurrence）上用到 40 小时；dos Santos 等的 10-switch、50-end-station、10-multicast-flow 实例用到 80 小时；Vlk 等的 ILP scheduler 在 4 个 switch、16 个 end-station、少于 250 条 flow（不超过 2000 个 occurrence）时接近 10 分钟。[pdf:E01]（PDF 物理页 1，Introduction）这些方法表达力强，但变量和析取约束随 flow、路径长度及周期副本迅速膨胀，通用 solver 的搜索并没有利用本问题特有的周期结构。
+### 精确边界条件
+- **已验证范围**：离线调度（单实例 1 h，抽样加测 4 h）；合成产线拓扑（`HYBRID_LINE`、`HYBRID_TREE`，100–2000 节点，9000 例，最高成功调度 10812 流 / 93814 帧发生）与航电拓扑（20 例，1267–2786 流） [pdf:p10–p13 Sec. 6.1–6.2]。
+- **显式前置条件**：BFS 预固定路由（未联合路由）；单帧载荷 $p_i\le 1542\text{ B}$，$0\le r_i<\tilde{d}_i\le T_i$；时间取整数 $\mu\text{s}$（资源约束传输时长向上取整）；严格零抖动；帧完整到达交换机后入队；时钟误差上界 $\delta$ 已知；仅限离线配置，不适用于运行时在线增流 [pdf:p3–p5 Sec. 3.2–3.4] [pdf:p10 Sec. 6]。
+- **未涵盖或未报告**：无优化目标（仅判可行） [pdf:p1 Sec. 1] [pdf:p6 Sec. 4]；未建模 AVB/BE 流量；未报告实机部署、实现语言或内存实测（仅给出空间 $O(|allFrames|^2)$ 与指数最坏时间复杂度） [pdf:p9 Sec. 5.2.7]；单实例禁并行，未测多线程 [pdf:p10 Sec. 6]。
 
-已有 heuristic 的另一条路线是 EDF、as-soon-as-possible、Tabu、GRASP 或 no-wait scheduling。其不足不是简单的“没有考虑某个约束”：no-wait 会禁止 frame 在交换机 queue 中等待，删掉一块真实的调度自由度；one-pass 方法一旦早期放置不合适，通常无法撤销并重排；一些方法还假设 release time 为 0、忽略 jitter，或只用一个 TT queue。本文进一步把 TSN scheduling 与 periodic job-shop、blocking operation、unit-capacity buffer 联系起来，并指出 TSN 特有的 queue/gate 语义使已有 job-shop 方法不能直接照搬。[pdf:E02]（PDF 物理页 2，Sections 2.2–2.4）
+## 2. 关键公式、实验配置与核心量化表
 
-## § 3 — 重建作者的思考路径
+### 关键公式与变量
+符号见 [pdf:p4 Table 1]：$s_{i,a,b}$、$\lambda_{i,a,b}\in\{0,\dots,q_{a,b}-1\}$ 为变量，$L_{i,a,b}=8p_i/c_{a,b}$，$d_{a,b}$ 为链路时延，$d_a$ 为交换时延，$\delta$ 为时钟误差，$HP=\text{lcm}\{T_i\}$。
 
-在本文提出 EPIC 之前，可以沿以下线索走到它。第一，调度变量其实很少：zero-jitter 让一条 flow 在某链路上的所有 occurrence 都由第一个 occurrence 的 start time 决定；但每一次一致性检查仍要顾及整个 hyper-period。第二，release/deadline 和逐跳 precedence 可收缩成 start-time domain 的上下界，真正困难的是同链路 resource conflict 与 FIC。第三，periodic resource conflict 可用 period 的 greatest common divisor（gcd）和 Bézout identity 检查，不必逐一枚举全部时间点。第四，constraint satisfaction 领域已有 conflict-directed backjumping：失败时不用退回上一个变量，而可退到真正造成冲突的旧变量。[pdf:E02]（PDF 物理页 2，Section 2.4）
+1. **释放/截止期与先后** [pdf:p4 Eq. (1), (3)]：$s_{i,t_i,t'_i}\ge r_i$，$s_{i,l'_i,l_i}\le \tilde{d}_i-L_{i,l'_i,l_i}-d_{l'_i,l_i}$；$s_{i,a,b}\ge s_{i,x,a}+L_{i,x,a}+d_{x,a}+d_a+\delta$。
+2. **链路互斥** [pdf:p4 Eq. (2)] [pdf:p5 Eq. (6)–(7)]：同链路流对 $i<j$ 全周期发生互不重叠；ILP 以 Bézout 恒等式写为 $L_{i,a,b}\le s_{j,a,b}-s_{i,a,b}+g_{i,j}q^{a,b}_{i,j}\le g_{i,j}-L_{j,a,b}$；EPIC 以无符号取模检验 $s(m')-s(k)\bmod g\ge L(k)$ 与 $s(k)-s(m')\bmod g\ge L(m')$ [pdf:p8–p9 Alg. 2]。
+3. **帧隔离（FIC）** [pdf:p4–p5 Eq. (4)]：$(s_{i,a,b}+\alpha T_i\le s_{j,y,a}+\beta T_j+L_{j,y,a}+d_{y,a}-\delta)\vee(s_{j,a,b}+\beta T_j\le s_{i,x,a}+\alpha T_i+L_{i,x,a}+d_{x,a}-\delta)\vee(\lambda_{i,a,b}\ne\lambda_{j,a,b})$；ILP 取 $M=HP$，用两对二进制变量 $z^{a,b}_{i,j},\bar{z}^{a,b}_{i,j}$ 与 $z^{a,b}_{i,j,\alpha,\beta},\bar{z}^{a,b}_{i,j,\alpha,\beta}$ 且四者和为 3 [pdf:p5–p6 Eq. (9)–(13), (17)–(18)]。
+4. **选择准则与环形缓冲** [pdf:p8 Eq. (20)] [pdf:p10 Sec. 5.3.3]：$crit(f_{i,a,b})=[\tilde{d}_i(lst_{i,a,b}-est_{i,a,b})+order(f_{i,a,b})]/conflicts(f_{i,a,b})$；$delta=\max\{1,\lceil 10(1-numDiff/numLI)\rceil\}$。
 
-接着出现本文特有的困难：FIC 是涉及两条 flow 的两个 outgoing frame 及其两个 predecessor 的四-frame 关系，当前变量失败时，真正该移动的可能是任一 predecessor；局部 conflict set 可能在多次 backjump 后丢失因果链。于是，一个自然路线是：保留局部 conflict set，再补一个 global conflict set；用 domain 语义直接跳到“下一个可能解除当前冲突”的值；同时用冲突次数动态改变变量顺序，让搜索尽早处理最难的 frame。**基于证据的推断：** EPIC 可以理解为“把通用 CSP 的回溯骨架，改造成认识 TSN 约束语义的专用搜索器”，而不是换一个 solver。[pdf:E05]（PDF 物理页 5，FIC 与 alternative graph 解释）
+### 实验配置与基线
+- **平台与基线**：双路 Xeon E5-2690 v4（2.6 GHz，256 GB ECC），单线程（Gurobi 9.0 `Threads=1`、Z3 4.8.8），时限 1 h（抽样 14400 s）；基线为 `EDF`、`GRASP`（$\lambda=1$）、`SMT`、`ILP` [pdf:p10 Sec. 6] [pdf:p12 Sec. 6.1]。
+- **产线数据集（9000 例）**：`HYBRID_LINE`/`HYBRID_TREE`（中心环接树/线子网，80% 子网内、20% 跨环，跳数 $\le 8$），$|V|\in\{100,250,500,1000,2000\}$ 对应流上限 $\{1500,2500,4000,8000,12000\}$；$d_a=10$、$d_{a,b}=0.17\,\mu\text{s}$，$q_{a,b}=2$，$c_{a,b}=1\text{ Gbit/s}$，$p_i\in[72,1542]\text{ B}$，窗长 20%–50% $T_i$；周期集 $P_1=\{400,500,1000\}$、$P_2=\{500,1000,2000\}$（$HP=2000$）、$P_3=\{500,800,1000,2000,4000\}$（$HP=4000\,\mu\text{s}$）；忽略 FIC 首次适应生成 [pdf:p10–p11 Sec. 6.1, Table 3]。
+- **航电数据集（20 例）**：双三角加环拓扑，5 种流数（1267–2786），周期 $P_4=\{12500,25000,50000,100000,200000\}\,\mu\text{s}$ 与 $P_4/100$，$d_a\in\{1,10\}\,\mu\text{s}$，$d_{a,b}=0$，$\delta=0.1\,\mu\text{s}$，$q_{a,b}=2$，$r_i=0$，$\tilde{d}_i=T_i$ [pdf:p13 Sec. 6.2]。
 
-## § 4 — 核心 Intuition
+### 核心量化结果
 
-EPIC 的核心 intuition 是：不要盲目遍历完整 schedule，也不要一次贪心定死；先构造 partial schedule，每次只放一个 frame，一旦发生冲突，就记录“谁导致了失败”，直接跳回最相关的旧 frame，并把该冲突用于重排后续变量。zero-jitter、gcd 检查和上下界传播把每次判断压缩到本问题的结构上；restarts 则让累积的 conflict counts 把下一轮搜索重新聚焦到反复出问题的 frame。[pdf:E06]（PDF 物理页 6，Section 5 与 Fig. 3）
+**表 A：产线数据集（9000 例，1 h）可调度占比（%，line / tree）** [pdf:p11 Table 4]
 
-## § 5 — 具体方法与完整 Pipeline
+| 节点 | Any | EDF | GRASP | SMT | ILP | EPIC | EPIC_H | EPIC_T | EPIC_C |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 100 | 64.0/67.3 | 0.2/0.3 | 17.1/17.1 | 25.9/26.3 | 34.9/35.7 | 54.3/57.7 | 52.7/57.3 | **62.6/66.2** | 62.2/65.9 |
+| 250 | 57.6/62.1 | 0.2/0.0 | 13.0/13.6 | 23.7/22.1 | 31.8/33.7 | 42.6/46.6 | 43.9/47.6 | **55.9/60.8** | 54.1/60.4 |
+| 500 | 53.9/58.8 | 0.0/0.0 | 10.7/3.4 | — | 29.7/31.4 | 38.3/40.7 | 40.0/42.8 | **52.8/57.9** | 51.3/56.3 |
+| 1000 | 55.7/61.1 | 0.0/0.0 | 7.3/9.6 | — | 28.3/32.0 | 35.2/37.7 | 37.8/41.4 | **54.6/60.7** | 52.6/57.9 |
+| 2000 | 51.6/55.4 | 0.0/0.0 | 7.8/8.9 | — | 31.2/33.6 | 30.2/31.3 | 33.2/36.6 | **50.0/54.9** | 47.7/52.8 |
+| **Mean** | **58.7** | **0.1** | **10.8** | **—** | **32.2** | **41.5** | **43.3** | **57.6** | **56.1** |
 
-以论文的三-flow 例子为线索，完整 pipeline 如下。
+注：SMT 在 500 节点部分实例超时逾 14 h 未出结果 [pdf:p11 Sec. 6.1]。
 
-1. **预处理输入。** 网络是有向图；每个有向 link 是一个 unary scheduling resource，switch 本身可通过并行端口同时收发。flow 给出 talker、listener、payload、period、deadline、release date；路径预先用 breadth-first search 取 hop 数最少的路径。调度变量是每条 flow 在每条路径 link 上第一个 frame occurrence 的 start time `s` 和 queue ID `λ`；后续 occurrence 的 start time由 `s + kT` 推出。[pdf:E03]（PDF 物理页 3，Sections 3.1–3.3 与 Table 1）
-2. **建立可行域。** 从 talker 向后传播 earliest start time，从 listener 向前传播 latest start time，把 release、deadline、link delay、switch delay、synchronization error 和相邻 hop 的 transmission duration 纳入上下界。若任何 frame 的 `est > lst`，立即判定 infeasible。[pdf:E07]（PDF 物理页 7，Section 5.1）
-3. **动态选 frame。** 所有未赋值 frame 放在 priority queue。最初倾向选择 deadline 更早、slack 更小且 precedence order 更前的 frame；搜索中则用 conflict count 降低反复冲突 frame 的 criterion，使它们更早被处理。[pdf:E08]（PDF 物理页 8，Section 5.2.2 与 Eq. 20）
-4. **尝试一个 `(start time, queue)`。** 先从当前下界和 queue 0 开始。release/deadline 与 precedence 已由 domain propagation 保证，在线只检查同一 link 上的 FIC 和 resource conflict。FIC 不满足时，先试下一 queue；resource conflict 不满足时，利用 gcd/Bézout 直接算出能越过重叠区间的下一个 start time，而不是逐微秒加一。[pdf:E09]（PDF 物理页 9，Section 5.2.4）
-5. **成功则前进，失败则 backjump。** 若某 frame 的 domain 已耗尽，算法从 local conflict set 与 global conflict set 中选最近赋值的冲突 frame，退回该处，清掉其后的赋值，并合并 conflict 信息；若两类 conflict set 都为空，则返回 infeasible。[pdf:E07]（PDF 物理页 7，Fig. 4 与 Section 5.2.1）
-6. **周期性 restart。** 初始允许 64 次 backjump；达到阈值后清空当前 partial schedule，但保留每个 frame 的 conflict count。下一轮因 variable order 已改变，不会机械重复原搜索；阈值每次乘 1.3，因此完整版本不会永远停留在浅层搜索。[pdf:E09]（PDF 物理页 9，Section 5.2.5）
-7. **可选 heuristic acceleration。** EPIC_H 删除 global conflict set；EPIC_T 再把 start-time 增量改为 `T_i/100`；EPIC_C 则用 circular buffer 观察搜索是否困在少量 index 上，并自适应放大增量。这些版本跳过部分信息或 domain value，换取速度，因而不再 complete。[pdf:E10]（PDF 物理页 10，Section 5.3）
-8. **输出。** 所有 frame 均赋值后，输出每个 link 的周期 start time 与 queue ID；它们可进一步转换成 IEEE 802.1Qbv 的 gate control schedule。论文未报告 FPGA 映射、RTL、固定点数值格式或在线硬件执行，因为研究对象是 CPU 上的离线组合调度器，而不是实时网络仿真器或硬件加速器。
+**表 B：极限规模、消融与航电结果** [pdf:p11 Sec. 6.1] [pdf:p13 Table 5–6]
 
-附录把上述 pipeline 在三-flow 例子中逐步展开：global conflict set 让 exact EPIC 在局部 conflict set 已空时仍能追溯到最早的 `f_{0,5,3}`，把它从 `10|30|50` 移到 `11|31|51`，随后找到 Fig. 2 的可行解；不带 global set 的 heuristic 在同一状态会返回“solution not found”。[pdf:E14]（PDF 物理页 14，Appendix 起始）[pdf:E15]（PDF 物理页 15，Appendix 结尾）
+| 维度 | 核心精确数值 | 定位 |
+|---|---|---|
+| 极限规模 | ILP 最高 5268 流（45564 帧）；EPIC 最高 10812 流（93814 帧，2000 节点 `HYBRID_TREE`、$P_2$），流数 +105% 以上 | [pdf:p11 Sec. 6.1] |
+| 去 $gs$ 漏解 | 全 9000 例中仅 86 例（$<0.96\%$）`EPIC` 有解而 `EPIC_H` 无解 | [pdf:p11 Sec. 6.1] |
+| 准则与重启（100 节点） | 无重启：EST 3.7%、LST 12.8%、MRT 10.7%、RED 10.3%、SLK 34.9%、EDF 35.3%、RM+EDF 35.9%、SLK+EDF 39.6%、SLK+EDF+Conf 42.5%；加重启：SLK+Conf 40.3%、EDF+Conf 41.7%、RM+EDF+Conf 41.9%、SLK+EDF+Conf **55.9%** | [pdf:p13 Table 5] |
+| 加 no-wait | 均值降：EPIC 41.5→18.7%，EPIC_H 43.3→25.1%，EPIC_T 57.6→28.3%，EPIC_C 56.1→25.5% | [pdf:p13 Sec. 6.1] |
+| 航电（每组 5 例） | 基线全 0；$(1,P_4)$：EPIC 2，H/T/C **5**；$(1,P_4/100)$：EPIC 3，H/T/C **4**；$(10,P_4)$：EPIC/H 0，T/C **5**；$(10,P_4/100)$：全 0 | [pdf:p13 Table 6] |
 
-## § 6 — 核心数学推导（无形式化数学则跳过）
+## 3. 视觉与证据地图（逐页回查索引）
 
-先固定符号。`T_i` 是 flow `i` 的 period，`p_i` 是 payload，`c_{a,b}` 是 link speed，`L_{i,a,b}=8p_i/c_{a,b}` 是 transmission duration，`s_{i,a,b}` 是第一个 occurrence 的 start time，`λ_{i,a,b}` 是 queue ID。整个 schedule 的 hyper-period 为
-
-\[
-HP=\operatorname{lcm}\{T_i\mid i\in\mathcal F\},\qquad
-s^{(k)}_{i,a,b}=s_{i,a,b}+kT_i.
-\]
-
-因此，算法只搜索首个 occurrence，却能表示严格周期的全部 occurrence。[pdf:E03]（PDF 物理页 3，Section 3.2）
-
-release/deadline 约束把第一跳和最后一跳夹在时间窗内：
-
-\[
-s_{i,t_i,t'_i}\ge r_i,\qquad
-s_{i,l'_i,l_i}\le \tilde d_i-L_{i,l'_i,l_i}-d_{l'_i,l_i}.
-\]
-
-逐跳 precedence 则是
-
-\[
-s_{i,a,b}\ge s_{i,x,a}+L_{i,x,a}+d_{x,a}+d_a+\delta,
-\]
-
-即 frame 完整到达前一 switch、经过 link delay、switching delay 和最大时钟偏差后，才可从下一 link 发出。[pdf:E04]（PDF 物理页 4，Eqs. 1–3）
-
-resource constraint 的关键不是把 hyper-period 中每对 occurrence 都展开。对同一 link 上 flow `i,j`，令
-
-\[
-g=\gcd(T_i,T_j),\quad
-d_1=(s_j-s_i)\bmod g,\quad
-d_2=(s_i-s_j)\bmod g.
-\]
-
-只要同时满足 `d_1 ≥ L_i` 与 `d_2 ≥ L_j`，两个无限周期的 transmission 区间就不重叠；任一条件失败时，差额也直接给出下一个值得尝试的 start time。这是 Bézout identity 在本算法中产生加速的地方。[pdf:E09]（PDF 物理页 9，Section 5.2.4）
-
-FIC 比 resource constraint 更难。对进入 switch `a` 的 predecessor link `(x,a)`、`(y,a)`，以及从同一 egress link `(a,b)` 发出的两条 flow，在 occurrence `α,β` 上必须满足
-
-\[
-\begin{aligned}
-&(s_{i,a,b}+\alpha T_i\le s_{j,y,a}+\beta T_j+L_{j,y,a}+d_{y,a}-\delta)\\
-\lor{}&(s_{j,a,b}+\beta T_j\le s_{i,x,a}+\alpha T_i+L_{i,x,a}+d_{x,a}-\delta)\\
-\lor{}&(\lambda_{i,a,b}\ne\lambda_{j,a,b}).
-\end{aligned}
-\]
-
-普通语言是：如果两帧进同一 egress queue，则必须有一帧已离队后另一帧才完全入队；否则就分配到不同 queue。FIC 让冲突原因跨越四个 frame，因此需要 global conflict set。[pdf:E05]（PDF 物理页 5，Eq. 4 与 Section 4）
-
-动态 variable ordering 使用
-
-\[
-\operatorname{crit}(f_{i,a,b})=
-\frac{\tilde d_i\,(lst_{i,a,b}-est_{i,a,b})+\operatorname{order}(f_{i,a,b})}
-{\operatorname{conflicts}(f_{i,a,b})}.
-\]
-
-最小 criterion 优先：slack 小、deadline 早、precedence 靠前或历史冲突多的 frame 更早被选中。实现为每个 frame 保存 conflict set，因此空间复杂度为 frame 数的平方；最坏时间复杂度仍是 exponential，论文没有给出 polynomial guarantee。[pdf:E08]（PDF 物理页 8，Eq. 20）[pdf:E09]（PDF 物理页 9，Section 5.2.7）
-
-## § 7 — 实验设计与结论
-
-**问题 1：EPIC 是否比通用 solver 和常见 heuristic 更可扩展？** 实验比较 EDF、GRASP、Z3 4.8.8 的 SMT、Gurobi 9.0 的 ILP、exact EPIC，以及 EPIC_H/EPIC_T/EPIC_C。所有 solver 禁止并行，单实例时限 1 小时；机器为双路 Intel Xeon E5-2690 v4、每 CPU 14 核、2.6 GHz、256 GB DDR4 ECC。production-line 数据集含 9000 个实例，覆盖 100、250、500、1000、2000 节点，两种 ring-plus-tree/line 拓扑和三组 period；flow 上限随规模从 1500 增至 12,000。[pdf:E10]（PDF 物理页 10，Section 6 与 6.1）
-
-答案是：在“1 小时内找到可行表”的指标上，Table 4 的总体平均成功率为 EDF 0.1%、GRASP 10.8%、ILP 32.2%、EPIC 41.5%、EPIC_H 43.3%、EPIC_T 57.6%、EPIC_C 56.1%；SMT 因 500 节点实例有时超过 14 小时，只报告到 250 节点，不能计算同口径总体均值。ILP 找到的最大实例为 5268 条 flow、45,564 个 occurrence；EPIC 系列达到 10,812 条 flow、93,814 个 occurrence，flow 数高 105% 以上。EPIC 找到而 EPIC_H 未找到的情况为 86/9000，低于 0.96%，说明删除 global set 在该数据分布上通常以少量 completeness 损失换来速度。[pdf:E11]（PDF 物理页 11，Table 4 与相邻正文）
-
-**问题 2：优势只是“耗满 1 小时多碰运气”吗？** Fig. 6–8 分别按 flow 数展示 schedulability、所有实例平均求解时间、仅成功实例平均求解时间。EPIC_T/EPIC_C 的 schedulability 曲线延伸到更大 flow 数；成功实例上的平均时间通常明显低于 ILP。把时限延到 14,400 秒后，大部分可解实例仍集中在很短时间内完成，超过 3600 秒只带来很小的额外成功率；因此 heuristic 的主要收益是更早进入有希望的搜索区域，而不是单纯多等。[pdf:E12]（PDF 物理页 12，Figs. 6–8 与相邻正文）
-
-**问题 3：conflict count 与 restart 真有作用吗？** 100-node 实验中，完整 criterion `SLK+EDF+Conf` 的 schedulability 从无 restart 的 42.5% 提高到有 restart 的 55.9%；不含 conflict count 的 criterion 在 restart 后变量顺序不变，只会重复相同搜索，因此没有报告收益。论文据此把“保留 conflict count、丢弃 partial schedule”而非 restart 本身视为有效机制。[pdf:E13]（PDF 物理页 13，Table 5）
-
-**问题 4：负载结构和领域变化会怎样？** Fig. 9 显示 maximum link utilization 超过约 0.2 后成功率开始明显下降。20 个 avionic 实例覆盖 1267–2786 条 flow、两种 node delay 和原 period/缩短 100 倍的 period；原始设置下 EPIC_H/EPIC_T/EPIC_C 均解出 5/5，而 EDF、GRASP、SMT、ILP 为 0/5；最苛刻的 `node delay=10, period=P4/100` 下所有方法均为 0/5。它证明算法并非无条件扩展，deadline slack 与 period 结构仍决定可解性。[pdf:E13]（PDF 物理页 13，Fig. 9 与 Table 6）
-
-**问题 5：允许 queue 中等待是否必要？** 把 no-wait 加回全部实例后，平均成功率从 41.5% 降到 18.7%（EPIC）、43.3% 降到 25.1%（EPIC_H）、57.6% 降到 28.3%（EPIC_T）、56.1% 降到 25.5%（EPIC_C）。这直接支持论文的一个重要工程判断：等待和多 queue 不是实现噪声，而是大规模可调度性的核心自由度。[pdf:E13]（PDF 物理页 13，Section 6.2 前正文）
-
-## § 8 — Take-aways
-
-**5 句话。**
-
-1. 这篇论文把 TSN 周期调度从通用 SMT/ILP 建模转成利用 zero-jitter、gcd 和 queue/FIC 语义的专用搜索。
-2. EPIC 用 local/global conflict sets、backjump、动态 frame ordering 和 restart 在 partial schedule 空间中导航。
-3. exact 版本保持 completeness；三个 heuristic 通过删除 global 信息或跳过 start-time value 换取更高的一小时成功率。
-4. 9000 个 production-line 实例和 20 个 avionic 实例显示它能处理到 2000 节点、10,812 条 flow、93,814 个 occurrence，但成功率会随利用率、period 与 delay 结构恶化。
-5. 最有工程含义的结果不只是“更快”，还包括 no-wait 使成功率大幅下降，说明 queue 等待是需要被保留的设计变量。
-
-**3 句话。** EPIC 是一个理解 TSN 周期约束的 conflict-directed scheduler。它在本文数据上把可处理规模推到上万 flow，并以少量 completeness 换取更高 heuristic 成功率。它的外推边界主要在 period/hyper-period 结构、负载与 deadline slack，而不只是节点数。
-
-**1 句话。** 用冲突解释搜索，而不是把完整约束模型丢给通用 solver，是本文实现大规模 TSN 周期调度的关键。
-
-## § 9 — 最脆弱的假设
-
-最脆弱的假设是：**大规模实例的 period 集合仍具有较小、规则的 hyper-period，使 FIC 的周期副本检查不会压倒搜索。** Algorithm 2 对一对同 link frame 的 FIC 会遍历 `lcm(T_i,T_j)/T_i` 与 `lcm(T_i,T_j)/T_j` 个 occurrence 组合；resource conflict 虽可用 gcd 常数级判断，FIC 并未得到同样的数论压缩。[pdf:E08]（PDF 物理页 8，Algorithm 2）
-
-论文的 production-line period 集只有 3–5 个值，hyper-period 分别为 2000、2000、4000 μs；avionic period 集也是高度整齐的 12,500–200,000 μs 倍数链。实验没有保持 flow 数、link utilization、deadline slack 不变而只把 period 换成近互质值，因此“2000 节点、上万 flow”不能自动外推到 hyper-period 极大的 traffic mix。[pdf:E11]（PDF 物理页 11，Table 3）
-
-若该假设失效，每次 consistency check 的成本会因 occurrence pair 数增长，conflict count 可能反映的是“检查贵”而非“结构难”，restart 也无法消除单次检查成本。论文承认最坏时间是 exponential，但没有单独测量 hyper-period 对吞吐的尺度律；这是核心 scalability claim 最大的未闭合处，而不是一个外围实现细节。
-
-## § 10 — 最小复现实验
-
-一周内最有价值的最小复现不是重建完整 2000-node benchmark，而是验证“conflict-directed ordering + restart 是否真的贡献成功率”。
-
-使用论文公开的 production-line instance 生成方式，固定 100-node HYBRID_TREE 和 HYBRID_LINE，各生成或抽取 50 个实例；period 使用 Table 3 的 `P1–P3`，保持每实例 1 小时、单线程。直接运行作者的 EPIC 代码或按 Algorithms 1–2 实现最小版本，只比较三项：`SLK+EDF+Conf` 无 restart、同 criterion 有 restart、删除 conflict count 后有 restart。记录 60 秒和 3600 秒内的 solved ratio、backjump 数、每次 restart 前最大 assigned-frame 数。
-
-支持 claim 的结果是：有 conflict count 的 restart 版本在相同实例、相同时间预算下明显提高 solved ratio，并且 restart 后最大搜索深度呈上升趋势；反驳 claim 的结果是：优势在不同随机种子下消失，或只是由某个起始 variable order 偶然造成。将 Table 5 的 42.5% 对 55.9% 作为复现目标区间，但不要求逐点相同，因为随机实例和实现细节可能不同。[pdf:E13]（PDF 物理页 13，Table 5）
-
-## § 11 — 最强反例设计
-
-最强反例是构造一组**节点数、flow 数、路径长度、payload、maximum link utilization 和 deadline slack 分布都匹配原 benchmark，但 period 两两近互质**的实例。设置两组对照：A 组使用 `{500,1000,2000}` 这类 harmonic period，B 组使用邻近的 prime-like period，使单条 flow 的平均发送频率和总链路负载相近，却把 pairwise lcm 与全局 hyper-period 放大数个数量级。
-
-分别测 EPIC_T、EPIC_C 和一个不显式枚举 FIC occurrence pair 的 alternative encoding，记录每次 `Check` 的 occurrence-pair 数、单位 backjump 时间、3600 秒 solved ratio。如果 B 组的 EPIC 成功率和每秒搜索步数崩塌，而对照方法下降显著更小，就能把性能来源从“conflict-directed search 普遍适合大规模 TSN”改写为“它适合 period 结构规整的大规模 TSN”。反之，若 EPIC 在 B 组仍保持接近的单位时间搜索深度，就能反驳 §9 的担忧。这个反例直接攻击核心 scalability mechanism，而不是泛泛增加网络负载。
-
-## § 12 — Follow-up Research Bet
-
-**候选判断，不声称 novelty：把“typed conflict hypergraph”变成可组合 TSN schedule 的生成表示。** 新研究问题是：能否不再逐 frame 构造一张全局 schedule，而是从 EPIC 运行中提取可复用的“相位—queue motif”，在重复的 ring/tree/line 网络模块之间组合它们，从而一次生成一族规模和 traffic matrix 可变化的 schedule？这首次会让 scheduler 的输出从“一次性完整时间表”变成“可迁移、可拼接的周期结构单元”。
-
-核心机制是把两类冲突编码成不同 hyperedge：resource edge 由 `gcd(T_i,T_j)` 上的相位间隔定义，FIC edge 则连接两个 outgoing frame 及其两个 predecessor，并携带 queue-separation 或 temporal-order 选择；多次 backjump 和 conflict count 给出哪些 edge 构成稳定 conflict community。算法先在局部 community 内求一个 phase/queue motif，再只用少量 boundary phase variable 连接网络模块。它改变了至少四个基本设计变量：schedule representation（全局 frame 表变为 typed motif）、优化对象（单实例可行性变为 motif 可组合性）、系统边界（固定全局搜索变为模块内生成加模块间拼接）、评价对象（单次 solved ratio 增加跨规模/traffic-matrix 的复用率与组合成本）。论文的 gcd resource test、四-frame FIC、conflict-directed ordering 是表示层依据；HYBRID_TREE/HYBRID_LINE 的重复模块、EPIC_T/EPIC_C 在 2000-node 实例上的优势，以及 no-wait 导致成功率近乎减半，说明“相位与 queue 的联合局部结构”确实承载了可调度性，而不只是普通图分区。[pdf:E06]（PDF 物理页 6，Fig. 3 与 Section 5）[pdf:E11]（PDF 物理页 11，Fig. 5 与 Table 4）[pdf:E13]（PDF 物理页 13，no-wait 对比）
-
-最大的研究收益是把大型离线 scheduling 从每个新 traffic set 都重搜一次，变成可解释的模块化生成，并可能让 topology expansion 与 traffic family 共享计算。最大的科学风险是：motif 只是重复拓扑带来的普通 decomposition 效果，typed conflict 表示并没有额外作用；而跨 ring 的 20% flow 可能制造足够多的长程 FIC edge，使任何局部组合都退化为全局搜索。
-
-首个证伪实验应固定 500-node 与 2000-node HYBRID_TREE/HYBRID_LINE，分别比较三种同规模 partition：随机模块、仅按物理拓扑模块、按 typed conflict hypergraph 得到的 motif。训练或提取 motif 时只看一组 traffic matrix，测试时改变 20% 跨 ring flow 的端点与 period；测新实例生成时间、solved ratio、boundary variable 数和复用 motif 比例。若 conflict motif 只在原 traffic matrix 上有效，或不优于物理拓扑分区，就否定核心机制；若它在拓扑相同但 flow 重排后仍保持更少 boundary variable 与更高 solved ratio，才能把收益归因于 typed conflict representation，而不是普通 decomposition。本文只提到 hierarchical decomposition 与后续 joint routing/scheduling，没有系统检索过“可组合 conflict motif”最近工作，因此与最近工作的差异目前仅是候选判断。
-
-**Wild-card alternative：** 把 application sampling period 本身变成可控变量，利用 gcd phase lattice 联合设计控制任务周期与 TSN queue phase，使网络第一次能主动塑造而非被动接受 hyper-period 结构；这改变的是时间模型和跨控制—网络系统边界，而不是增加一个 scheduler wrapper。
+| 页 | 资产定位 | 核心内容与核验注记 | 直看场景 |
+|---|---|---|---|
+| [pdf:p1] | 首页、Abstract、Sec. 1 | 元数据、Graham 记法（确认 $\overline{jit}_i=0$ 上划线）、SMT/ILP 对比 | 核出处与定义 |
+| [pdf:p2] | Sec. 1–2.3 | TSN 精确法、TSN 与 TTEthernet 启发式综述 | 追溯相关文献 |
+| [pdf:p3] | Sec. 2.3–3.3 | CBJ 渊源、图模型、零抖动与 BFS 路由、3 流示例 | 核实前置假设 |
+| [pdf:p4] | Table 1–2、Fig. 1、Eq. (1)–(3) | 全符号表、3 流参数、7 节点拓扑、约束 (1)–(3) | 查符号与示例 |
+| [pdf:p5] | Fig. 2、Eq. (4)–(17) | 60 $\mu\text{s}$ 甘特图、FIC (4) 与 ILP（核实 $\bar{z}$ 上划线） | 核 ILP 公式 |
+| [pdf:p6] | Fig. 3、Eq. (18)、Sec. 5.1 | FIC 替代图负权弧（Fig. 3(b) 印作 $f_{i,y,a}$）、EPIC 概述 | 理解 FIC 等价 |
+| [pdf:p7] | Fig. 4、Sec. 5.1–5.2、Eq. (19) | EPIC 流程图、$est/lst$ 递推界、$(s,\lambda)++$ 与冲突集 | 把握主流程 |
+| [pdf:p8] | Alg. 1–2、Eq. (20)、Sec. 5.2 | EPIC 与 `Check` 伪代码、动态准则 $crit$ 公式 | 复现算法逻辑 |
+| [pdf:p9] | Sec. 5.2.4–5.2.8 | Bézout 判别式、重启参数、12 种准则、复杂度与无效尝试 | 查准则定义 |
+| [pdf:p10] | Sec. 5.3、Sec. 6–6.1 | 3 项加速公式、软硬件与单线程设定、产线数据生成 | 核实验口径 |
+| [pdf:p11] | Fig. 5、Table 3–4、Sec. 6.1 | 500 节点双拓扑、周期集、9000 例主表与 10812 流极限 | 引用主结果表 |
+| [pdf:p12] | Fig. 6–8、Sec. 6.1 | 2000 节点可调度率与耗时随流数变化曲线 | 查耗时分布 |
+| [pdf:p13] | Fig. 9–10、Table 5–6、Sec. 6–7 | 利用率曲线（$>0.2$ 降）、重启进展、消融与航电表 | 核消融与航电 |
+| [pdf:p14] | Fig. 11–12、Appendix | 14400 s 曲线、航电拓扑、示例追踪（末段流 1 时刻有笔误） | 查 4 h 曲线 |
+| [pdf:p15] | Appendix 尾、References | $gs$ 回跳收尾（顶段流 1 时刻同有笔误）、前半文献 | 理解 $gs$ 反例 |
+| [pdf:p16] | References 尾 | 其余参考文献 | 追溯引文 |

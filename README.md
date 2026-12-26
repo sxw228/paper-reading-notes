@@ -415,6 +415,7 @@
 | 2022 | `HR69NSK4` | [Hybrid Parallel-in-Time-and-Space Transient Stability Simulation of Large-Scale AC/DC Grids](papers/HR69NSK4-cheng-2022-hybrid-parallel-in-time-and-space-transient-stability-simulation-of-large.md) | 10.1109/tpwrs.2022.3153450 |
 | 2022 | `QKH3U798` | [In-Depth Design and Multiobjective Optimization of an Integrated Transformer for Five-Phase LLC Resonant Converters](papers/QKH3U798-wang-2022-in-depth-design-and-multiobjective-optimization-of-an-integrated-transformer.md) | 10.1109/TPEL.2022.3187465 |
 | 2022 | `W6P6QMUV` | [Intelligent EV Charging for Urban Prosumer Communities: An Auction and Multi-Agent Deep Reinforcement Learning Approach](papers/W6P6QMUV-zou-2022-intelligent-ev-charging-for-urban-prosumer-communities-an-auction-and-multi.md) | 10.1109/TNSM.2022.3160210 |
+| 2022 | `JHKPT5RD` | [Large-scale periodic scheduling in time-sensitive networks](papers/JHKPT5RD-large-scale-periodic-scheduling-tsn.md) | 10.1016/j.cor.2021.105512 |
 | 2022 | `88NW8NQG` | [Machine Learning Based Modeling for Real-Time Inferencer-in-the-Loop Hardware Emulation of High-Speed Rail Microgrid](papers/88NW8NQG-zhang-machine-learning-based2022.md) | 10.1109/JESTIE.2022.3179959 |
 | 2022 | `8SKXZQBK` | [Methods for the Accurate Real-Time Simulation of High-Frequency Power Converters](papers/8SKXZQBK-chalangar-methods-accurate-real-time2022.md) | 10.1109/TIE.2021.3114706 |
 | 2022 | `Z9HBTD49` | [Multirate linearly-implicit GARK schemes](papers/Z9HBTD49-gunther-2022-linearly-implicit-gark.md) | 10.1007/s10543-021-00898-5 |
@@ -706,7 +707,6 @@
 | — | `M99XG4W2` | [Ansor: Generating High-Performance Tensor Programs for Deep Learning](papers/M99XG4W2-ansor-tensor-programs.md) | — |
 | — | `UIAINUF3` | [Better Together: Unifying Datalog and Equality Saturation](papers/UIAINUF3-egglog-better-together.md) | — |
 | — | `MP9ZE98M` | [Heterogeneous Real-Time Co-Emulation for Communication-Enabled Global Control of AC/DC Grid Integrated With Renewable Energy](papers/MP9ZE98M-zotero-item-941.md) | — |
-| — | `JHKPT5RD` | [Large-scale periodic scheduling in time-sensitive networks](papers/JHKPT5RD-large-scale-periodic-scheduling-tsn.md) | — |
 | — | `BI74IUG2` | [ProGraML: A Graph-based Program Representation for Data Flow Analysis and Compiler Optimizations](papers/BI74IUG2-programl-program-representation.md) | — |
 | — | `P7MZXQQI` | [Rewrite Rule Inference Using Equality Saturation](papers/P7MZXQQI-ruler-rewrite-rule-inference.md) | — |
 | — | `3CDPDF8K` | [Succinct Structure Representations for Efficient Query Optimization](papers/3CDPDF8K-succinct-query-optimization.md) | — |
