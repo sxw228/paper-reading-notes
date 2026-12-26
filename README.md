@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（612）
+## 全部精读卡（613）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -117,6 +117,7 @@
 | 2026 | `LB9MCCJ7` | [电力系统仿真分析智能体系统构建技术研究](papers/LB9MCCJ7-2026-power-sim-analysis-agent-system.md) | 10.13335/j.1000-3673.pst.2026.0498 |
 | 2025 | `N5BJHEAR` | [A Battery-Oriented Multiport DC-DC Converter for Enhanced Power Management in SST](papers/N5BJHEAR-coelho-2025-battery-oriented-multiport.md) | 10.1109/CPE-POWERENG63314.2025.11027285 |
 | 2025 | `YV7C8DG7` | [A Bridge-Arm-Module-Based Fixed-Admittance ADC Model for Converters in EMT Simulation](papers/YV7C8DG7-cao-bridge-arm-module-based-fixed-admittance-adc2025.md) | 10.1109/TPWRD.2025.3608898 |
+| 2025 | `NWGZ4G57` | [A Data-Driven Adaptive Optimal Control for Continuous-Time Nonlinear Systems with Unknown Dynamics from Unstable Initial Policy](papers/NWGZ4G57-xiong-2025-data-driven-adaptive-optimal.md) | 10.1109/ieeeconf65522.2025.11137171 |
 | 2025 | `Z6PB3WNQ` | [A Delay-Free Decoupling Method for FPGA-Based Real-Time Simulation of Power Electronic Systems](papers/Z6PB3WNQ-yang-2024-delay-free-decoupling.md) | 10.1109/JESTIE.2024.3481270 |
 | 2025 | `QQSHW2CW` | [A Fine-Grained Decoupling Method for High-Efficiency Electromagnetic Transient Simulation of Power Electronic Transformers](papers/QQSHW2CW-liaozou-2025-fine-grained-decoupling-pet.md) | — |
 | 2025 | `9Y7KA9KJ` | [A General Interface-Free Delayed Real-Time Simulation Method with A-Stability for Power Electronic Converters](papers/9Y7KA9KJ-xu-2025-interface-free-delayed-rt-sim.md) | 10.1109/TIE.2025.3563675 |
