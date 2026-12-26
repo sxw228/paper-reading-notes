@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（691）
+## 全部精读卡（692）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -165,6 +165,7 @@
 | 2025 | `39XCSPF6` | [Data-Enabled Finite State Predictive Control for Power Converters via Adaline Neural Network](papers/39XCSPF6-wu-2025-data-enabled-finite-state-predictive-control.md) | 10.1109/tie.2024.3413837 |
 | 2025 | `8KSTAJ2W` | [Demonstration of Grid-Forming Controls in Hybrid AC/DC Grid in a Real-Time PHiL Environment](papers/8KSTAJ2W-2025-grid-forming-hybrid-acdc-phil.md) | 10.3390/electronics14040730 |
 | 2025 | `TV7HMS2G` | [Design and Implementation of Single Board Computer Based HIL System to Validate Air Compressor Controller](papers/TV7HMS2G-jha-2025-design-implementation-single-board.md) | 10.1109/gitcon65266.2025.11377010 |
+| 2025 | `9HZNJ357` | [Development of a field-programmable gate array-based real-time generic solver for power electronics circuits with arbitrary configurations](papers/9HZNJ357-chen-2025-development-fieldprogrammable-gate-arraybased.md) | 10.1049/hve2.70001 |
 | 2025 | `6QTR8FYF` | [DF-BETA: An FPGA-based Memory Locality Aware Decision Forest Accelerator via Bit-Level Early Termination](papers/6QTR8FYF-tokuda-2025-df-beta-fpga-memory.md) | 10.1145/3706114 |
 | 2025 | `6PJE7G7J` | [Digital Twin-Based Online Health Monitoring of Power Electronics Systems With Self-Evolving Compensators and Improved Parameter Identification Capability](papers/6PJE7G7J-liu-2025-digital-twin-online-health.md) | 10.1109/jestpe.2024.3495017 |
 | 2025 | `ZT7XG5D8` | [Discretized Impedance-Based Modeling of Converter-Interfaced Energy Resources for State-Variable-Based Real-Time EMT Simulators](papers/ZT7XG5D8-vahabzadeh-2025-discretized-impedance-modeling-converter.md) | 10.1109/OJPEL.2024.3525019 |
