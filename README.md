@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（635）
+## 全部精读卡（636）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -415,6 +415,7 @@
 | 2022 | `JW323723` | [Optimal Control of Semi-Dual Active Bridge DC/DC Converter With Wide Voltage Gain in a Fast-Charging Station With Battery Energy Storage](papers/JW323723-rafi-2022-optimal-control-of-semi-dual-active-bridge-dc-dc-converter-with-wide-voltage.md) | 10.1109/TTE.2022.3170737 |
 | 2022 | `IGDDM7VQ` | [Parameter Estimation of Power Electronic Converters With Physics-Informed Machine Learning](papers/IGDDM7VQ-zhao-2022-parameter-estimation-of-power-electronic-converters-with-physics-informed.md) | 10.1109/TPEL.2022.3176468 |
 | 2022 | `48CPC5RW` | [Passivity-Based Design of a Fractional-Order Virtual Capacitor for Active Damping of Multiparalleled Grid-Connected Current-Source Inverters](papers/48CPC5RW-azghandi-2022-passivity-based-design-of-a-fractional-order-virtual-capacitor-for.md) | 10.1109/TPEL.2022.3148242 |
+| 2022 | `WA4KM28S` | [Real-Time Nonlinear Behavioral Electrothermal Device-Level Emulation of IGBT on Heterogeneous Adaptive Compute Acceleration Platform](papers/WA4KM28S-shang-2022-real-time-nonlinear-behavioral.md) | 10.1109/ojies.2022.3220248 |
 | 2022 | `89IVJFA5` | [Real-Time Simulation of a Fast Charger Using a Low-Cost FPGA Platform](papers/89IVJFA5-meddah-2022-realtime-fast-charger-fpga.md) | 10.1109/IECON49645.2022.9968433 |
 | 2022 | `95A57B5X` | [Real-Time Simulation of a Neutral Point Clamped Dual Active Bridge Converter](papers/95A57B5X-meddah-2022-real-time-simulation-neutral.md) | 10.1109/oncon56984.2022.10127058 |
 | 2022 | `8CZGF44R` | [Real-Time Simulation of Hybrid Three-Level and Modular Multilevel Converter Based on Complete Equivalent Model for High Voltage Direct Current Transmission System](papers/8CZGF44R-han-2022-hybrid-three-level-mmc.md) | 10.1109/OAJPE.2021.3138345 |
