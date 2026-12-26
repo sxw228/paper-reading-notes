@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（595）
+## 全部精读卡（596）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -56,6 +56,7 @@
 | 2026 | `SQXA23AX` | [Dissipation-Based Dynamics-Aware Learning Scheme for Transient Stability Analysis of Networked Black-Box Grid-Forming Inverters](papers/SQXA23AX-liu-2026-dissipation-dynamics-aware-learning.md) | 10.1109/tpel.2025.3612948 |
 | 2026 | `SU96U9SG` | [Dynamic Validation of CNN-Based Surrogate Models for Inverter-Based Resources in Open-Source Solvers](papers/SU96U9SG-subedi-2026-dynamic-validation-cnn-surrogate.md) | 10.1109/oajpe.2026.3666455 |
 | 2026 | `VUIJ38A8` | [EagerlyElastic: Correct-by-Construction Eager Execution in Dynamically-Scheduled HLS](papers/VUIJ38A8-eagerlyelastic-dynamic-hls.md) | 10.1145/3748173.3779196 |
+| 2026 | `PCRMIHQ8` | [EEPM a hybrid evolutionary and machine learning-based approach for efficient ODE integration](papers/PCRMIHQ8-murugesh-2026-eepm-hybrid-evolutionary-machine.md) | 10.1007/s10791-025-09800-1 |
 | 2026 | `DB48HZNK` | [Electromagnetic Transient Equivalent Modeling and Real-Time Simulation Method for Bidirectional DC/DC Converters](papers/DB48HZNK-xu-2025-bdc-constant-admittance.md) | 10.1109/TIA.2025.3574123 |
 | 2026 | `TVAXKMEX` | [Enhancing Power Grid Model Generation With Large Language Models via Progressive Fine-Tuning](papers/TVAXKMEX-deng-2026-power-grid-progressive-finetuning.md) | 10.1109/TPWRS.2026.3723876 |
 | 2026 | `XTXDGFTC` | [Fine-Grained Optimal Allocation of Wind Farm Decoupled Models for CPU-GPU Parallel EMT Simulation](papers/XTXDGFTC-liu-2026-fine-grained-allocation-wind-farm-cpu-gpu-emt.md) | 10.1109/TEC.2026.3669438 |
