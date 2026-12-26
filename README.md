@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（613）
+## 全部精读卡（614）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -152,6 +152,7 @@
 | 2025 | `WIC6Y9WI` | [Data-driven dynamic modeling for inverter-based resources using neural networks](papers/WIC6Y9WI-yang-data-driven-dynamic-modeling2025.md) | 10.1038/s41467-025-66604-z |
 | 2025 | `C5Q8DJWV` | [Data-driven model discovery and model selection for noisy biological systems](papers/C5Q8DJWV-wu-2025-data-driven-model-discovery.md) | 10.1371/journal.pcbi.1012762 |
 | 2025 | `23XSBNW6` | [Data-Driven Modeling of Modular Multilevel Converters Based on HHT and CNN-LSTM-AM Neural Network](papers/23XSBNW6-data-driven-mmc-hht-cnn-lstm-am.md) | 10.1109/TIE.2024.3433509 |
+| 2025 | `Q94SHTUU` | [Data-Driven Optimization Algorithm for Unsaturated Soil Strength Models with Real-Time Sensor Communication in Slope Stability Assessment](papers/Q94SHTUU-yin-2025-data-driven-optimization-algorithm.md) | 10.1109/icidca66325.2025.11280322 |
 | 2025 | `2UFSUUF3` | [Data-Driven Output Feedback Control for Linear Time-Delay Systems](papers/2UFSUUF3-jia-2025-data-driven-output-feedback.md) | 10.1109/ddcls66240.2025.11065039 |
 | 2025 | `9S9UP87P` | [Data-Driven State-Space Modeling for Small-Signal Stability Analysis of Black-Box Power Converters](papers/9S9UP87P-reyes-2025-data-driven-state-space.md) | 10.1109/isgteurope64741.2025.11305456 |
 | 2025 | `IHR4UK2P` | [Data-Driven Warm-Start for Real-Time Deep Learning Model Predictive Control in Rotary Kilns](papers/IHR4UK2P-wang-2025-data-driven-warm-start.md) | 10.1109/ieeeconf65522.2025.11137328 |
