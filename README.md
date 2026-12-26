@@ -522,7 +522,7 @@
 | 2018 | `IDUSA32I` | [Extendable multirate real-time simulation of active distribution networks based on field programmable gate arrays](papers/IDUSA32I-wang-extendable-multirate-realtime2018.md) | 10.1016/j.apenergy.2018.07.099 |
 | 2018 | `J635WZ8H` | [Graph-Theoretically Optimal Memory Banking for Stencil-Based Computing Kernels](papers/J635WZ8H-escobedo-2018-graph-theoretically-optimal-memory-banking.md) | 10.1145/3174243.3174251 |
 | 2018 | `GRHHCM8J` | [Hardware in the Loop Real-time Simulation for the Associated Discrete Circuit Modeling Optimization Method of Power Converters](papers/GRHHCM8J-guo-2018-hil-real-time-simulation-adc-modeling-optimization-power-converters.md) | 10.3390/en11113237 |
-| 2018 | `JKF7XR53` | [High-Speed EMT Modeling of MMCs With Arbitrary Multiport Submodule Structures Using Generalized Norton Equivalents](papers/JKF7XR53-xu-high-speed-emtmodeling2017.md) | 10.1109/TPWRD.2017.2740857 |
+| 2018 | `JKF7XR53` | [High-Speed EMT Modeling of MMCs With Arbitrary Multiport Submodule Structures Using Generalized Norton Equivalents](papers/JKF7XR53-xu-high-speed-emtmodeling2017.md) | 10.1109/tpwrd.2017.2740857 |
 | 2018 | `6YIEEL4Z` | [Latency Insertion Method Based Real-Time Simulation of Power Electronic Systems](papers/6YIEEL4Z-milton-2018-latency-insertion-method-realtime-pe.md) | 10.1109/TPEL.2017.2757449 |
 | 2018 | `BFRVBV2Z` | [On the Numerical Accuracy of Electromagnetic Transient Simulation With Power Electronics](papers/BFRVBV2Z-tant-numerical-accuracy-electromagnetic2018.md) | 10.1109/tpwrd.2018.2797259 |
 | 2018 | `KNJRSBSA` | [Real-Time Device-Level Simulation of MMC-Based MVDC Traction Power System on MPSoC](papers/KNJRSBSA-liang-real-time-device-level-simulation2018.md) | 10.1109/tte.2018.2823059 |
