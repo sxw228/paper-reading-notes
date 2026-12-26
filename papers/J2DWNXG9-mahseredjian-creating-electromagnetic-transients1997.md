@@ -1,166 +1,66 @@
 # Creating an Electromagnetic Transients Program in MATLAB: MatEMTP
 
-**作者**：Jean Mahseredjian；Fernando L. Alvarado  
-**出处**：IEEE Transactions on Power Delivery, Vol. 12, No. 1, January 1997, pp. 380–388  
-**年份**：1997  
-**DOI**：10.1109/61.568262  
-**Zotero key**：J2DWNXG9  
-**证据说明**：公式、报告数字和关键事实均直接取自源 PDF，并在本卡引用范围内绑定可定位证据；未引用内容未做全篇转换或认证。
+**作者**：Jean Mahseredjian, Fernando Alvarado
+**出处**：IEEE Transactions on Power Delivery, Vol. 12, No. 1, pp. 380–388（96 WM 098-4 PWRD，含 Discussion 与 Closure）
+**年份**：1997
+**DOI**：10.1109/61.568262
+**Zotero key**：J2DWNXG9
+**卡片形态**：`P1 事实与证据索引卡`（源 PDF 物理页数：9 页）
 
-## § 1 — 研究问题与重要性
+> **使用边界声明**：本卡仅作真相索引，不包含对标评价或审稿批判；涉及版面说服力、立论评估或课题对标时，须回查下表对应源 PDF 页并另建研究线笔记。
 
-**论文直接陈述的研究问题**不是再发明一套 EMT（electromagnetic transients，电磁暂态）数值理论，而是重新设计“如何把这些理论变成可维护、可扩展的程序”。作者观察到，传统 EMTP 用 FORTRAN-77 和逐行编码实现网络方程、元件模型、数据处理与输出，数学结构被大量底层代码淹没；同一元件的逻辑可能散落在多个位置，架构封闭，因而难以试验新算法、解除拓扑限制或适配新的计算机体系。论文提出把 MATLAB 当作 computational engine（计算引擎），以矩阵、稀疏矩阵和 M-file 直接表达网络数学，构建独立的 MatEMTP。[pdf:E01]（PDF 物理页 1，Abstract 与 Section 1）[pdf:E02]（PDF 物理页 1，Section 1–2.a）
+## 1. 核心问题、方法机制与精确边界
 
-这个问题重要，是因为 EMT 程序的长期价值不仅取决于一次仿真是否正确，还取决于新元件、新开关拓扑、初始化方法和求解算法能否低成本进入主程序。作者追求的是一种工程折中：牺牲一部分解释器运行速度，换取数学结构可见、模型可插拔、跨平台和 GUI 能力。论文的价值因此主要落在 **scientific software engineering（科学软件工程）和求解器架构**，而不是实时执行、FPGA 映射或新的离散化精度；这些后者在文中没有报告。
+### 核心问题
+传统电磁暂态程序（如 FORTRAN-77 编写的 EMTP）采用封闭逐行编码，网络方程稀释在冗长代码中，单元件分散多处，制约模块化、扩展与新算法试验 `[pdf:p1 Sec. 1]`。本文基于 MATLAB 稀疏矩阵与免编译纯 M-file 构建独立仿真程序 MatEMTP（非耦合接口），以极少代码直接映射网络矩阵方程并放宽拓扑限制 `[pdf:p1 Sec. 1]` `[pdf:p3 Sec. 3.a]` `[pdf:p9 Closure]`。
 
-## § 2 — 前人工作与不足
+### 方法机制
+1. **增广稀疏 MNA 核心方程**：在改进节点法中显式并入电压源关联阵 $V_a$ 与开关矩阵 $S_a, S_0$，统一支撑频域稳态初始化与固定步长 $\Delta t$ 时域求解 `[pdf:p1–p2 Sec. 2.a–2.b]`。拓扑变位仅改开关子块免重建 $Y_n$；支持非接地电压源、浮空开关及支路间约束，自动求开关电流并凭 $S_a$ 线性相关性剔除冗余开关环路 `[pdf:p2 Sec. 2.b]`。
+2. **向量化元件与无指针传输线**：默认梯形法，允许单元件按接口用后向欧拉处理间断或自定义初值启动；多相耦合元件以分块对角导纳 $Y_x$ 与关联阵 $M_a$ 批装配 `[pdf:p2 Sec. 2.c]`。无损分布参数线（`tlmod.m`）用二维稀疏历史阵与稀疏旋转矩阵 `Trotate` 替代指针管理延时历史波 `[pdf:p4 Sec. 3.b]`。
+3. **多频初始化与条件 LU 复用**：`steadylin.m` 与 `steady1.m` 排序去重源频率，逐频求解复数增广系统并叠加 $t=0$ 初值 `[pdf:p6 Appendix A]`；`timeloop.m` 仅在 `reBuild` 置位（首步或开关变位）时重装并稀疏 LU 分解，其余步复用三角因子回代 `[pdf:p6–p7 Appendix B]`。
+4. **数据驱动模块化与 GUI**：输入处理器解析标准 EMTP 语法生成 `case.m`、模型选择器（`mglobal.m` 及 `msource.m`、`mbranch.m`、`mswitch.m`）与 `organizer`（序贯调用 `matemtp.m`、`case.m`、`start.m`、`timeloop.m`），元件按请求码 `ido` 响应 `[pdf:p3–p4 Sec. 3.a–3.b, Fig. 2]`。启动面板基于 MATLAB GUI，原理图输入依托 SIMULINK 模块封装并转网表 `[pdf:p4–p5 Sec. 3.c, Fig. 4–5]`。
 
-论文把已有基础分成四层。第一层是标准 EMTP：固定步长，把代数–微分方程离散成每个时间点上的代数网络方程，这是 MatEMTP 继续采用的数值框架。[pdf:E02]（PDF 物理页 1，Section 2.a）第二层是 modified nodal analysis（MNA，改进节点分析）；作者在其上显式加入电压源和开关方程，形成更一般的增广稀疏系统。[pdf:E03]（PDF 物理页 2，Eq. (1) 与 Section 2.b）第三层是已有 harmonic initialization（谐波初始化）方法，MatEMTP 用频域稳态解为时域仿真提供初值。[pdf:E03]（PDF 物理页 2，Section 2.b 末段）第四层是 MATLAB/SIMULINK：MATLAB 提供矩阵与 GUI 基础，SIMULINK 可用于原理图捕获，但原始用途是控制框图而非电气节点网络。[pdf:E04]（PDF 物理页 4，Fig. 4–5 与 Section 3.c）
+### 精确边界条件
+- **已验证范围**：离线定步长仿真与多频线性稳态初始化，含 3 组与标准 EMTP 对照的线性算例：6 节点多频含开关 RLC 网络、三相 15 mile 230 kV 耦合 $\pi$ 节电缆合闸、1503 节点恒定分布参数线冲击波（另含 500 段单相裁剪） `[pdf:p5–p6 Sec. 4–5]`。
+- **显式前置条件**：固定步长 $\Delta t$ `[pdf:p2 Sec. 2.a]`；依赖 MATLAB 稀疏矩阵与 SIMULINK（仅原理图 GUI） `[pdf:p1 Sec. 1]` `[pdf:p5 Sec. 3.c]`；Case 1 取得 $\text{eratio}\cong 0.25$ 须修改 EMTP [11] 关 7.95 s 前绘图存储 `[pdf:p6 Sec. 5]`；Case 3 须在 EMTP 断开电晕支路以匹配恒定参数线 `[pdf:p5 Sec. 4.c]`；SIMULINK 1.3c 缺电气节点概念（强制箭头与方框图），且作者经验称状态变量超 50 个即显著变慢 `[pdf:p5 Sec. 3.c]` `[pdf:p9 Closure]`。
+- **本文未涵盖或未报告**：未含电晕模型 `[pdf:p5 Sec. 4.c]`；未验证非线性元件、变流器、电机、变压器、频变参数线及控制联仿实测（Closure 仅提 SIMULINK 控制联接构想） `[pdf:p5 Sec. 4]` `[pdf:p9 Closure]`；未报主机硬件、操作系统、MATLAB 版本、绝对秒数、内存与定量误差 `[pdf:p5–p6 Sec. 4–5]`；未报 Case 2 与 Case 3 步长 $\Delta t$ 及 Case 2 节点数 `[pdf:p5 Sec. 4.b–4.c]`；未实现 MEX-files 或自动编译器加速 `[pdf:p6 Sec. 5]`。
 
-**论文直接指出的不足**有三类。其一，标准 EMTP 的低层实现使更新率低，且存在拓扑限制，例如非接地电压源、浮置开关节点、支路到支路关系和任意开关互联不容易统一处理。[pdf:E01]（PDF 物理页 1，Abstract 与 Section 1）[pdf:E03]（PDF 物理页 2，Section 2.b）其二，标准 EMTP 的稳态初始化不能处理同一子网内多个源频率，导致 Case 1 必须经过很长的假暂态才能接近正确稳态。[pdf:E05]（PDF 物理页 5，Section 4.a 与 Fig. 6）其三，作者在附带 Discussion 中认为，当时 SIMULINK 1.3c 的 state-variable（状态变量）网络表示在超过 50 个状态变量时会明显变慢，而且缺少“电气节点”概念，不利于理想开关、传输线时延和某些非线性网络的直观表示。[pdf:E06]（PDF 物理页 9，Discussion 与作者答复）
+## 2. 关键公式、实验配置与核心量化表
 
-这些比较均是论文作者或讨论者在本文中的陈述；本任务没有使用包外材料复核其普适性。
+### 核心公式与代码关系
+- **增广稀疏网络方程** `[pdf:p2 Eq. (1)]`：
+  $$\begin{bmatrix}\mathbf{Y}_n&\mathbf{V}_a^t&\mathbf{S}_a^t \\ \mathbf{V}_a&\mathbf{0}_{V_s}&\mathbf{0}_{V_s S} \\ \mathbf{S}_a&\mathbf{0}_{V_s S}^t&\mathbf{S}_0\end{bmatrix}\begin{bmatrix}\mathbf{V}_n \\ \mathbf{I}_{V_s} \\ \mathbf{I}_S\end{bmatrix}=\begin{bmatrix}\mathbf{I}_n \\ \mathbf{V}_s \\ \mathbf{0}\end{bmatrix}$$
+  $Y_n$（$n\times n$）为不含开关节点导纳阵；$V_a$（$n_{V_s}\times n$）、$S_a$（$n_S\times n$）为电压源与闭合开关关联阵；$S_0$（$n_S\times n_S$）使断开开关电流置零（代码 `Sz=sparse(1:nS,1:nS,~Sactive)` `[pdf:p6–p7 Appendix A–B]`）；右端为已知注入电流 $I_n$ 与源电压 $V_s$。
+- **多相耦合元件与装配律** `[pdf:p2 Eq. (2)–(4)]`：$I_x=Y_x V_{km}+I_{x_h}$，$Y_n^{\text{after}}=Y_n^{\text{before}}+M_a^t Y_x M_a$，$I_n^{\text{after}}=I_n^{\text{before}}-M_a^t I_{x_h}$。
+- **无损线历史轮转（`tlmod.m`）** `[pdf:p4 Sec. 3.b]`：按插值权重 `Tinter` 取 `Tikhist(:,1:2)` 得 $i_{kh}$；更新 $i_k=v_k/Z_c-i_{kh}$、$i_{kh}^{\text{next}}=v_m/Z_c+i_m$ 后以 `Tikhist*Trotate+spconvert(...)` 移位存储。
+- **耗时比定义** `[pdf:p6 Sec. 5]`：`eratio` 为 MatEMTP 总实耗时间与 EMTP 执行时间之比。
 
-## § 3 — 重建作者的思考路径
+### 实验配置与核心量化表
+基线为标准 EMTP（DCG-EPRI 与 IREQ UNIX 修改版 [11]），硬件与软件版本原文未报告 `[pdf:p6 Sec. 5]` `[pdf:p9 Closure]`。
 
-以下是**基于论文证据的重建**，不是作者逐句写出的推理过程。
+| 算例与指标 | 配置与规模 | 与 EMTP 对比结论 | `eratio` 与量化值 | 证据定位 |
+| --- | --- | --- | --- | --- |
+| Case 1（含启动） | `test2iwh.m`：6 节点、8 RLC、60 Hz 源(56.34)、180 与 360 Hz 电流源(2.001 与 1.1，$t<0$ 接入)、2 开关(17 与 22 ms)，50 ms；EMTP 跑 8 s 并关 7.95 s 前存图 | 平移 7.95 s 叠加节点 4 电压波形不可区分 | $\cong 0.25$（MatEMTP 更快） | `[pdf:p4 Fig. 3]` `[pdf:p5 Fig. 6]` `[pdf:p6 Sec. 5]` `[pdf:p7 Appendix C]` |
+| Case 1（去初始化） | 同上，测 $\Delta t=50\,\mu\text{s}$ 与 $10\,\mu\text{s}$ | MatEMTP CPU 时间几乎随步数线性增长 | 2.5（50 μs）；10（10 μs） | `[pdf:p6 Sec. 5]` |
+| Case 1 CPU 占比 | Fig. 3 典型算例时间步循环 | 原文未报绝对秒数 | LU 与回代 <15%；右端项近 60%（一半约 30% 在 `msource.m`）；余为元件更新 | `[pdf:p6 Sec. 5]` |
+| Case 2（`pi.m`） | 源自 [9]，三相 15 mile 230 kV，9 段两相 $\pi$ 节（54 维阵），护套每段接地，1 ms 合闸，0–20 ms；$\Delta t$ 未报 | 受端护套电压 S12A、S12B、S12C 完全一致 | $\cong 7$ | `[pdf:p5 Sec. 4.b, Fig. 7–8]` `[pdf:p6 Sec. 5]` `[pdf:p7 Appendix D]` |
+| Case 3（三相线） | 源自 [10]，每相 500 段共 1500 段、1503 节点，EMTP 断电晕，a 相施冲击波；$\Delta t$ 未报 | 1–12.5 km 波形放大见微小 $\Delta t$ 延迟（EMTP-TACS 所致，作者称 MatEMTP 更准） | $\cong 6$ | `[pdf:p5 Sec. 4.c, Fig. 9]` `[pdf:p6 Sec. 5]` |
+| Case 3（单相裁剪） | 删 b、c 相保留 500 段 | 稀疏矩阵致规模不敏感；波形未单列 | $\cong 5.7$ | `[pdf:p6 Sec. 5]` |
+| 常规总体速度 | 排除多频初始化优势的常规算例 | 编译型 EMTP 速度优势 | 2.5:1（最佳）至 10:1（最差） | `[pdf:p6 Conclusions]` |
+| SIMULINK 阈值 | 1.3c 版状态变量法仿真 | 讨论回复作者经验陈述，无测试表图 | 状态变量 >50 时显著变慢 | `[pdf:p9 Closure]` |
 
-1. EMT 的网络理论和元件 companion model（伴随模型）本身可用矩阵清楚表达，真正困难的是把它们翻译成大规模、可维护的工作代码。[pdf:E01]（PDF 物理页 1，Section 1）
-2. 与其用更现代的通用语言重新堆叠底层代码，不如选择已经拥有矩阵、稀疏求解、绘图和 GUI 的 computational engine，让程序结构尽量贴近数学结构。[pdf:E01]（PDF 物理页 1，Abstract 与 Section 1）
-3. MATLAB 新增的 sparse matrix（稀疏矩阵）能力消除了大网络不可行的主要障碍，但解释器性能要求算法必须 vectorized（向量化）、预分配并减少动态分派。[pdf:E07]（PDF 物理页 3，Section 3.a 与 Fig. 2）
-4. 若核心网络方程能显式容纳电压源和理想开关，拓扑变化就可以主要通过开关关联矩阵表达，而不是反复改写普通节点导纳矩阵。[pdf:E03]（PDF 物理页 2，Eq. (1)）
-5. 若每种元件只需响应“提供导纳”“提供历史电流”“更新历史”等统一请求，核心代码就不必知道具体元件；input processor、model selector 和 organizer 再根据数据自动拼装实际执行路径。[pdf:E07]（PDF 物理页 3，Fig. 2）[pdf:E08]（PDF 物理页 3，organizer 与 model selector）
-6. 最后必须同时验证两件事：结果能否与 EMTP 重合，以及这种可读性和可扩展性需要付出多少运行时间代价。[pdf:E05]（PDF 物理页 5，Case 1）[pdf:E09]（PDF 物理页 6，Section 5）
+**原稿口径微差注记**：（1）`[pdf:p4 Fig. 3]` 节点 1 对地电容标 `0.8mF`（节点 2 为 `0.8µF`），而 `[pdf:p7 Appendix C]` 中 `RLCC=[0;0;8e-07; 8e-07;0;0;0;1e-06;]` 两处均为 $0.8\,\mu\text{F}$；（2）`[pdf:p4 Sec. 3.b]` 的 `rlcmod.m` 将 `RLCC` 置于分子项（`w*RLCL-RLCC/w` 与 `(Dt/2).*RLCC`），`[pdf:p7 Appendix C]` 则填法拉值，原文未列倒数转换；（3）`[pdf:p4 Fig. 3]` 示 $i_{S1}$ 接节点 1、$i_{S2}$ 接节点 2，`[pdf:p7 Appendix C]` 写 `Isineadj(1,2)=1; Isineadj(2,1)=1;`。
 
-## § 4 — 核心 Intuition
+## 3. 视觉与证据地图（逐页回查索引）
 
-把 EMT 求解器看成一个**稀疏网络方程内核，加上一组会向内核“盖章”的元件模型**：每个元件只贡献导纳、源项和历史项，开关则作为显式约束进入统一的增广矩阵。[pdf:E03]（PDF 物理页 2，Eq. (1)）[pdf:E10]（PDF 物理页 2，Eq. (2)–(4)）MATLAB 负责矩阵运算、数据组织和可视化，input processor 决定本算例实际需要连接哪些 M-file，从而把“改动整个求解器”变成“增加或替换一个模型文件”。[pdf:E07]（PDF 物理页 3，Fig. 2）
-
-## § 5 — 具体方法与完整 Pipeline
-
-以论文的 Fig. 3 测试网络为例，完整流程如下。
-
-1. **输入与代码生成**。外部 case data 先由 MATLAB 编写的 input processor 读取；它能解码标准 EMTP 数据格式，生成处理后的 `case.m`、模型数据文件、model selector 和 organizer。organizer 的典型调用顺序是 `matemtp.m → case.m → start.m → timeloop.m`。[pdf:E07]（PDF 物理页 3，Fig. 2）[pdf:E08]（PDF 物理页 3，Section 3.a）
-2. **稳态/初始条件**。若暂态前存在稳态，`start.m` 对每个源频率分别做频域网络求解，再把各频率在 `t=0` 的实部累加为时域初值；因此同一子网中的 60 Hz、180 Hz 和 360 Hz 源可以共同初始化。[pdf:E11]（PDF 物理页 6，Appendix A）[pdf:E12]（PDF 物理页 7，Appendix C）
-3. **元件离散与 stamp（盖章）**。每种元件位于独立 M-file，并响应标准化的 `ido` 请求。被动元件在频域提供复导纳，在时域通常用 trapezoidal integration（梯形积分）形成等效导纳和历史电流；个别模型可用 Backward Euler（后向欧拉）处理不连续或用户指定初值，只要仍遵守核心接口。[pdf:E10]（PDF 物理页 2，Section 2.c 与 Eq. (2)–(4)）RLC 模型直接用关联矩阵把批量元件导纳加入 `Y_n`；传输线则用二维稀疏历史数组和 sparse rotation matrix（稀疏旋转矩阵）更新延迟历史，避免显式指针。[pdf:E13]（PDF 物理页 4，Section 3.b 与 Fig. 3）
-4. **统一网络求解**。普通支路先组成 `Y_n`，电压源和开关关联矩阵扩充为 Eq. (1) 的增广系统。开关开闭由 `S_a` 与 `S_0` 表达；只在 `reBuild` 被置位时重建增广矩阵并做 LU factorization（LU 分解），随后通过前代、回代得到节点电压、电压源电流和开关电流。[pdf:E03]（PDF 物理页 2，Eq. (1)）[pdf:E14]（PDF 物理页 7，Appendix B）
-5. **固定步长推进**。主循环每步更新时间，清空并累加源项与历史项，必要时重建 LU，求解增广系统，然后调用支路模型更新历史、调用开关模型更新状态并决定下一步是否重建。[pdf:E11]（PDF 物理页 6，Appendix B）[pdf:E14]（PDF 物理页 7，Appendix B 续）
-6. **输出与人机界面**。MATLAB 函数负责绘图和数据输出；初始参数 GUI 可设置节点数、步长和仿真选项，SIMULINK block masking 被用于原理图捕获并转换成 case M-file。[pdf:E04]（PDF 物理页 4，Fig. 4–5）
-
-论文明确报告的平台是 MATLAB M-files，并提出可把热点函数替换成 C MEX-files 或使用 M-file 编译器。[pdf:E09]（PDF 物理页 6，Section 5）**未报告**多速率时间推进、显式并行调度、定点数值表示、FPGA 映射、资源占用、时序收敛或硬实时步长。
-
-## § 6 — 核心数学推导（无形式化数学则跳过）
-
-论文的数学核心是一个把普通节点电压、电压源电流和开关电流共同作为未知量的增广稀疏系统：
-
-\[
-\begin{bmatrix}
-Y_n & V_a^{\mathsf T} & S_a^{\mathsf T} \\
-V_a & 0_{V_s} & 0_{V_sS} \\
-S_a & 0_{V_sS}^{\mathsf T} & S_0
-\end{bmatrix}
-\begin{bmatrix}
-V_n \\ I_{V_s} \\ I_s
-\end{bmatrix}
-=
-\begin{bmatrix}
-I_n \\ V_s \\ 0
-\end{bmatrix}.
-\tag{1}
-\]
-
-其中，`Y_n` 是不含开关的普通节点导纳矩阵；`V_a`、`S_a` 分别是电压源和闭合开关的节点关联矩阵；`S_0` 用于把开路开关电流置零；未知量是节点电压 `V_n`、电压源电流 `I_{V_s}` 和开关电流 `I_s`。[pdf:E03]（PDF 物理页 2，Eq. (1) 与变量定义）工程直觉是：理想电压源和理想开关不再被勉强消去，而是作为约束方程显式进入系统。拓扑变化时主要修改 `S_a/S_0`，不必重新构造普通支路的 `Y_n`；线性相关的开关闭环可通过删除冗余闭合开关处理。[pdf:E03]（PDF 物理页 2，Section 2.b）
-
-对同一类型的一批元件，论文写成
-
-\[
-I_x = Y_x V_{km} + I_{xh},
-\tag{2}
-\]
-
-其中 `Y_x` 是由各元件等效导纳组成的 sparse block-diagonal matrix（稀疏块对角矩阵），`I_{xh}` 是离散化产生的历史项。若 `M_a` 是该元件类型的节点关联矩阵，则盖章到全局系统的更新为
-
-\[
-Y_n^{\text{after}}=Y_n^{\text{before}}+M_a^{\mathsf T}Y_xM_a,
-\tag{3}
-\]
-
-\[
-I_n^{\text{after}}=I_n^{\text{before}}-M_a^{\mathsf T}I_{xh}.
-\tag{4}
-\]
-
-[pdf:E10]（PDF 物理页 2，Eq. (2)–(4) 与 Fig. 1）Eq. (3) 是“把局部导纳映射到全局节点空间”，Eq. (4) 是“把局部历史电流以一致方向加入全局右端项”。这套形式对单相和多相元件相同，差别只在局部矩阵块的维度。
-
-论文没有给出梯形积分的逐步推导、误差界、稳定性证明、开关事件定位误差或稀疏 LU 的复杂度分析；因此本节能闭合的是**网络组装数学**，而不是完整的数值分析理论。
-
-## § 7 — 实验设计与结论
-
-**问题 1：多频率稳态初始化是否解决标准 EMTP 的失败模式？** → 作者使用 Fig. 3 的六节点 RLC/开关网络，使同一子网在暂态前同时存在不同频率的电流源。标准 EMTP 在 60 Hz 初始化时断开两个谐波电流源，初值错误，约经过 8 s 才接近稳态；MatEMTP 直接做多频率初始化。Fig. 6 把 EMTP 波形延迟 7.95 s 后与 MatEMTP 波形叠加，作者报告二者不可区分。[pdf:E05]（PDF 物理页 5，Section 4.a 与 Fig. 6）→ **答案**：在该线性测试上，多频率频域初始化消除了长时间假暂态。
-
-**问题 2：普通电缆网络的时域结果是否与 EMTP 一致？** → Case 2 是三相 15 mile、230 kV 电缆送电，使用 9 个双相 π-section，护套在送端和每个 π-section 接地。[pdf:E15]（PDF 物理页 5，Section 4.b）Fig. 7 给出单相电路，Fig. 8 比较接收端护套电压；作者报告 MatEMTP 与 EMTP 结果完全相同。[pdf:E16]（PDF 物理页 5，Fig. 7–8）→ **答案**：在该线性分布参数近似算例上实现了功能一致性。
-
-**问题 3：稀疏历史数组能否支持较大传输线模型？** → Case 3 的每相线路被分成 500 段，总计 1503 个节点，仅 a 相用冲击电压激励。由于 MatEMTP 当时没有 corona（电晕）模型，EMTP 中也断开电晕支路，双方都用常参数分布参数线；Fig. 9 的差异只表现为一个很小的 `Δt` 延迟，作者把它归因于 EMTP-TACS 中冲击函数的编程，并认为 MatEMTP 更精确。[pdf:E17]（PDF 物理页 5，Section 4.c 与 Fig. 9）→ **答案**：稀疏历史维护在这一规模和简化模型上可用，但实验没有验证电晕模型本身。
-
-**问题 4：高层环境的性能代价是多少？** → 作者定义 `eratio = MatEMTP 总执行时间 / EMTP 执行时间`。Case 1 若计入 EMTP 的长初始化，`eratio ≈ 0.25`，MatEMTP 反而更快；排除该初始化后，`Δt=50 μs` 时约为 2.5，`Δt=10 μs` 时约为 10。Case 2 约为 7，Case 3 约为 6；Case 3 只保留 500 段单相线路时约为 5.7。[pdf:E09]（PDF 物理页 6，Section 5）作者总体结论是，传统编译代码通常仍有约 2.5:1 到 10:1 的速度优势。[pdf:E18]（PDF 物理页 6，Conclusions）→ **答案**：可维护性并非免费，解释器与模型回调开销在小步长下尤其明显。
-
-性能剖析进一步显示：典型 Case 1 每步中，LU 分解和三角求解低于 15%，约 60% 用于更新 Eq. (1) 的右端项，其余用于模型更新；该 60% 的一半消耗在 `msource.m`。[pdf:E09]（PDF 物理页 6，Section 5）这说明瓶颈不是稀疏线性求解本身，而是 MATLAB 层的逐模型/逐源组织开销。
-
-不得外推的范围包括：只有三个主要测试；缺少非线性器件与强耦合控制的系统验证；Case 3 明确没有电晕模型；没有误差范数、统计重复、内存占用、实时截止期、FPGA 资源或硬件在环实验。
-
-## § 8 — Take-aways
-
-**5 句话**：
-
-1. MatEMTP 的核心贡献是把 EMT 软件从底层逐行程序重构为“通用稀疏网络内核 + 独立元件 M-file + 数据驱动组织器”。[pdf:E07]（PDF 物理页 3，Fig. 2）
-2. 显式开关约束的增广 MNA 使浮置源、开关电流和部分拓扑变化能在统一方程中处理。[pdf:E03]（PDF 物理页 2，Eq. (1)）
-3. 元件通过局部导纳和历史电流盖章到全局矩阵，使代码结构接近电路数学。[pdf:E10]（PDF 物理页 2，Eq. (2)–(4)）
-4. 三个算例显示它能复现 EMTP 波形，并修复同一子网多频率稳态初始化这一具体限制。[pdf:E05]（PDF 物理页 5，Case 1）[pdf:E16]（PDF 物理页 5，Case 2）[pdf:E17]（PDF 物理页 5，Case 3）
-5. 代价是一般情况下约慢 2.5 到 10 倍，且主要热点来自 MATLAB 层右端项和模型回调，而不是 LU 本身。[pdf:E09]（PDF 物理页 6，Section 5）[pdf:E18]（PDF 物理页 6，Conclusions）
-
-**3 句话**：MatEMTP 证明，高层矩阵环境可以承载完整 EMT 求解器，而不仅是教学原型。它最有力量的设计是统一网络方程和数据驱动模型装配，最有说服力的实验证据是多频率初始化与 EMTP 波形重合。它尚未证明这种接口能无损覆盖复杂非线性、频繁事件和实时硬件目标。
-
-**1 句话**：这篇论文用运行速度换取了 EMT 求解器数学结构的可见性与可演化性，并准确暴露了下一步应由编译化和更一般模型语义解决的瓶颈。
-
-## § 9 — 最脆弱的假设
-
-最脆弱的假设是：**所有重要元件都能在每次网络求解前，被压缩成统一接口所要求的稀疏导纳/约束和历史右端项，并在求解后独立更新状态。** 论文的全部模块化收益都依赖这一点：元件只需响应有限的 `ido` 请求，核心代码无需理解其物理细节。[pdf:E10]（PDF 物理页 2，Section 2.c）[pdf:E08]（PDF 物理页 3，model selector）
-
-论文给出的支持证据是 RLC、源、普通开关、π-section 和传输线模型，以及单相/多相矩阵化代码。[pdf:E13]（PDF 物理页 4，Section 3.b）三个算例也表明这些模型能在统一框架中工作。可是 Case 3 明确承认尚无电晕模型；附带 Discussion 又承认，某些情形下 state-variable modelling 可能更合适，并列出非线性函数初始化、理想开关拓扑树、传输线函数和反馈时延等困难。[pdf:E17]（PDF 物理页 5，Section 4.c）[pdf:E06]（PDF 物理页 9，作者答复）
-
-**基于证据的推断**：若一个器件必须与网络未知量同时进行 Newton iteration（牛顿迭代）、必须精确定位步内事件，或其 Jacobian/拓扑在一次时间步内反复变化，那么“求解前盖章、求解后更新”的简单回调协议可能不够。核心代码将被迫增加器件特例、迭代调度或事件回滚，论文最重要的“新增模型只需新增 M-file”主张就会直接失效。论文没有提供足够实验排除这一风险。
-
-## § 10 — 最小复现实验
-
-一周内最值得复现的是 **Case 1 的多频率初始化**，因为它同时验证 Eq. (1)、元件盖章、开关处理和论文最明确的功能优势，而且不需要复现全部 GUI。
-
-- **数据**：使用 Fig. 3 与 Appendix C 的六节点网络；`Δt=10 μs`、总时长 50 ms，电压源 60 Hz，两个电流源分别为 180 Hz 和 360 Hz，两个开关在 17 ms 与 22 ms 动作；RLC 参数直接采用 Appendix C。[pdf:E13]（PDF 物理页 4，Fig. 3）[pdf:E12]（PDF 物理页 7，Appendix C）
-- **实现**：只实现 RLC、正弦电压源、正弦电流源和理想开关；按 Eq. (1) 组装增广矩阵，按论文 Appendix A 对每个源频率求稳态并在 `t=0` 累加，按 Appendix B 做固定步长循环、条件 LU 重建和历史更新。[pdf:E03]（PDF 物理页 2，Eq. (1)）[pdf:E11]（PDF 物理页 6，Appendix A–B）[pdf:E14]（PDF 物理页 7，Appendix B 续）
-- **对照**：A 组使用多频率初始化；B 组只做 60 Hz 初始化或从零状态启动。另把 B 组运行足够久后的一个周期平移回来，作为不依赖外部 EMTP 程序的内部参考。
-- **测量**：比较节点 4 电压在最初 50 ms 内与长时稳态参考的最大绝对误差、RMS 误差和开关动作前后的连续性；同时确认两组在长时间后收敛到同一周期解。
-- **支持条件**：A 组从第一周期开始就贴近长时稳态参考，B 组出现明显假暂态，并能复现论文 Fig. 6 所示的重合趋势。[pdf:E05]（PDF 物理页 5，Fig. 6）
-- **反驳条件**：A 组仍有与 B 组同量级的长暂态、增广矩阵在合法开关状态下奇异，或平移后的长时参考与 A 组无法重合。
-
-该实验不验证论文的全部性能结论，但能直接证伪其最清楚、最可重复的功能 claim。
-
-## § 11 — 最强反例设计
-
-最强攻击不是再找一个“波形略有误差”的线性算例，而是构造一个**求解前无法形成固定 companion model 的强非线性、频繁事件网络**。例如，把大量受状态控制的理想开关、饱和/分段非线性支路、传输线时延和控制反馈组合起来，使多个开关在同一步内反复改变候选状态，并要求网络变量与器件状态共同迭代收敛。
-
-实验应比较两种实现：一是严格遵守论文 `ido` 模型协议、每步最多一次外层盖章和条件 LU 重建的 MatEMTP 风格实现；二是允许动态 Jacobian、步内 Newton 迭代和事件定位的单体 MNA 参考实现。逐步增加非线性强度、同时开关数和事件密度，测量收敛失败率、事件时间误差、能量不平衡、波形误差、矩阵重建次数、运行时间，以及是否需要修改核心代码。
-
-**可推翻论文核心机制的结果**是：为了得到正确解，MatEMTP 风格实现必须让核心代码了解具体器件、增加多轮器件回调或回滚机制，或者其运行时间随事件密度灾难性增长。那将说明论文的统一接口只适用于可预离散、弱耦合的模型族，而不是作者所称的“容易扩展的综合 EMT 环境”。反之，若在不修改核心的情况下仍能稳定、准确地处理该反例，论文最脆弱的假设就获得了比原文更强的支持。此反例是**基于证据的设计**，不是论文已经完成的实验。
-
-## § 12 — Follow-up Research Idea
-
-**候选研究方向：可验证的 EMT equation-graph compiler（方程图编译器）与多后端求解生成。** 由于本任务没有检索包外相关工作，这里不声称 novelty。
-
-(a) **未满足需求**：MatEMTP 证明了高层数学表达能显著简化开发，但模型仍由人工编写 `ido` 回调，固定步长和解释器调用造成 2.5–10 倍的一般性能差距，复杂非线性模型是否能保持统一接口也未被证明。[pdf:E09]（PDF 物理页 6，Section 5）[pdf:E18]（PDF 物理页 6，Conclusions）
-
-(b) **潜在研究价值**：让研究者以声明式组件方程、端口关系和事件语义描述系统，由编译器自动生成 Eq. (1) 的 sparse MNA、历史状态更新、事件调度和求解代码。这样研究目标从“在 MATLAB 中少写代码”升级为“同一物理模型可被自动验证并映射到不同执行平台”。
-
-(c) **可借鉴工具**：automatic differentiation（自动微分）生成 Jacobian，graph partitioning（图划分）安排依赖，partial evaluation/JIT（部分求值/即时编译）消除模型分派，形式化维度与端口检查保证盖章守恒；后端可包括解释执行、编译 CPU，以及为确定性流水线准备的 FPGA/HLS 代码生成。论文自身已经提出用 MEX 或自动 M-file 编译器消除热点，但这里的区别是编译对象从“手写函数”提升为“物理方程图”。[pdf:E09]（PDF 物理页 6，Section 5）
-
-(d) **第一个证伪实验**：让编译器从同一模型描述自动生成两套后端，复现论文三个测试和第 11 节的强非线性反例。若两后端不能在规定容差内给出一致波形，不能正确处理开关事件，或生成代码仍需为每种器件人工修改网络核心，则该方向失败。进一步的 FPGA 候选后端只有在给出数值误差、资源、时序和可持续步长后才算成立；原论文未提供这些指标。
-
-(e) **与本文的实质区别**：本文把现有 EMT 算法重新组织成 MATLAB M-files；候选方向则把**模型语义本身**变成可分析、可验证、可编译的中间表示，并自动选择求解与硬件映射。它不是增加一个新模型或把 `msource.m` 改成 MEX，而是改变求解器开发的基本单位。
+| 源 PDF 页 | 章节与图表公式资产 | 展示内容摘要 | 建议直看场景 |
+| --- | --- | --- | --- |
+| `[pdf:p1]` | 题名、摘要、Sec. 1、脚注、Sec. 2 与 2.a（原刊 380） | 题名单位、96 WM 098-4 PWRD 日期、EMTP 痛点、MATLAB 引擎定位与定步长基础 | 核对真实题名（文本层 OCR 乱码） |
+| `[pdf:p2]` | Sec. 2.b–2.c、Eq. (1)–(4)、Fig. 1、Sec. 3.a（原刊 381） | 增广稀疏 MNA 方程、矩阵维数定义、多相耦合元件图与装配公式 | 核查 Eq. (1) 原式（文本层缺失矩阵） |
+| `[pdf:p3]` | Sec. 3.a 续、Fig. 2、模型选择器清单（原刊 382） | MATLAB 向量化规则、主架构图、`organizer` 序列及四组接口 M-file | 核对数据驱动软件架构与接口约定 |
+| `[pdf:p4]` | Fig. 3、Sec. 3.b–3.c、Fig. 4–5（原刊 383） | Case 1 电路、`rlcmod.m` 与 `tlmod.m` 稀疏旋转代码、启动配置与 SIMULINK GUI | 核对 Fig. 3 电容标值微差、代码与 GUI |
+| `[pdf:p5]` | Sec. 3.c 续、Sec. 4.a–4.c、Fig. 6–9（原刊 384） | Case 1 节点 4 波形、Case 2 电缆电路与护套波形、Case 3 冲击波传播波形 | 核对三算例波形、Fig. 7 参数与电晕说明 |
+| `[pdf:p6]` | Sec. 5、Conclusions、Appendix A、Appendix B 上（原刊 385） | `eratio` 与 CPU 分解、MEX 设想、`steadylin.m`、`steady1.m` 与 `timeloop.m` 上半 | 核实定量口径与原图逻辑非 `~Sactive`、`~=` |
+| `[pdf:p7]` | Appendix B 下、Appendix C–D、Ref. [1]–[10]（原刊 386） | `timeloop.m` 条件 LU 回代、`test2iwh.m` 清单、`pi.m` 54 维循环与文献 [1]–[10] | 核对 `reBuild` 逻辑、算例数据与微差 |
+| `[pdf:p8]` | Ref. [10] 续及 [11]–[12]、Biographies（原刊 387） | EMTP UNIX 报告、MATLAB 外部接口文献及两位作者履历 | 核查作者背景与关键文献年代 |
+| `[pdf:p9]` | Discussion 与 Closure（原刊 388） | Rajagopalan 等讨论 SIMULINK；作者澄清独立定位、对比状态变量法并报 50 变量阈值 | 核对作者对 SIMULINK 局限与定位的澄清 |
