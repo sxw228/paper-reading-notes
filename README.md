@@ -693,7 +693,7 @@
 | 2002 | `6KHK2GNK` | [Simulation of FACTS controllers using the MATLAB Power System Blockset and Hypersim real-time simulator](papers/6KHK2GNK-sybille-2003-simulation-facts-controllers-matlab.md) | 10.1109/pesw.2002.985048 |
 | 2001 | `SNNPM3J4` | [Latency Insertion Method (LIM) for the Fast Transient Simulation of Large Networks](papers/SNNPM3J4-schuttaine-2001-latency-insertion-lim-fast.md) | 10.1109/81.903190 |
 | 2000 | `ZKE3JAMD` | [Efficient and Accurate Representation of Asynchronous Network Structure Changing Phenomena in Digital Real Time Simulators](papers/ZKE3JAMD-strunz-efficient-accurate-representation2000.md) | 10.1109/59.867145 |
-| 2000 | `72JIPCV3` | [让线性递推算得更快：拆开共享依赖，再重组时间](papers/72JIPCV3-potkonjak-2000-fast-linear-feedback-computations.md) | — |
+| 2000 | `72JIPCV3` | [Maximally and Arbitrarily Fast Implementation of Linear and Feedback Linear Computations](papers/72JIPCV3-potkonjak-2000-fast-linear-feedback-computations.md) | 10.1109/43.822618 |
 | 1999 | `WWHIPX7V` | [Hypergraph-Partitioning-Based Decomposition for Parallel Sparse-Matrix Vector Multiplication](papers/WWHIPX7V-catalyurek-1999-hypergraph-spmv.md) | 10.1109/71.780863 |
 | 1999 | `SU58NJKX` | [Real Time Digital Power System Simulator Design Considerations and Relay Performance Evaluation](papers/SU58NJKX-jakominich-real-time-digital1999.md) | 10.1109/61.772314 |
 | 1998 | `6IXP65TV` | [An Advanced and Powerful Real-Time Digital Transient Network Analyser](papers/6IXP65TV-devaux-1998-advanced-powerful-real-time.md) | 10.1109/61.660909 |
