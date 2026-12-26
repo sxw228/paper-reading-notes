@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（596）
+## 全部精读卡（597）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -169,6 +169,7 @@
 | 2025 | `BF67SD5X` | [Hierarchical Control of DC Coupled Fast EV Charging Station](papers/BF67SD5X-sharida-2025-hierarchical-control-dc-coupled-fast-ev.md) | — |
 | 2025 | `CCUFEVWP` | [High-Order Exponential Integrator with Network Decoupling for Numerically Efficient Simulation of Large-Scale Power Electronic Systems](papers/CCUFEVWP-paull-2025-high-order-exponential-integrator.md) | 10.1109/pedg62294.2025.11060303 |
 | 2025 | `QK8IUSV2` | [High-Order Generalized Averaging Method for Power Electronics Modeling From DC to Above Half the Switching Frequency](papers/QK8IUSV2-li-2024-high-order-generalized-averaging-method-power-electronics-modeling.md) | 10.1109/TPEL.2024.3450712 |
+| 2025 | `GYD4TZC3` | [hls4ml: A Flexible, Open-Source Platform for Deep Learning Acceleration on Reconfigurable Hardware](papers/GYD4TZC3-schulte-2025-hls4ml-flexible-open-source.md) | 10.48550/arxiv.2512.01463 |
 | 2025 | `ERGUNQ4T` | [Improving Accuracy of Interpolation Algorithm in EMT Simulation: A Padé Approximation and Switching Theorem Based Approach](papers/ERGUNQ4T-cao-improving-accuracy-interpolation2025.md) | — |
 | 2025 | `92D8V2EG` | [Integration of EV Fast Charging Station into a DC-Based Microgrid](papers/92D8V2EG-dicorato-2025-ev-fast-charging.md) | — |
 | 2025 | `B2VFUNGH` | [Isolated Three-Phase Soft-Switching DC-DC Converter With Reduced Voltage Stress on Rectifier Diodes for Off-Board Chargers](papers/B2VFUNGH-oliveira-2025-isolated-three-phase-soft-switching-dc.md) | 10.1109/TPEL.2025.3544514 |
