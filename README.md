@@ -541,7 +541,7 @@
 | 2017 | `MKZBHF94` | [基于多 FPGA 的电力电子实时仿真系统](papers/MKZBHF94-zhu-jian-xin-ji-yu-duo-fpgade-dian-li-dian-zi-shi-shi-fang-zhen-xi-tong2017.md) | 10.7500/AEPS20160907050 |
 | 2016 | `WIFUHPW8` | [ADC-Based Embedded Real-Time Simulator of a Power Converter Implemented in a Low-Cost FPGA: Application to a Fault-Tolerant Control of a Grid-Connected Voltage-Source Rectifier](papers/WIFUHPW8-dagbagi-adcbased-embedded-real-time2016.md) | 10.1109/TIE.2015.2491883 |
 | 2016 | `TX8IWQ2Z` | [An Advanced HIL Simulation Battery Model for Battery Management System Testing](papers/TX8IWQ2Z-barreras-advanced-hilsimulation2016.md) | 10.1109/TIA.2016.2585539 |
-| 2016 | `KVPMC7K7` | [An Equivalent Circuit Method for Modelling and Simulation of Modular Multilevel Converters in Real-Time HIL Test Bench](papers/KVPMC7K7-li-equivalent-circuit-method2016a.md) | 10.1109/TPWRD.2016.2541461 |
+| 2016 | `KVPMC7K7` | [An Equivalent Circuit Method for Modelling and Simulation of Modular Multilevel Converters in Real-Time HIL Test Bench](papers/KVPMC7K7-li-equivalent-circuit-method2016a.md) | 10.1109/tpwrd.2016.2541461 |
 | 2016 | `CAT5QBIK` | [Characteristics and Design of Power Hardware-in-the-Loop Simulations for Electrical Power Systems](papers/CAT5QBIK-lauss-characteristics-design-power2015a.md) | 10.1109/TIE.2015.2464308 |
 | 2016 | `NHSUNSCM` | [Delay-Free Parallelization for Real-Time Simulation of a Large Active Distribution Grid Model](papers/NHSUNSCM-hooshyar-2016-delay-free-parallelization.md) | 10.1109/IECON.2016.7793885 |
 | 2016 | `WANJHN6H` | [Detailed Magnetic Equivalent Circuit Based Real-Time Nonlinear Power Transformer Model on FPGA for Electromagnetic Transient Studies](papers/WANJHN6H-liu-detailed-magnetic-equivalent2016a.md) | — |
