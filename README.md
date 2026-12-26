@@ -407,7 +407,7 @@
 | 2022 | `6DT5727A` | [Embedded Fully FPGA-Based Real-Time Simulators for Static Power Converters With Power Switch Characteristics Approximated by Identification](papers/6DT5727A-idkhajine-2022-embedded-fully-fpga-based-real-time-simulators-for-static-power.md) | 10.1109/tie.2021.3112999 |
 | 2022 | `ZJ8B7MGM` | [Fast Simulation Model of Voltage Source Converters With Arbitrary Topology Using Switch-State Prediction](papers/ZJ8B7MGM-gao-2022-fast-simulation-model-of-voltage-source-converters-with-arbitrary-topology.md) | 10.1109/TPEL.2022.3176687 |
 | 2022 | `93K77JMM` | [Feasibility Study of Neural ODE and DAE Modules for Power System Dynamic Component Modeling](papers/93K77JMM-xiao-2022-feasibility-study-of-neural-ode-and-dae-modules-for-power-system-dynamic.md) | 10.1109/tpwrs.2022.3194570 |
-| 2022 | `QFHAXC9H` | [From C/C++ Code to High-Performance Dataflow Circuits](papers/QFHAXC9H-dynamic-dataflow-hls.md) | 10.1109/TCAD.2021.3105574 |
+| 2022 | `QFHAXC9H` | [From C/C++ Code to High-Performance Dataflow Circuits](papers/QFHAXC9H-dynamic-dataflow-hls.md) | 10.1109/tcad.2021.3105574 |
 | 2022 | `CV2X2APN` | [Graph Neural Networks for High-Level Synthesis Design Space Exploration](papers/CV2X2APN-gnn-hls-dse.md) | 10.1145/3570925 |
 | 2022 | `NC5SKSIT` | [Hardware-In-the-Loop Simulation of a High Frequency Interleaved Converter based on a Low-Cost FPGA Platform](papers/NC5SKSIT-robert-2022-hardware-loop-simulation-high.md) | 10.1109/iecon49645.2022.9968950 |
 | 2022 | `4D3SE52Z` | [Hardware-in-the-Loop Simulations: A Historical Overview of Engineering Challenges](papers/4D3SE52Z-mihalic-hardwareinthe-loop-simulations-historical2022a.md) | 10.3390/electronics11152462 |
