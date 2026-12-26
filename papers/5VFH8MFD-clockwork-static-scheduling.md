@@ -1,162 +1,94 @@
 # Clockwork: Resource-Efficient Static Scheduling for Multi-Rate Image Processing Applications on FPGAs
 
-**作者**：Dillon Huff；Steve Dai；Pat Hanrahan  
-**出处**：2021 IEEE 29th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM)  
-**年份**：2021  
-**DOI**：10.1109/FCCM51124.2021.00030  
-**Zotero key**：5VFH8MFD  
-**证据说明**：公式、报告数字和关键事实均直接取自源 PDF，并在本卡引用范围内绑定可定位证据；未引用内容未做全篇转换或认证。
-
-## § 1 — 研究问题与重要性
-
-Clockwork 要解决的不是“怎样把一段图像算法综合成 FPGA”这个宽泛问题，而是更具体的编译断层：算法作者习惯把应用写成按阶段顺序执行的数组 loop nest；高效硬件却希望所有阶段形成一个并发、流式、固定节拍的流水线。传统 HLS 往往把每个 stage 单独调度，再用 inter-stage FIFO 连接。这样容易综合，却为 FIFO 付出 LUT、FF、BRAM 和能耗，还阻断跨 stage 优化。论文的核心技术 claim 是：把 polyhedral dependence/schedule 与 synchronous dataflow（SDF）的固定 rate 约束结合，可以把支持的多速率 loop nests 编译成单个 flat、statically scheduled module，从而获得 fixed latency、无 inter-stage FIFO 开销且不会因运行时 token 等待而 deadlock。[pdf:E01]（PDF 物理页 1，Abstract、Fig. 1）
-
-这个问题重要，因为 multi-rate 不是边角模式：downsample、upsample 和 stencil 会使 stage 的生产/消费速率不同；如果编译器不能把这些速率放进同一个静态时间表，就只能保留整幅中间图像或依赖动态 FIFO。Clockwork 的价值因此是把“什么时候执行哪个 stage、需要复制多少计算、一个中间值活多久”前移到编译期，使 HLS 接收更规则的完美 loop nest，而不是让运行时队列承担协调。
-
-对 ResearchStudio 而言，最可迁移的目标不是图像像素吞吐本身，而是类似的编译问题：把固定有根三相 VSC 集电树的完整 step DAG 变成确定性执行表，并把依赖延迟和暂存 lifetime 一并纳入 `T_commit`。但这只是问题结构上的类比；Clockwork 的证据来自周期性像素流，不能直接证明有限 EMT 步、固定 PE 和真实双端口 bank 上的完整无冲突调度。
-
-## § 2 — 前人工作与不足
-
-论文把 prior systems 分成三类。第一类是 Halide-HLS、Rigel、Polymage-FPGA、Hipacc-FPGA 和 SODA 等 stage-wise/dataflow 编译器：它们能够生成 line-buffered pipeline，但至少部分依赖 inter-stage FIFO。第二类是 Darkroom：能够 static schedule，却不支持 multi-rate 或 multi-pixel-per-cycle。第三类是 Aetherling：支持 multi-rate static scheduling，但论文报告其 scheduler 大约超过五个 stage 就不再扩展。作者据此把缺口界定为“现实规模、多 stage、多速率、全应用 flat static schedule”同时成立。[pdf:E02]（PDF 物理页 1，Introduction 右栏）
-
-polyhedral 编译本身也不是空白。已有方法能表达 tiling、skewing、scaling、permutation 和 fusion，还被用于 re-use buffer、FIFO sizing 与 loop reordering；问题在于通用 polyhedral code generation 容易产生 imperfect loop nest 以及 division/modulus-heavy indexing，给硬件 HLS 带来低效或不稳定的 dependence analysis。SDF 则能通过固定 token rate 的 balance equation 判断是否存在 bounded-memory、deadlock-free 的周期 schedule，但其 actor/FIFO 编程模型不等同于图像作者的顺序数组 loop nest。Clockwork 的路线是保留前端的数组程序，用 dependence analysis 抽出与 SDF rate 等价的约束，再生成单一完美 loop nest。[pdf:E03]（PDF 物理页 2，Fig. 2 与 Section II）
-
-这里应谨慎理解论文的比较强度。作者确实展示了 Clockwork 与 SODA 的同吞吐资源对照；但多速率部分没有一个同等级、自动化且可扩展的现成编译器作 baseline，因此改用朴素 HLS loop-nest 实现。由此可以支持“相对该参考实现，flat schedule 有巨大收益”，却不能把多速率结果解读为对所有可能的手工 FIFO sizing、定制 RTL 或其他 static scheduler 的全面胜出。
-
-## § 3 — 重建作者的思考路径
-
-可以从两个既有事实重建这条路线。其一，polyhedral schedule 已经能把 statement instance 映射到 lexicographic timestamp，所以“消费者必须晚于其最后一个生产者”本来就是线性时间约束。其二，SDF 已经知道：若 actor 每次 firing 的 token 生产/消费量固定，那么各 actor 的相对 firing rate 由 balance equation 决定；例如 producer `P` 每次产 1 个 token，consumer `C` 每次消耗 2 个 token，就有 `r_P = 2r_C`，一个合法周期是 `PPC`。[pdf:E04]（PDF 物理页 3，Fig. 3、Fig. 4、Synchronous Dataflow Scheduling）
-
-由此自然得到四步推理。第一，不直接求任意 affine schedule，而只求能无限重复的高质量 schedule；这样结果不依赖图像边界。第二，把 producer/consumer dependence 对 timestamp 的不等式展开，要求随迭代索引增长的系数抵消，于是 polyhedral 的 slope 条件退化为 SDF balance rate。第三，在 rate 固定以后，仅优化各 stage 的 delay，使消费者尽早跟随生产者，从而缩短中间值 lifetime 和 buffer。第四，目标吞吐不足时，不重新搜索完全不同的 schedule，而根据 rate 推出各 stage 的 unroll factor，再让 HLS 对生成的完美 loop nest 做 cycle-level pipeline scheduling。
-
-这条思路的关键不是“把 SDF 图翻译成 C++”，而是用 SDF 的周期平衡来限制 polyhedral schedule 的形状：牺牲通用 affine schedule 的自由度，换取可预测、可生成、可扩展的硬件结构。
-
-## § 4 — 核心 Intuition
-
-不同 stage 不必各自跑完一整幅图，也不必靠 FIFO 在运行时互相等待；只要每个 stage 的固定消费/生产速率能平衡，就可以在编译期把它们按一个重复节拍交错进同一 loop nest。rate 决定各 stage 多久执行一次，delay 决定消费者在依赖满足后多快执行，unrolling 决定每周期复制多少工作。于是“大中间图 + 动态队列”被缩成“工作集大小的 re-use buffer + 固定控制”。
-
-## § 5 — 具体方法与完整 Pipeline
-
-**输入与可行域。** Clockwork 接收一串原本顺序执行的 loop nests 和目标吞吐 `T`。每个 nest 必须属于 stencil、upsample 或 downsample，区别是输入访问 stride 分别等于 1、小于 1 或大于 1；访问与 loop index 之间保持线性。编译器若找不到它认为高效的 schedule，可以失败，而不是承诺覆盖任意 affine program。[pdf:E05]（PDF 物理页 3，Fig. 5、Section III 开头）
-
-以 brighten 后 2× downsample 的例子看，原程序先生成完整 `64×64` 中间图，再执行 blur，需要 `4096` pixel 的暂存且吞吐低于每周期 1 pixel。目标设为每周期 2 pixel 后，完整 pipeline 是：
-
-1. **dependence analysis**：识别 `C(i)` 读取 `P(2i)` 与 `P(2i+1)` 的结果，建立 consumer-after-producer 约束。
-2. **rate 求解**：由固定访问 stride 得到 `q_C = 2q_P`；`q` 表示 statement instance 在新 fused loop 中的发射间隔。
-3. **delay/lifetime 优化**：在依赖合法的前提下最小化 producer 与 consumer 的 delay 差，让消费尽早发生，减少中间数据活跃区间。
-4. **unrolling**：brighten loop unroll 2 倍，对应分配两个 brighten PE；blur 每次本就消耗两个 pixel，因此此时不需要复制。
-5. **fusion 与谓词化**：把两个 nest 合成一个完美 loop nest，用条件谓词只在 downsample 的数据依赖齐备时执行 blur。
-6. **buffer lowering**：中间 `br` 从约 `64×64` pixel 的整图 buffer 缩为约 `64` pixel 的工作集，再降为 66-entry shift register。
-7. **硬件生成**：输出 synthesizable HLS C++，交给 Vivado HLS 做内部 pipeline scheduling；示例生成模块以 `II=1` 执行，每周期读取两个输入 pixel。[pdf:E06]（PDF 物理页 4，Fig. 6）
-
-多 nest、多维情况从 outermost 到 innermost 逐层 fusion，并把 dependence 投影到当前层；维数不匹配时插入 single-iteration loop；fractional upsampling stride 则先乘所有 upsample factor 的 least common multiple。存储侧，论文做的是根据静态依赖和滑窗模式生成 re-use buffer，并让同步访问模式暴露给 synthesis，以便合并 bank 或映射 shift register。论文没有给出“每个 cycle 的每次读写已经绑定到某个真实 dual-port bank/port，且不存在同址 read/write hazard”的证明，因此不能把 buffer lowering 自动视为 ResearchStudio 的真实双端口 bank 无冲突证据。
-
-资源共享边界也很明确：该版本通过 unrolling 复制 compute unit 来提高吞吐，并未实现 cross-stage resource sharing；作者把它列为未来工作。Clockwork 的“资源高效”主要来自去掉 stage FIFO、缩短 buffer lifetime、暴露跨 stage 的存储合并机会，不是用一组 PE 在多个 stage 之间做时分复用。
-
-## § 6 — 核心数学推导（无形式化数学则跳过）
-
-令 `s_P(j)` 和 `s_C(i)` 表示原 producer/consumer 的某个 instance 被放到 fused loop 的哪个逻辑时刻。合法性首先要求 consumer 晚于它读取的每个 producer：
-
-\[
-s_C(i) \ge s_P(j),\qquad \forall i\in[0,2],\ \forall j\in[2i,2i+1].
-\]
-
-Clockwork 为得到可无限重复、与 loop bound 无关的 schedule，把 `i∈[0,2]` 强化为所有 `i`。再假设线性 schedule
-
-\[
-s_C(i)=q_C i+d_C,\qquad s_P(j)=q_Pj+d_P,
-\]
-
-并利用 raster-order 输入要求 `q_C,q_P≥1`，只需约束 consumer 晚于最后一个依赖 `P(2i+1)`。展开后得到
-
-\[
-(q_C-2q_P)i+(d_C-q_P-d_P)\ge0,\quad\forall i.
-\]
-
-为了让该式对所有 `i` 成立且不随边界漂移，斜率项必须抵消：
-
-\[
-q_C=2q_P.
-\]
-
-这正是 SDF balance equation。若 balance matrix 的 rank 等于 loop-nest 数量减一，则存在满足 rate 方程的正值；本例取 `q_P=1,q_C=2`。剩余常数约束是 `d_C≥1+d_P`，以 buffer size 代理目标最小化 `d_C-d_P`，得到 `d_P=0,d_C=1`，最终 schedule 为
-
-\[
-S_P(j)=[j,0],\qquad S_C(i)=[2i+1,1].
-\]
-
-第一维给出周期中的逻辑时刻，第二维在同一时刻内把 `P` 放在 `C` 之前；对应 fused loop 可以由 HLS pipeline 到 `II=1`。[pdf:E07]（PDF 物理页 4，Eq. (1)–(9)）
-
-目标吞吐为 `T` 时，producer 要读满每周期 `T` 个 pixel，论文先取 `u_P=Tq_P`，再对 downstream consumer 取
-
-\[
-u_C=\left\lceil\frac{u_P}{q_C}\right\rceil.
-\]
-
-本例 `T=2` 时 `u_P=2,u_C=1`，说明 consumer 原本只有 50% utilization，无需随 producer 一同复制；到 `T=4` 才需要把 `C` unroll 2 倍。[pdf:E08]（PDF 物理页 5，Eq. (10)、Sections III-B–III-D）
-
-工程上，`q` 是周期 rate/issue spacing，`d` 是 stage start delay，`u` 是空间复制因子。它们分别对应“多久做一次”“最早何时做”“一次并排做多少份”。对于 `T_commit`，可迁移的是 dependence-before-issue 和 lifetime-minimizing delay；不可直接照搬的是“去掉边界并无限重复”的推导，因为完整 EMT step DAG 是一个有明确起止和 commit 屏障的有限计算，而不是稳态 pixel stream。
-
-## § 7 — 实验设计与结论
-
-**问题 1：去掉 inter-stage FIFO 后，同吞吐 stencil pipeline 是否更省资源？** 作者用 Blur、Sobel、Camera Pipeline（10 stage）和 Jacobi（15 stage）对比 SODA，覆盖 `1/16/32 pix/clk`。Table I 给出 LUT、LUTAsMem、FF、BRAM、DSP 的逐项结果；Clockwork 与 SODA 的 DSP 数相同，而 Clockwork 的 LUTAsMem 普遍更低。[pdf:E09]（PDF 物理页 5，Table I）实验使用 `1080×1080`、16-bit pixel、250 MHz，资源和 timing 取 Vitis post-PnR report，两者均满足 timing，AWS 实际吞吐彼此在 5% 内。作者报告跨应用平均减少 55% LUT、30% FF、22% BRAM；在 1 pix/clk 时分别少 38%、19%、6%，在 32 pix/clk 时扩大到 65%、37%、42%。[pdf:E10]（PDF 物理页 6，Section IV-A）答案是：在这组同吞吐 stencil workload 上，flat static schedule 的资源优势成立，且 throughput 越高差距通常越大。不能忽略的是 Camera Pipeline 为适配 SODA，部分 SODA 不支持的 table lookup/coordinate compute 被简化。
-
-**问题 2：多速率、深 pipeline 能否自动生成并扩展？** 因没有找到同时支持大规模 multi-rate 且可维护、可自动比较的系统，作者改用常规 HLS 参考：按 stage 写顺序 loop nests，只 unroll trip count 小于 10 的小 inner loop，并逐 nest 加 pipeline pragma。workload 是 Max Pooling（1 stage）、Gaussian Pyramid（8 stage）和同时含 stencil/upsample/downsample 的 Synthetic Exposure Fusion（53 stage）；GP/SEF 输入是 `1920×1080`，MP 是 `128×128×64`，均为 16-bit。[pdf:E11]（PDF 物理页 6，Section IV-B）这使实验能证明 Clockwork 相对该参考实现的收益，却不能闭合对最强手工多速率 RTL/FIFO baseline 的优越性。
-
-Table II 显示：MP 的 HLS 参考为 `6.3 ms/1025 BRAM`，Clockwork 在 32 pix/clk 时为 `0.131 ms/37 BRAM`；GP 的参考需要 `2577 BRAM`、无法 PnR，Clockwork 32 pix/clk 为 `0.274 ms/8 BRAM`；SEF 参考需要 `22284 BRAM`、无法 PnR，Clockwork 32 pix/clk 为 `0.276 ms/55 BRAM`，但此点也消耗 `141419 LUT` 和 `300 DSP`。[pdf:E12]（PDF 物理页 7，Table II）GP/SEF 的 HLS 参考只使用 post-synthesis resource 与 HLS execution estimate，不能与 Clockwork post-PnR 点作完全对称的物理实现比较。
-
-**问题 3：compiler 本身是否扩展？** Clockwork 前端 compile time 在全部应用中低于总 compile time 的 5%；真正的瓶颈转到 Vivado HLS dependence analysis。当 throughput target 与 stage 数乘积超过约 200，HLS 时间开始变得难以接受；SEF unroll 32 的 HLS dependence analysis 超过 7 小时，但所有应用最终仍推得 `II=1`。[pdf:E13]（PDF 物理页 7，Scalability）答案是：Clockwork 的 rate/schedule 求解可以扩展到 53 stage，end-to-end toolchain 的高吞吐深 pipeline 编译时间仍受 HLS 制约。
-
-**问题 4：能效是否优于 CPU/GPU？** 作者把能效定义为输入 pixel throughput 除以功耗。PCIe Gen3×16 read bandwidth 取 16 GB/s、每 pixel 2 byte、F1 idle power 取 7 W，得到理论上限约 1.14 GPix/J；CPU 是 8-thread Xeon E5-2686 + Halide CPU auto-scheduler，GPU 是 K80/V100 + Halide GPU auto-scheduler。CPU/FPGA 使用 16-bit integer 运算，GPU 虽以 16-bit 存储却用 32-bit float 运算；CPU/FPGA 功耗不含额外 DRAM，GPU 数字包含板载 DRAM，比较口径并不完全同构。[pdf:E14]（PDF 物理页 8，Fig. 7 与 Energy Efficiency）Clockwork 达理论峰值的 46%–69%；在 SEF 上报告为 CPU 的 260 倍、K80 的 17 倍、V100 的 2.4 倍。
-
-**问题 5：请求吞吐能否在真实 FPGA 上兑现？** SEF 的实测双向 bandwidth 随请求 throughput 增长，在高 throughput 约达到 ideal 的 80%；作者同时指出最大 SEF-32 设计受 PCIe bandwidth 限制。[pdf:E15]（PDF 物理页 8，Fig. 8、Conclusion）答案是：实测趋势支持 target-driven unrolling，但不是理想吞吐的 100%。
-
-总的实验边界是：论文验证了 Xilinx VU9P、Vitis/AWS F1、16-bit image/tensor pipelines；没有验证 event-dependent workload、任意 affine access、跨 stage PE sharing、真实双端口同址 hazard、EMT 数值精度或完整 step commit semantics。
-
-## § 8 — Take-aways
-
-**5 句话：**
-
-1. Clockwork 用 SDF balance rate 限制 polyhedral schedule，把支持的 multi-rate loop nests 融成一个可重复的 flat static schedule。
-2. rate `q` 决定 stage 节拍，delay `d` 缩短 producer-consumer lifetime，unroll `u` 把吞吐目标转换为空间复制。
-3. 它的主要资源收益来自消除 inter-stage FIFO、缩小中间工作集，并把同步访问模式暴露给 HLS 做存储合并。
-4. 同吞吐 SODA 比较较强，但 multi-rate 比较采用朴素 HLS reference，且 GP/SEF reference 无法 PnR，因此结论应限定在给定 baseline 和平台。
-5. 对 ResearchStudio 可借鉴 dependence-rate-delay-lifetime 的联合表述，但必须另行加入有限 step、PE assignment、真实 bank/port 与同址 hazard 约束。
-
-**3 句话：** Clockwork 证明了周期固定 rate 可以把 stage-wise 图像程序压成单一确定性 loop nest。这样既减少 FIFO/整图 buffer，也让吞吐通过可推导的 unrolling 实现。它不是通用 DAG 或真实双端口 memory scheduler，迁移到 EMT 必须重建时间模型和物理资源约束。
-
-**1 句话：** 用编译期的周期 rate、依赖 delay 和 unrolling 取代运行时 FIFO 协调，是 Clockwork 的核心贡献，也是它最值得迁移但不能原样照搬的部分。
-
-## § 9 — 最脆弱的假设
-
-失败代价最大的假设是：每个 stage 的生产/消费量与 affine stride 固定，因此存在一个不依赖 loop bound、可无限重复的正 rate schedule。这个假设一旦失效，`q` 的 balance equation 就不再描述真实执行，`u=Tq` 也不能保证吞吐，consumer predicate 和 buffer lifetime 会随数据或边界变化，flat schedule 的 fixed-latency/deadlock-free 结论随之失去适用基础。
-
-论文对该假设的证据是方法上的显式输入限制（stencil/upsample/downsample、线性 stride）以及 MP/GP/SEF 的成功生成；它没有实验 event-triggered stage、data-dependent iteration count、动态拓扑或一帧内 mode-changing rate。对固定 VSC 集电树而言，拓扑和完整 step DAG 可以静态化，这是有利条件；但 `T_commit` 的有限起止、Rake/Compress 选择、Schur 消元后的全状态恢复、读写 phase 与 commit barrier 并非无限 pixel stream。必须先证明“每步结构固定且所有操作次数、依赖和 memory access 可在编译期枚举”，才能借用其静态 schedule 思想。
-
-## § 10 — 最小复现实验
-
-一周内最小复现不必重建 53-stage SEF。选择论文的 brighten→2×downsample 两 stage 例子，再增加一个带 reconvergence 的三 stage Sobel-like pipeline，分别生成三种版本：原始整图顺序 HLS、per-stage `dataflow` + FIFO、Clockwork 式 flat fused loop。对 `T=1/2/4` 固定 16-bit 输入和同一 250 MHz target，测量 post-synthesis 或 post-PnR 的 II、端到端 cycle、LUT/FF/BRAM/LUTAsMem，以及实际 buffer depth；同时用软件 reference 逐 pixel 比较输出。
-
-支持核心 claim 的最低标准是：flat 版本对全部测试输入 bit-exact，达到目标 II，buffer 从整图降到 line/working-set 量级，并在同吞吐下相对 FIFO 版本显著降低 LUTAsMem/FF，且收益随 T 不消失。反驳标准是：在输出正确和同吞吐条件下，flat 版本因 predicate/address logic 或 HLS dependence analysis 不能达到 II，或者其总 LUT/FF/BRAM 不低于 FIFO 版本。该实验只复现“静态 fusion 减少 FIFO/working-set”的核心机制，不试图复现论文的 CPU/GPU 能效结论。
-
-## § 11 — 最强反例设计
-
-最强攻击应留在作者声称支持的 fixed-rate class 内，而不是简单换成动态算法。构造一组深度递增、含 reconvergence 的 multi-rate graph：多条分支使用互质 up/downsample factor，在末端汇合，并让边界 stencil 产生不同 phase 的有效区间；保证每个单独 stage 都是合法的 stencil/upsample/downsample。互质 rate 会放大 least-common-multiple period，reconvergence 会拉大 delay 差，边界 predicate 会增加地址和控制逻辑。
-
-随后对同一 graph 比较三种实现：Clockwork 的 bound-independent flat perfect loop、允许利用有限 frame bound 的最优/近优 finite polyhedral schedule、以及经过认真 FIFO sizing 的 modular pipeline。测量 schedule period、最大 live set、buffer bank 数、predicate/address LUT、HLS compile time、II 与 post-PnR 资源。若 finite-bound 或 FIFO 版本在同吞吐下稳定使用更少资源，而 Clockwork 随 rate LCM 或分支深度出现超线性 schedule/control 膨胀，甚至在存在高效有限 schedule 时返回失败，就说明“强化为可无限重复 schedule”不是无害的可扩展性技巧，而是可能排除现实中更优实现的核心偏置。
-
-## § 12 — Follow-up Research Bet
-
-**主 idea：有限完整步的 phase-expanded compute–memory co-scheduling。** 候选研究问题是：能否把 Clockwork 的 rate/delay/lifetime 联合思想从无限重复的 pixel stream 改写为一个有明确开始、全状态恢复和 commit 终点的 finite EMT step，并在同一个编译问题里同时决定 operation issue time、固定 PE assignment、dual-port bank/port assignment 与 buffer slot？它首次使“精确 Schur 消元—全状态恢复的完整 step DAG”不仅有逻辑拓扑，还能生成一张对 `T_commit` 和每个真实 bank port 都可执行的确定性表。
-
-核心因果链是：具体 VSC tree 决定 Rake/Compress 与完整 DAG → 把每个 operation 展开成有限 phase，而不是假设 ad-infinitum rate → 用 producer-consumer delay 决定最早 issue 与 value lifetime → 用 lifetime overlap 建立 slot reuse，用逐 cycle access 建立 bank/port 互斥与同址 read/write 次序 → 在全部计算和恢复完成后设置唯一 commit barrier → 联合最小化 `T_commit`、PE 数和 bank footprint。相较 Clockwork，它至少改变了时间模型（周期 steady state 变为有限 complete step）、表示对象（stage rate 变为 phase-expanded DAG）和硬件映射（buffer size 变为具体 bank/port schedule）。
-
-论文特异依据有两类：方法上，Eq. (1)–(9) 已把 dependence、rate 与 delay 分开，Eq. (10) 又把 throughput 映射为空间复制；实验上，作者把 BRAM 降低归因于静态可见的同步读写/存储合并，并展示 FIFO 消除后资源显著下降。与此同时，论文明确没有 cross-stage resource sharing，且只证明 re-use buffer 生成，没有真实 dual-port 同址 hazard 的逐 cycle 证明；这正是新问题必须显式增加的设计变量，而不是从 Clockwork 结果中自动继承。
-
-最大研究收益是把当前 N=7 trunk 的软件证据推进为可在真实 PE/bank 组织上执行的完整确定性 EMT step，得到可测的 `T_commit` 与 memory conflict 边界。最大科学风险是：finite DAG 的 PE、bank、port、slot 联合约束可能使求解规模失控，或者真实依赖几乎没有 lifetime reuse，最终不比现有分阶段编排更短也不更省。
-
-首个区分实验只用现有 N=7 trunk：固定同一 Rake/Compress DAG，比较三种模型——仅 precedence 的最早开始表、加入 lifetime 但抽象无限端口的表、加入真实 dual-port bank/port 与同址顺序的表。若第二种看似满足 `T_commit` 而第三种必须插入 stall 或增加 bank，便直接证明存储可行性不是 Clockwork 式 buffer sizing 能替代的；再与一个“只增加 bank、不联合改 issue time”的替代解释比较，若联合调度以同样 bank 数得到更短 `T_commit`，才支持核心机制。
-
-这是一项基于本文机制和 ResearchStudio 现状的候选判断。由于本任务没有检索相关工作的完整全文，不声称 novelty；与最近工作的实质差异也只能限定为：相对本文的周期图像 rate schedule，它研究 finite full-step、full-state recovery 与真实 bank-port execution object。
-
-**Wild-card alternative：** 用 balance rate 的 residue class 把不同 EMT phase 折叠到少量可时分复用的固定 PE 上，在放宽 `T_commit` 的条件下研究跨 phase resource folding；它改变的是计算资源共享机制而非主 idea 的 bank-lifetime 联合机制，同样仅是候选判断。
+**作者**：Dillon Huff, Steve Dai, Pat Hanrahan
+**出处**：2021 IEEE 29th Annual International Symposium on Field-Programmable Custom Computing Machines (FCCM)
+**年份**：2021
+**DOI**：10.1109/fccm51124.2021.00030
+**Zotero key**：5VFH8MFD
+**卡片形态**：`P1 事实与证据索引卡`（源 PDF 物理页数：9 页）
+
+> **使用边界声明**：本卡仅索引论文事实与证据。课题对比与审稿判断另写研究线笔记，并回查源 PDF。
+
+## 1. 核心问题、方法机制与精确边界
+
+### 核心问题
+图像处理算法在高级语言或 DSL（Python、C++、Halide、Polymage、Hipacc）中常写为顺序循环嵌套，而高效 FPGA 加速器需以行缓冲（line-buffer）衔接的流式流水架构 [pdf:p1 Sec. I, Fig. 1]。现有硬件编译器存在三类局限：Halide-HLS、Rigel、Polymage-FPGA、Hipacc-FPGA 与 SODA 将各级独立调度并以级间 FIFO 互联，引入额外资源/能耗开销并阻碍跨级综合优化；Darkroom 与 SODA 不支持多速率（上/下采样）；Aetherling 虽支持多速率静态调度但规模难以超过约 5 级 [pdf:p1–p2 Sec. I–II, Fig. 2]。本文提出静态调度算法与全自动编译器 Clockwork，将数十级多速率应用编译为单一扁平静态调度模块，消除级间 FIFO 并保证固定延迟与无死锁 [pdf:p1 Sec. I]。
+
+### 方法机制
+Clockwork 输入循环嵌套序列与目标吞吐 $T$（pix/clk），输出面向 Vivado HLS 的可综合 C++，含四环节 [pdf:p3–p5 Sec. III]：
+1. **多面体到 SDF 的循环融合**：避免 Farkas 引理生成难以硬件综合的任意仿射调度，借鉴 SDF 无限重复思想去掉迭代上界，将线性调度 $s(i)=q i + d$ 约简为平衡方程组；矩阵秩等于循环嵌套数减一时存在全正速率解 $q$，代入消去全称量词后用线性规划最小化 $d_C - d_P$ 以最小化重用缓冲 [pdf:p4 Sec. III-A, Eq. (1)–(9)]。
+2. **吞吐驱动循环展开**：由速率 $q_P, q_C$ 按 $u_P = T q_P$ 展开生产者最内层，再按向上取整规则求下游展开因子 $u_C$（欠利用下游级低吞吐下无需复制 PE）；先展开最内层，再从外向内逐维投影依赖并增量融合 [pdf:p3 Sec. III] [pdf:p5 Sec. III-B–C, Eq. (10)]。
+3. **多嵌套与分数步长处理**：循环层数不匹配时在内层填充单次迭代循环；含上采样分数步长时将平衡方程组同乘所有上采样因子的最小公倍数后求解 [pdf:p5 Sec. III-C]。
+4. **单完美循环代码生成与缓冲优化**：用 ISL 做内存依赖分析，参考滑动窗口方法将重用缓冲优化为移位寄存器；因 ISL 内置代码生成器在数十级应用中常拆出多循环或复杂嵌套分支导致 Vivado HLS 依赖分析失效，作者自研代码生成器始终输出单一完美循环嵌套以稳定达到 $II=1$ [pdf:p3–p5 Sec. III, Fig. 6, Sec. III-D]。
+
+### 精确边界条件
+- **已验证范围**：Xilinx UltraScale+ VU9P（AWS F1，Vitis，AMI 1.8.1，250 MHz），验证 4 个纯模板应用（Blur 2 级、Sobel 3 级、CP 10 级、Jacobi 15 级，1080×1080、16-bit，1/16/32 pix/clk）和 3 个多速率应用（MP 1 级 128×128×64、GP 8 级与 SEF 53 级 1920×1080，16-bit，1–32 pix/clk），最大实测 141,419 LUTs（占片上 12.5%），全部达成 $II=1$ [pdf:p5–p7 Sec. IV, Table I–II]。
+- **显式前置条件**：各循环嵌套须为模板（stride = 1）、上采样（stride < 1）或下采样（stride > 1），步长在索引变量上呈线性；输入按光栅顺序到达（$q \ge 1$）；平衡方程组须有全正速率解，否则编译报错退出 [pdf:p3–p5 Sec. III, Fig. 5, Eq. (3)–(6)]。
+- **本文未涵盖或未报告**：不支持跨级资源共享与超大规模动态调度（列为未来工作）[pdf:p8 Sec. V]；未将 Clockwork 依赖信息直传 Vivado HLS，当“吞吐 × 级数”超 200 时 HLS 耗时陡增（SEF 32 的 HLS 耗时 36,348 s，依赖分析超 7 小时）[pdf:p7 Sec. IV-B, Table II]；因 SODA 不支持查表与坐标读取，CP 对比版简化了部分计算单元 [pdf:p6 Sec. IV-A]；未报告具体片上延迟周期数及非 16-bit 位宽结果 [pdf:p6–p7 Sec. IV-B]。
+
+## 2. 关键公式、实验配置与核心量化表
+
+### 关键公式与变量
+以 1D 提亮（生产者 $P$）接 2 倍下采样（消费者 $C$）为例，$s_P(j), s_C(i)$ 为仿射调度函数，$q_P, q_C \ge 1$ 为发放间隔（速率倒数），$d_P, d_C \ge 0$ 为启动延迟，$T$ 为目标吞吐（pix/clk），$u_P, u_C$ 为展开因子 [pdf:p4–p5 Sec. III-A–B]：
+- **加强后的无限域依赖约束与线性展开** [pdf:p4 Eq. (2)–(5)]：
+  $$s_C(i) \ge s_P(j)\ \forall i,\ \forall j \in [2i, 2i+1], \quad s_C(i)=q_C i + d_C,\quad s_P(j)=q_P j + d_P$$
+  由单调性化简为 $s_C(i) \ge s_P(2i+1)\ \forall i$，展开得 $(q_C - 2q_P)i + (d_C - q_P - d_P) \ge 0\ \forall i$。
+- **SDF 平衡方程与最小缓冲线性规划** [pdf:p4 Eq. (6)–(9)]：
+  $$q_C = 2q_P; \qquad \min (d_C - d_P) \quad \text{s.t.}\ d_C \ge 1 + d_P,\ d_C \ge 0,\ d_P \ge 0$$
+  解得 $q_P=1, q_C=2, d_P=0, d_C=1$，最终调度向量 $S_C(i)=[2i+1, 1]$，$S_P(j)=[j, 0]$。
+- **吞吐目标对应的循环展开因子** [pdf:p5 Eq. (10)]：
+  $$u_P = T q_P, \qquad u_C = \left\lceil \frac{u_P}{q_C} \right\rceil$$
+
+### 实验配置与基线
+AWS FPGA Developer AMI 1.8.1，Vitis / Vivado HLS，VU9P（AWS F1，PCIe Gen3 ×16 理论峰值 16 GB/s，静息 7 W），250 MHz，未用 URAM；除 GP/SEF 的 HLS 基线因 BRAM 超限取综合后数据外，其余均为 post-PnR 数据 [pdf:p5–p6 Sec. IV] [pdf:p8 Sec. IV-B]。基线含：SODA（AWS 实测吞吐与 CW 差 ≤5%）[pdf:p5–p6 Sec. IV-A]；常规软件风格 HLS 基线（逐级嵌套+小内循环展开+pipeline）[pdf:p6 Sec. IV-B]；8 线程 2.3 GHz Xeon E5-2686 CPU（Halide CPU 自动调度，16-bit 整数）与 NVIDIA K80/V100 GPU（Halide GPU 自动调度，16-bit 存/32-bit 浮点算，功耗含片外 DRAM；CPU 与 FPGA 不含专用 DRAM）[pdf:p8 Sec. IV-B]。
+
+### 核心量化表
+
+**表 1：纯模板应用资源对比（CW vs. SODA，250 MHz，1080×1080，16-bit，1 / 32 pix/clk）** [pdf:p5 Table I] [pdf:p6 Sec. IV-A]
+
+| 应用 (级) | 编译器 | LUT (1 / 32) | LUTAsMem (1 / 32) | FF (1 / 32) | BRAM (1 / 32) | DSP (1 / 32) |
+|---|---|---:|---:|---:|---:|---:|
+| Blur (2) | SODA / CW | 2,456 / 25,786 vs. 1,827 / 9,634 | 505 / 9,117 vs. 150 / 2,044 | 3,002 / 23,200 vs. 2,775 / 16,435 | 3 / 30 vs. 3 / 15 | 2 / 64 (同) |
+| Sobel (3) | SODA / CW | 2,969 / 40,148 vs. 2,000 / 13,506 | 683 / 14,081 vs. 150 / 1,938 | 3,237 / 28,649 vs. 2,921 / 16,267 | 3 / 30 vs. 3 / 15 | 2 / 64 (同) |
+| CP (10) | SODA / CW | 6,648 / 111,548 vs. 2,988 / 29,626 | 1,971 / 38,423 vs. 167 / 4,112 | 5,779 / 58,696 vs. 3,733 / 34,317 | 13 / 176 vs. 11 / 87 | 4 / 128 (同) |
+| Jacobi (15) | SODA / CW | 8,505 / 172,001 vs. 5,294 / 73,693 | 2,311 / 52,601 vs. 260 / 2,054 | 7,124 / 97,399 vs. 5,482 / 64,031 | 18 / 272 vs. 16 / 223 | 15 / 480 (同) |
+
+*注：16 pix/clk 见原表；全测试点 CW 较 SODA 平均减 55% LUT、30% FF、22% BRAM（1 pix/clk 减 38%/19%/6%；32 pix/clk 减 65%/37%/42%），DSP 相同 [pdf:p5 Table I] [pdf:p6 Sec. IV-A]。*
+
+**表 2：多速率应用资源、执行时间与编译耗时摘要（250 MHz，16-bit）** [pdf:p7 Table II]
+
+| 应用 (级) | 配置 | LUT (LUTAsMem) | FF | BRAM | DSP | 耗时 (ms) | CW / HLS / PnR 总耗时 (s) |
+|---|---|---:|---:|---:|---:|---:|---|
+| MP (1) | HLS | 2,726 (215) | 3,741 | 1,025 | 0 | 6.3 | - / 223 / 4,769 (4,992) |
+| MP (1) | CW 1 / 32 | 1,617 (161) / 8,970 (1,198) | 2,715 / 18,095 | 1 / 37 | 0 / 0 | 4.19 / 0.131 | 0.244/171/3,880；8.04/219/4,246 |
+| GP (8) | HLS | 11,615 (1,189) | 9,914 | 2,577 X | 75 | 27.8 | - / 174 / - |
+| GP (8) | CW 1 / 32 | 2,568 (235) / 13,938 (2,905) | 3,965 / 15,929 | 6 / 8 | 8 / 34 | 8.397 / 0.274 | 1.56/240/3,879；17.9/1,426/4,004 |
+| SEF (53) | HLS | 40,616 (1,567) | 20,406 | 22,284 X | 176 | 371 | - / 359 / - |
+| SEF (53) | CW 1 / 16 | 13,337 (994) / 56,672 (2,853) | 15,256 / 65,118 | 40 / 218 | 43 / 154 | 8.464 / 0.539 | 100/463/2,611；192/7,114/3,408 |
+| SEF (53) | CW 32 | 141,419 (23,844) | 158,313 | 55 | 300 | 0.276 | 367 / 36,348 / 7,818 (总 44,533) |
+
+*注：2/4/8 pix/clk 见原表；X 示超片上资源无法 PnR；CW 自身编译均 <5%（最高 SEF 2 为 3.272%）；SEF 2 的 DSP（41）低于 SEF 1（43），因展开 2 倍消除了部分 $\lfloor 1/2 \rfloor$ 步长地址生成 DSP [pdf:p7 Sec. IV-B, Table II]。*
+
+**表 3：跨平台能效对比（GPix/Joule，F1 理论峰值 1.14 GPix/Joule）** [pdf:p8 Sec. IV-B, Fig. 7–8]
+
+| 应用 | Clockwork | V100 | K80 | Xeon CPU | 关键比例与功耗补充 |
+|---|---:|---:|---:|---:|---|
+| MP | 0.782 | 1.24 | 0.27 | 0.12 | V100 超 F1 理论峰值；CW 达峰值 69% |
+| GP | 0.78 | 0.91 | 0.23 | 0.064 | V100 高于 CW；CW 显著高于 K80/CPU |
+| SEF (53 级) | 0.52 | 0.22 | 0.03 | 0.002 | CW 为 CPU 260×、K80 17×、V100 2.4×（扣 V100 约 60 W DRAM 估算仍 1.25×） |
+
+*注：FPGA 功耗 9–13 W，CPU/GPU 为 95–130 W（V100 跑 SEF 为 127 W）；SEF 高吞吐下实测双向带宽约达理想值 80% [pdf:p8 Sec. IV-B, Fig. 8]。*
+
+## 3. 视觉与证据地图（逐页回查索引）
+
+| PDF 物理页 | 章节与核心资产 | 展示内容摘要 | 建议直看场景 |
+|---:|---|---|---|
+| [pdf:p1] | Abstract, Sec. I, Fig. 1 | 提亮+2×2 下采样循环代码与流式行缓冲硬件架构图 | 核对摘要宣称、出处页眉与多速率流式架构 |
+| [pdf:p2] | Sec. I–II, Fig. 2 | 级间 FIFO（dataflow）vs. 单循环融合（shift_register）的 HLS 代码与框图 | 核对动态 FIFO 与单静态块 HLS/硬件差异 |
+| [pdf:p3] | Sec. II–III, Fig. 3–5 | 1D 循环与 SDF 图、三阶段融合调度变换、三类访存模式示例 | 核对 SDF 令牌权重、词典序变换与步长定义 |
+| [pdf:p4] | Sec. III-A, Fig. 6, Eq. (1)–(9) | 2 pix/clk 三阶段优化代码；多面体转 SDF 平衡方程与最小缓冲 LP | 核对 Eq. (1)–(9) 推导及融合代码细节 |
+| [pdf:p5] | Sec. III-B–D, IV-A, Eq. (10), Table I | 展开因子向上取整 Eq. (10)；代码生成器说明；SODA vs. CW 全量资源表 | 核对 Eq. (10) 向上取整（文本层缺失）与 16 pix/clk 数据 |
+| [pdf:p6] | Sec. IV-A–B | 基准定义、AWS/Vitis 250 MHz 配置、BRAM 合并与 32 pix/clk 映射转折 | 核对实验口径、CP 简化局限与内存映射机理 |
+| [pdf:p7] | Sec. IV-B, Table II | 多速率应用资源/执行时间/编译耗时全表；Vivado HLS 依赖分析瓶颈 | 核对 2/4/8 pix/clk 数据、超限 X 标记与 $\lfloor 1/2 \rfloor$ 步长 |
+| [pdf:p8] | Sec. IV-B, V–VI, Fig. 7–8 | 跨平台能效柱状图（含 1.14 GPix/J 理论线）与 SEF 双向带宽曲线 | 核对 Fig. 7 柱值（文本层乱序）、功耗与 Fig. 8 带宽趋势 |
+| [pdf:p9] | References [1]–[36] | 36 篇参考文献（Halide、SODA、Aetherling、Darkroom、ISL、SDF 等） | 追查对比基线与多面体/SDF 原始文献 |
