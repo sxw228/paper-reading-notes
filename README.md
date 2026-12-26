@@ -306,6 +306,7 @@
 | 2024 | `S3UTQMTH` | [Physics-Aware Neural Dynamic Equivalence of Power Systems](papers/S3UTQMTH-shen-2023-physics-aware-neural-dynamic-equivalence-power-systems.md) | 10.1109/tpwrs.2023.3328162 |
 | 2024 | `MRR5H86Z` | [PI-Controlled Variable Time-Step Power System Simulation Using an Adaptive Order Differential Transformation Method](papers/MRR5H86Z-huang-2024-pi-controlled-variable-time-step-power-system-simulation.md) | 10.1109/TPWRS.2024.3361442 |
 | 2024 | `BW52PZPI` | [PRBS-Based Impedance Measurement Tool for Stability Analysis of Black-Box EMT Models in PSCAD](papers/BW52PZPI-mohammed-2024-prbs-impedance-measurement-tool.md) | 10.1109/esmarta62850.2024.10638870 |
+| 2024 | `ARHCXPXV` | [Scaling Program Synthesis Based Technology Mapping with Equality Saturation](papers/ARHCXPXV-scaling-technology-mapping-equality-saturation.md) | — |
 | 2024 | `SX8S4SN6` | [Shifted frequency analysis based, faster-than-real-time simulation of power systems on graphics processing unit](papers/SX8S4SN6-zhang-2024-sfa-gpu-faster-realtime.md) | 10.1016/j.ijepes.2024.110014 |
 | 2024 | `P93T3JQ8` | [Splitting State-Space Method for Converter-Integrated Power Systems EMT Simulations](papers/P93T3JQ8-fu-2025-splitting-state-space-method-converter-integrated.md) | 10.1109/tpwrd.2024.3514294 |
 | 2024 | `43HISH3I` | [Temporal Modeling for Power Converters With Physics-in-Architecture Recurrent Neural Network](papers/43HISH3I-li-2024-temporal-modeling-power-converters-physics-architecture-recurrent-neural.md) | 10.1109/TIE.2024.3352119 |
@@ -708,7 +709,6 @@
 | — | `BI74IUG2` | [ProGraML: A Graph-based Program Representation for Data Flow Analysis and Compiler Optimizations](papers/BI74IUG2-programl-program-representation.md) | — |
 | — | `ED383DFP` | [Resource Dependency-Aware Scheduling for High-Level Synthesis with GNN and SDC](papers/ED383DFP-resource-dependency-hls-scheduling.md) | — |
 | — | `P7MZXQQI` | [Rewrite Rule Inference Using Equality Saturation](papers/P7MZXQQI-ruler-rewrite-rule-inference.md) | — |
-| — | `ARHCXPXV` | [Scaling Program Synthesis Based Technology Mapping with Equality Saturation](papers/ARHCXPXV-scaling-technology-mapping-equality-saturation.md) | — |
 | — | `3CDPDF8K` | [Succinct Structure Representations for Efficient Query Optimization](papers/3CDPDF8K-succinct-query-optimization.md) | — |
 | — | `8T74QJF5` | [Towards Higher Performance and Robust Compilation for CGRA Modulo Scheduling](papers/8T74QJF5-robust-cgra-modulo-scheduling.md) | — |
 
