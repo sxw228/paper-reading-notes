@@ -218,7 +218,7 @@
 | 2025 | `3Z3KVXUH` | [Real-Time Multi-Stability Risk Assessment and Visualization of Power Systems: A Graph Neural Network-Based Method](papers/3Z3KVXUH-chen-2025-real-time-multi-stability-risk-assessment.md) | 10.1109/tpwrs.2024.3524406 |
 | 2025 | `QLM3QRG5` | [Real-Time Simulation Method Based on Voltage Controlled Current Source for Power Electronic Converters With Low Resource Consumption](papers/QLM3QRG5-sun-2025-real-time-simulation-method-voltage-controlled.md) | — |
 | 2025 | `8TC6G8FU` | [Real-Time Simulation Method for High-Frequency Power Electronic Converters With Blocking Mode](papers/8TC6G8FU-sun-2025-blocking-mode.md) | 10.1109/TIE.2025.3589443 |
-| 2025 | `HYAUIIK9` | [Real-Time Simulation Method for Power Electronic Converters With Low Resource Consumption](papers/HYAUIIK9-sun-2025-real-time-simulation-method-power-electronic.md) | — |
+| 2025 | `HYAUIIK9` | [Real-Time Simulation Method for Power Electronic Converters With Low Resource Consumption](papers/HYAUIIK9-sun-2025-real-time-simulation-method-power-electronic.md) | 10.1109/tpel.2024.3485920 |
 | 2025 | `DQQ2BHC4` | [Reconfigurable LLC Resonant Converter for Wide Voltage Range and Reduced Voltage Stress in DC-Connected EV Charging Stations](papers/DQQ2BHC4-zuo-2025-reconfigurable-llc.md) | — |
 | 2025 | `GR9HCSJ6` | [RepairLLaMA: Efficient Representations and Fine-Tuned Adapters for Program Repair](papers/GR9HCSJ6-silva-2025-repairllama.md) | 10.1109/TSE.2025.3581062 |
 | 2025 | `UP2RVZ23` | [Research on Acceleration Methods for Electromagnetic Transient Simulation of Large-scale Photovoltaic Power Plants](papers/UP2RVZ23-large-scale-pv-emt-acceleration.md) | 10.1109/ACFPE67232.2025.11451161 |
