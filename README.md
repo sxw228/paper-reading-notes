@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（564）
+## 全部精读卡（565）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -141,6 +141,7 @@
 | 2025 | `ZT4PN5ZQ` | [Compensation Method, Diakoptics, and MATE](papers/ZT4PN5ZQ-mahseredjian-2025-compensation-method-diakoptics-mate.md) | 10.1109/ACCESS.2025.3589280 |
 | 2025 | `7E5QP3C2` | [Control Hardware In the Loop simulations of a bipolar SSCB in ring topology MVDC grid](papers/7E5QP3C2-2025-control-hardware-in-the-loop-simulations-of-a-bipolar-sscb-in-ring-topology-mvdc-grid.md) | 10.1109/ECCE-EUROPE62795.2025.11238478 |
 | 2025 | `E2XUA9FR` | [Convergence Enhancement for Neural Network Integrated Power System Time Domain Simulation](papers/E2XUA9FR-wang-2024-convergence-enhancement-neural-network-integrated-power-system-time.md) | 10.1109/tpwrs.2024.3421902 |
+| 2025 | `TPGUAMTS` | [Converter Dynamics Prediction Beyond Training Data Using Heterogeneous-Physics-Informed GNN](papers/TPGUAMTS-khamis-2025-converter-dynamics-prediction-beyond.md) | 10.1109/ecce58356.2025.11259933 |
 | 2025 | `QGBJPJEI` | [CRUSH: A Credit-Based Approach for Functional Unit Sharing in Dynamically Scheduled HLS](papers/QGBJPJEI-crush-dynamic-hls.md) | 10.1145/3669940.3707273 |
 | 2025 | `WIC6Y9WI` | [Data-driven dynamic modeling for inverter-based resources using neural networks](papers/WIC6Y9WI-yang-data-driven-dynamic-modeling2025.md) | 10.1038/s41467-025-66604-z |
 | 2025 | `23XSBNW6` | [Data-Driven Modeling of Modular Multilevel Converters Based on HHT and CNN-LSTM-AM Neural Network](papers/23XSBNW6-data-driven-mmc-hht-cnn-lstm-am.md) | 10.1109/TIE.2024.3433509 |
