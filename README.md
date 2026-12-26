@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（583）
+## 全部精读卡（584）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -419,6 +419,7 @@
 | 2021 | `C6M2RQVP` | [High-Throughput FPGA Implementation of Matrix Inversion for Control Systems](papers/C6M2RQVP-zhang-2021-high-throughput-fpga-implementation-of-matrix-inversion-for-control-systems.md) | 10.1109/TIE.2020.2994865 |
 | 2021 | `HMTDNJN5` | [Hybrid Average-Value/Detailed Modeling of Line-Commutated AC–DC Converters With Internal Faults For Electromagnetic Transient Simulations](papers/HMTDNJN5-ebrahimi-hybrid-average-value-detailed2021.md) | — |
 | 2021 | `KM5UI4TW` | [Hyper-optimized tensor network contraction](papers/KM5UI4TW-hyperoptimized-tensor-network-contraction.md) | 10.22331/q-2021-03-15-410 |
+| 2021 | `AZ5ZRE53` | [Physics-informed machine learning](papers/AZ5ZRE53-karniadakis-2021-physics-informed-machine-learning.md) | 10.1038/s42254-021-00314-5 |
 | 2021 | `ED5BJCGQ` | [Pure Tensor Program Rewriting via Access Patterns (Representation Pearl)](papers/ED5BJCGQ-glenside-access-patterns.md) | 10.1145/3460945.3464953 |
 | 2021 | `KNNWTF78` | [Real-Time Electromagnetic Transient Simulation of Multi-Terminal HVDC–AC Grids Based on GPU](papers/KNNWTF78-sun-2021-gpu-mtdc-realtime-emt.md) | 10.1109/tie.2020.3005059 |
 | 2021 | `TSRQUTF7` | [Real-time Model Development of the IEEE Benchmark Distribution Feeder Test System for Microgrid Stability and Controls](papers/TSRQUTF7-nademi-2021-realtime-ieee-distribution-feeder.md) | 10.1109/IECON48115.2021.9589817 |
