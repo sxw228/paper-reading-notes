@@ -1,130 +1,72 @@
 # Low Cost and Optimized FPGA-HIL Real Time Simulation of a Boost Converter Powered by a Photovoltaic Panel
 
-作者：Rodolfo Orosco Guerrero、Elías Rodríguez Segura、Juan Martínez Nolasco、Fany Rodríguez García  
-出处：*IEEE Latin America Transactions*, Vol. 22, No. 11, 2024, pp. 962–970  
-年份：2024  
-DOI：10.1109/TLA.2024.10738270  
-Zotero key：8SJQSIC8
+**作者**：Rodolfo Orosco Guerrero, Elías Rodríguez Segura, Juan Martínez Nolasco, Fany Rodríguez García
+**出处**：IEEE Latin America Transactions, Vol. 22, No. 11, pp. 962–970（正文西班牙语，题名与摘要英文）
+**年份**：2024
+**DOI**：10.1109/tla.2024.10738270
+**Zotero key**：8SJQSIC8
+**卡片形态**：`P1 事实与证据索引卡`（源 PDF 物理页数：9 页）
 
-> 公式、报告数字和关键事实均直接取自源 PDF，并在本卡引用范围内绑定可定位证据；未引用内容未做全篇转换或认证。
+> **使用边界声明**：本卡仅作真相索引，不包含对标评价或审稿批判；涉及版面说服力、立论评估或课题对标时，须回查下表对应源 PDF 页并另建研究线笔记。
 
-## § 1 — 研究问题与重要性
+## 1. 核心问题、方法机制与精确边界
 
-论文要解决的是：如何把“光伏板的指数非线性 + boost converter 的开关动态”放进低成本 FPGA，在实时 HIL（hardware-in-the-loop）中以固定、很小的步进运行，同时避免每步 Newton–Raphson 迭代或指数函数计算带来的延迟。作者提出三状态离散模型，把两个只依赖状态 \(x_1\) 的非线性函数做成一维 LUT（lookup table），再通过状态缩放与算术依赖重排，把最长状态更新路径压到 4 个 40 MHz 时钟，即 100 ns（PDF 物理页 1、5，Abstract 与 Table I）[pdf:E01][pdf:E05]。
+### 核心问题
+面向光伏（PV）阵列供电的 Boost 变换器，建立低成本 FPGA（NI myRIO-1900）实时硬件在环（HIL）动态模型 [pdf:p1 Abstract] [pdf:p4 Sec. IV]。针对同类工作常脱耦仿真或依赖牛顿-拉夫逊/泰勒展开求解 PV 指数非线性的延迟与资源痛点 [pdf:p1–p2 Sec. I]，本文以状态变换和 1D 查找表（LUT）免除在线迭代，实现 100 ns 单步计算延迟 [pdf:p1 Abstract] [pdf:p5 Sec. IV-B]。
 
-这个问题重要，因为 power-electronics HIL 的被控对象必须在控制器 deadline 内给出下一步电流、电压；若步长相对 PWM 周期过大，控制器看到的纹波、相位和暂态会失真。论文使用 50 kHz PWM，对应 20 μs 开关周期；100 ns 步进相当于每周期约 200 个状态更新点。它的价值不是提出新的 PV 单二极管模型，而是把已有连续模型重写成适合 FPGA 确定性执行的形式（PDF 物理页 5，Section VI 与 Tables II–IV）[pdf:E05]。
+### 方法机制
+1. **PV 与 Boost 耦合建模**：以含 $R_s, R_{sh}$ 的 $N_s$ 串联单二极管模型描述 PV，合并分流为 $I_{dsh}$ [pdf:p2 Fig. 1]。变换器侧保留线缆电阻 $R_t$、$C_1, L, C_2$ 与阻性负载 $R_o$ [pdf:p2 Fig. 2]，仅建 $Q$ 导通/$D$ 关断（$u=0$）与 $Q$ 关断/$D$ 导通（$u=1$）两子电路 [pdf:p3 Fig. 3–4]。
+2. **归一化二极管电压变换**：定义 $x_1=\frac{N_s}{a}V_D, x_2=I_L, x_3=V_{C2}$ [pdf:p3 Sec. III]。忽略辐照度导数 $\dot{G}$ 后对 $V_{C1}$ 回路求导并代入电容方程，将 PV 非线性封装为 $f(x_1)$ 与 $I_{dsh}(x_1)$，得显式三阶状态方程 [pdf:p3 Eq. (7)–(18)]。
+3. **离散重构与组合掩码**：前向欧拉离散后，针对 myRIO 级联加/乘法每级 1 周期的特点，合并步长 $T$ 与常系数（$f_T=Tf$），用无周期开销的组合 AND 掩码实现开关项 $x_{2u}, x_{3u}$ [pdf:p4 Eq. (20)–(21)]，单步压缩至 4 周期（40 MHz 下 100 ns）[pdf:p5 Tabla I]。
+4. **1D LUT 满幅映射**：$f_T(x_1)$ 与 $I_{dsh}(x_1)$ 各存于 $2^{14}\times 32\text{-bit}$（64 KB）块存储 LUT（查表 1 周期）；$x_1$ 用 `IQ(14,9)` 编码并按 $V_{oc}$ 选定缩放常数 $a$，使 $[0,V_{oc}]$ 满幅对齐 $2^{14}$ 地址 [pdf:p4 Eq. (22)–(23)]。
 
-## § 2 — 前人工作与不足
+### 精确边界条件
+- **已验证范围**：10 块串联 250 W PV（ReneSola Virtus II）+ Boost；纯阻负载 $366\ \Omega$、恒定 $G=500\ \text{W/m}^2$、$25\ ^\circ\text{C}$；开环 50 kHz PWM（$u$ 占空比 100%/75%/50%，对应 $Q$ 占空比 0%/25%/50%）；myRIO HIL 与 MATLAB/Simulink 浮点离线仿真对标 $I_L, V_{C1}, V_{C2}$ [pdf:p5–p7 Sec. VI]。
+- **显式前置条件**：温度视为常量（$K_t$ 恒定）[pdf:p2 Eq. (6)]；忽略 $Q, D$ 导通/动态电阻等寄生损耗 [pdf:p1 Abstract] [pdf:p2–p3 Sec. III]；忽略 $\dot{G}$ [pdf:p3 Eq. (8)]；需加饱和约束 $0\le x_1\le V_{oc}/a, x_2\ge 0, x_3\ge 0, 0\le G\le G_{nom}$ [pdf:p3–p4 Eq. (19)]。
+- **本文未涵盖或未报告**：温度动态与器件寄生损耗（留待后续）[pdf:p1–p3 Sec. II–III]；DCM 模态 [pdf:p3 Fig. 3–4]；闭环控制、辐照度/负载阶跃与物理样机实测 [pdf:p5–p7 Sec. VI]；FPGA 综合后实际 LUT/FF/DSP/BRAM 资源占用 [pdf:p4–p5 Sec. IV]；离散步长 $T$ 具体取值、I/O 延时及 $x_2, x_3$ 与中间节点定点位宽 [pdf:p4–p5 Sec. IV]；结论所提流水线与 4 机同核并行的实现与实测 [pdf:p7 Sec. VII]。
 
-论文回顾了三类工作。第一类使用 Xilinx System Generator 或 LabVIEW FPGA 加速 HIL 开发，但工具本身没有解决 PV 指数模型的低延迟计算。第二类针对光伏模型优化 Newton–Raphson、Taylor 展开或 SysML/Petri-net 实现，已有工作把计算从 19.2 μs 降到 0.96 μs，但没有把光伏板与变换器动态统一到同一个状态更新核。第三类已经实现 PV+boost HIL，其中一项 MyRIO 工作报告 10 μs，另一项使用 Newton–Raphson 却没有给出执行时间（PDF 物理页 1–2，Introduction）[pdf:E01][pdf:E02]。
+## 2. 关键公式、实验配置与核心量化表
 
-因此，本文针对的真实缺口是“联合 PV 非线性与 boost 开关动态，并把一步延迟进一步降到 100 ns”。不过标题中的 low cost 与 optimized 需要收窄理解：源 PDF 没有报告 LUT/BRAM/DSP/LUT/FF 利用率、综合后的 fmax、采购成本或与商业 HIL 平台的成本对比；它证明的是 MyRIO 上的算术路径设计和软件参考一致性，不是完整的成本—资源最优性（PDF 物理页 1、5，Abstract 与 latency analysis）[pdf:E01][pdf:E05]。
+### 核心公式
+- **PV 电流** [pdf:p2 Eq. (5)–(6)]：$I_G=\frac{I_{Gn}}{G_{nom}}G+K_t$，$I_{dsh}(x_1)=I_o(e^{ax_1/V_t}-1)+\frac{ax_1}{R_{sh}}$，令 $I_{pvp}=I_G-I_{dsh}(x_1)$ [pdf:p3 Eq. (13)]。
+- **连续状态方程** [pdf:p3 Eq. (12)] [pdf:p3 Eq. (18)]：
+  $$\dot{x}_1=f(x_1)(I_{pvp}-x_2),\quad \dot{x}_2=\frac{ax_1-x_3u-(N_sR_s+R_t)I_{pvp}}{L},\quad \dot{x}_3=\frac{x_2u-x_3/R_o}{C_2}$$
+  其中 $f(x_1)=\big[aC_1\big(1+(N_sR_s+R_t)(\frac{I_o}{V_t}e^{ax_1/V_t}+\frac{1}{R_{sh}})\big)\big]^{-1}$。
+- **FPGA 重排离散模型与 LUT 缩放** [pdf:p4 Eq. (21)–(23)]：
+  $$x_1(k+1)=(x_1-f_Tx_2)+f_TI_{pvp},\quad x_2(k+1)=x_2+\frac{aT}{L}x_1-\frac{T}{L}x_{3u}-\frac{T(N_sR_s+R_t)}{L}I_{pvp}$$
+  $$x_3(k+1)=(1-\frac{T}{R_oC_2})x_3+\frac{T}{C_2}x_{2u},\quad 0\le x_1\le\frac{2^{14}-1}{2^5},\quad a=\frac{2^5V_{oc}}{2^{14}-1}$$
+  式中 $f_T=Tf(x_1)$；$u=0$ 时 $x_{2u}=x_{3u}=0$，$u=1$ 时分别取 $x_2,x_3$ [pdf:p4 Eq. (21)]。
 
-## § 3 — 重建作者的思考路径
+### 实验配置
+- **软硬件平台**：MATLAB/Simulink（浮点，Win10，AMD A6-7310 @ 2 GHz；100 ms 仿真耗 10–13 s，$u=50\%$ 最慢）vs. NI myRIO-1900（LabVIEW FPGA，40 MHz，单步 4 周期 = 100 ns：$x_1, x_2$ 占 4 周期，$x_3$ 占 2 周期）[pdf:p5 Tabla I]。
+- **对象参数** [pdf:p5 Tabla II–IV]：10 块串联 ReneSola Virtus II 250 W（单板 60 片，$P_{max}=250\ \text{W}, I_{mp}=8.45\ \text{A}, V_{mp}=30\ \text{V}, I_{sc}=9.04\ \text{A}, V_{oc}=37.5\ \text{V}$）；Simulink 单板参数 $R_{sh}=200.32\ \Omega, R_s=0.3832\ \Omega, V_t=1.42\ \text{V}, I_0=30.295\ \text{pA}, N_s=60, I_{Gn}=9.06\ \text{A}$；Boost 参数 $R_t=0.22\ \Omega, C_1=82\ \mu\text{F}, C_2=150\ \mu\text{F}, L=16\ \text{mH}$（原表印作 $I_L$），$R_o=366\ \Omega, G=500\ \text{W/m}^2, 25\ ^\circ\text{C}$，PWM 50 kHz [pdf:p5 Sec. VI]。
 
-可以从已有约束重建出如下思路：
+### 核心量化表（Simulink 浮点 vs. myRIO HIL；“未单列”指正文未报精确值）[pdf:p6–p7 Sec. VI]
 
-1. 单二极管 PV 模型包含指数函数；若在线求解二极管方程或反复迭代，FPGA 延迟难以固定。
-2. boost 的主要动态可压缩为 PV 输入电容电压相关状态、电感电流和输出电容电压三个状态。
-3. 选取缩放状态 \(x_1=N_sV_D/a\)，使两项昂贵非线性 \(f(x_1)\) 与 \(I_{dsh}(x_1)\) 都只依赖一个变量，因此可预计算成一维 LUT。
-4. 让 \(x_1\) 的有效物理范围铺满 \(2^{14}\) 个地址，避免 LUT 大量地址没有被使用。
-5. 用 forward Euler 离散，再把公共项、常数乘法和由开关量控制的乘法重排；\(x_2u\)、\(x_3u\) 用 AND mask 实现，不额外增加时钟。
-6. 最后用三个占空比的开环 MyRIO HIL 与同参数 Simulink 浮点模型比较，检查平均值、纹波与暂态（PDF 物理页 3–6，Sections III–VI）[pdf:E03][pdf:E04][pdf:E05][pdf:E06]。
+| 状态 | $u$($Q$) | 稳态均值 | 稳态均绝误 | 稳态相对误 | 瞬态/脉动绝误（正文） | 证据 |
+| --- | --- | --- | --- | --- | --- | --- |
+| $I_L$ | 100%(0%) | 681.6 mA | -76.1 µA | -0.011% | 未单列（轴 -2~4 mA） | [pdf:p6 Fig. 5] |
+| $I_L$ | 75%(25%) | 1.2 A | 204.62 µA | 0.017% | 未单列（见注 1） | [pdf:p6 Fig. 6] |
+| $I_L$ | 50%(50%) | 2.58 A | 669.93 µA | 0.026% | 近 ±15 mA（见注 1） | [pdf:p6 Fig. 7] |
+| $V_{C1}$ | 100%(0%) | 未单列（窗 249.4–249.7 V） | 32.9 mV | 0.013% | 未单列（轴 0~0.2 V） | [pdf:p6 Fig. 8] |
+| $V_{C1}$ | 75%(25%) | 未单列（窗 246–246.5 V） | 46.5 mV | 0.018% | 未单列（轴 0~0.2 V） | [pdf:p6 Fig. 9] |
+| $V_{C1}$ | 50%(50%) | 未单列（窗 236.2–236.4 V） | 98.8 mV | 0.042% | 近 +380 mV（峰值） | [pdf:p7 Fig. 10] |
+| $V_{C2}$ | 100%(0%) | 未单列（窗 249.4–249.6 V） | -6.2 mV | 称几乎为零 | 未单列（轴 -0.02~0.04 V） | [pdf:p7 Fig. 11] |
+| $V_{C2}$ | 75%(25%) | 未单列（窗 328.85–328.95 V） | -8.3 mV | 称几乎为零 | 未单列（轴 -0.2~0.2 V） | [pdf:p7 Fig. 12] |
+| $V_{C2}$ | 50%(50%) | 472.7 V | 10.4 mV | 称几乎为零 | 瞬态 ±250 mV；稳态 ±100 mV（0.021%） | [pdf:p7 Fig. 13] |
 
-## § 4 — 核心 Intuition
+> **原稿微差中性注记**：① 正文称 $u=50\%$ 时 $I_L$ 绝误近 `±15 mA` [pdf:p6 Sec. VI]，而 Fig. 7 下图纵轴 `-0.2~0.2 A` 显示稳态带超 `±0.1 A`（Fig. 6 纵轴 `-0.1~0.1 A` 稳态带超 `±0.05 A`）[pdf:p6 Fig. 6–7]；② $f, I_{dsh}$ 上下界含额外 $N_s$ 因子 [pdf:p4 Sec. III]，与 Eq. (12)–(13) 直接代入略有差异 [pdf:p3 Eq. (12)–(13)]；Tabla I 文本误引“(20)”实为 Eq. (21) [pdf:p4–p5 Tabla I]；节号缺 `V.`；Tabla IV 电感栏印作 `I_L` [pdf:p5 Tabla IV]；③ 正文称仿真 100 ms [pdf:p5 Sec. VI]，但 Figs. 5,6,8,9,11,12 横轴为 50 ms，Figs. 7,13 为 80 ms，仅 Fig. 10 为 100 ms [pdf:p6–p7 Fig. 5–13]。
 
-核心 intuition 是：先改变模型表达，再谈硬件加速。只要把 PV 指数关系变成由一个缩放状态寻址的 LUT，把 boost 两种导通拓扑压进逻辑量 \(u\)，并按依赖关系重排 Euler 更新，最慢状态就能在固定 4 个时钟内完成，而不必每步求解非线性方程（PDF 物理页 4–5，Eq. (20)–(23) 与 Table I）[pdf:E04][pdf:E05]。
+## 3. 视觉与证据地图（逐页回查索引）
 
-## § 5 — 具体方法与完整 Pipeline
-
-以 500 W/m² 辐照度、50 kHz PWM 的实验为例，pipeline 如下：
-
-1. **建立 PV 模型。** 单二极管等效电路包含光生电流 \(I_G\)、二极管电流 \(I_d\)、并联漏电 \(I_{sh}\)、串联电阻 \(R_s\) 与并联电阻 \(R_{sh}\)。温度影响被压成常数 \(K_t\)，辐照度 \(G\) 保留为外部输入（PDF 物理页 2，Eq. (1)–(6) 与 Fig. 1）[pdf:E02]。
-2. **选三状态。** \(x_1=N_sV_D/a\)，\(x_2=I_L\)，\(x_3=V_{C2}\)。输入电容 \(C_1\) 将 PV 板与电感连接，boost 只建模主导动态，不包含晶体管和二极管的动态损耗（PDF 物理页 3，Figs. 2–4 与 Section III）[pdf:E03]。
-3. **统一两种开关拓扑。** 定义 \(u=0\) 表示 Q 导通、D 截止，\(u=1\) 表示 Q 截止、D 导通。\(x_1\) 的动态不直接受开关影响，\(x_2,x_3\) 由 \(u\) 选择对应的电感和输出电容关系（PDF 物理页 3–4，Eq. (11)–(18)）[pdf:E03][pdf:E04]。
-4. **forward Euler 离散。** 以步长 \(T\) 计算 \(x(k+1)\)。随后把 \(Tf(x_1)\) 记为 \(f_T(x_1)\)，预合并常数，并把 \(x_2u\)、\(x_3u\) 用组合逻辑 AND mask 实现（PDF 物理页 4，Eq. (20)–(21)）[pdf:E04]。
-5. **LUT 映射。** \(f_T(x_1)\) 与 \(I_{dsh}(x_1)\) 分别放入一维 \(2^{14}\) 项、32-bit 输出 LUT，每张约 64 KB。用缩放因子 \(a\) 将 \(0\le x_1\le V_{oc}/a\) 映射到 IQ(14,9) 可用地址范围（PDF 物理页 4，Eq. (22)–(23)）[pdf:E04]。
-6. **硬件调度。** MyRIO 1900 FPGA 为 40 MHz；作者按每级加法、乘法或 LUT lookup 占一个时钟分析依赖路径。\(x_1,x_2\) 各需 4 周期，\(x_3\) 需 2 周期，因此最慢延迟为 100 ns（PDF 物理页 5，Table I）[pdf:E05]。
-7. **HIL 对比。** 使用 10 个串联 ReneSola Virtus II 250 W 模块、\(R_o=366\,\Omega\)、\(G=500\text{ W/m}^2\)、25 °C、50 kHz PWM；分别令逻辑量 \(u\) 的 duty 为 100%、75%、50%，与 Simulink 运行 100 ms 的状态波形比较（PDF 物理页 5，Section VI 与 Tables II–IV）[pdf:E05]。
-
-## § 6 — 核心数学推导（无形式化数学则跳过）
-
-PV 端把二极管与并联漏电合成：
-
-\[
-I_{dsh}(x_1)=I_0\left(e^{a x_1/V_t}-1\right)+\frac{a x_1}{R_{sh}},
-\]
-
-再把输入电容动态中的导数项整理成仅依赖 \(x_1\) 的系数 \(f(x_1)\)。三状态连续模型可概括为：
-
-\[
-\dot{x}_1=f(x_1)\left(\frac{I_{Gn}}{G_{nom}}G+K_t-I_{dsh}(x_1)-x_2\right),
-\]
-
-\[
-\dot{x}_2=\frac{1}{L}\left(a x_1-(N_sR_s+R_t)\left[\frac{I_{Gn}}{G_{nom}}G+K_t-I_{dsh}(x_1)\right]-u x_3\right),
-\]
-
-\[
-\dot{x}_3=\frac{1}{C_2}\left(u x_2-\frac{x_3}{R_o}\right).
-\]
-
-这些式子的工程意义是：PV 指数非线性被集中到两个单变量函数，boost 拓扑切换只进入 \(u x_2\) 与 \(u x_3\)，因此 LUT 与组合逻辑可以并行使用（PDF 物理页 3–4，Eq. (11)–(18)）[pdf:E03][pdf:E04]。
-
-离散时采用 \(x(k+1)=x(k)+T\dot{x}(k)\)，随后改写成 Eq. (21) 的流水友好形式（PDF 物理页 4，Eq. (20)–(21)）[pdf:E04]。在理想实数算术中，代数重排不改变模型；在 fixed-point 中，它会改变量化、舍入与 overflow 发生的位置。源 PDF 没有给出每一级位宽、舍入与 saturation 策略，因此复现不能只照抄最终方程，还必须公开数值格式。
-
-## § 7 — 实验设计与结论
-
-**问题一：FPGA fixed-point 结果是否接近软件浮点参考？ → 实验：** MyRIO 与 Simulink 使用同一参数，测试 \(u\) duty 为 100%、75%、50%，比较 \(I_L,V_{C1},V_{C2}\) 的 100 ms 波形。**答案：** 电感电流稳态平均相对误差分别为 -0.011%、0.017%、0.026%；\(V_{C1}\) 分别为 0.013%、0.018%、0.042%；\(V_{C2}\) 的平均稳态误差也接近零。差异主要表现为纹波峰值相位与幅值，作者归因于 FPGA 定点精度（PDF 物理页 6–7，Figs. 5–13 与对应正文）[pdf:E06][pdf:E07]。
-
-**问题二：是否达到 100 ns 实时步进？ → 实验：** 作者按 MyRIO 的运算级数规则分析 Eq. (21) 的依赖路径。**答案：** 最长路径 4 个 40 MHz 时钟，即 100 ns（PDF 物理页 5，Table I）[pdf:E05]。这是一项结构/时钟级 latency analysis，不是附有 post-route timing report 的实测；论文也没有明确给出 pipeline initiation interval，所以“每 100 ns 可接受一个新状态”与“输出 latency 为 100 ns”仍需综合实现确认。
-
-**问题三：LUT 缩放是否在不增加延迟时提高分辨率？ → 实验事实：** Eq. (22)–(23) 把 \(x_1\) 有效范围铺到 \(2^{14}\) 地址，LUT access 仍计一个时钟。**答案：** 地址利用率改进有解析依据，但论文没有缩放前后误差消融，也没有 LUT 深度—资源—误差曲线（PDF 物理页 4，Section V-A）[pdf:E04]。
-
-**问题四：是否比软件仿真快？ → 实验：** 100 ms HIL 实时完成；Simulink 在 AMD A6-7310 2 GHz PC 上需要 10–13 s。**答案：** 对该 PC 与设置，FPGA 明显更快，但不能外推到现代 CPU、优化求解器或其他商业 HIL 平台（PDF 物理页 5，Section VI）[pdf:E05]。
-
-实验边界是：只做开环 duty 测试，温度固定，未加入器件动态损耗；没有实物 PV-boost 电路作为第三方真值，也没有辐照度、负载、电感、开关频率或工作模式扫参（PDF 物理页 1、3、5，Abstract、Section III、Section VI）[pdf:E01][pdf:E03][pdf:E05]。
-
-## § 8 — Take-aways
-
-**5 句话：**
-
-1. 论文把 PV+boost 压缩成一个三状态非线性开关模型（PDF 物理页 3–4，Eq. (11)–(18)）[pdf:E03][pdf:E04]。
-2. 两个指数相关函数只由 \(x_1\) 寻址，因此可以预计算到一维 LUT（PDF 物理页 4，Section V-A）[pdf:E04]。
-3. 状态缩放让有效物理范围铺满 \(2^{14}\) 地址，而不增加一次 LUT 访问的时钟数（PDF 物理页 4，Eq. (22)–(23)）[pdf:E04]。
-4. 重排后的 Euler 更新最长依赖路径为 4 个 40 MHz 时钟，即论文所称的 100 ns（PDF 物理页 5，Table I）[pdf:E05]。
-5. FPGA 波形与 Simulink 参考接近，但资源、成本、实物准确性与 CCM/DCM 模式边界未闭合。
-
-**3 句话：** 核心贡献是硬件映射，不是新的 PV 物理模型。LUT、状态归一化和算术路径重排共同产生低 latency。现有实验验证了与软件参考的一致性，却没有证明真实 PV boost 全工作区间内的有效性。
-
-**1 句话：** 这是一个映射思路清楚、分析延迟很低，但工作模式与硬件资源证据仍不完整的 FPGA-HIL 内核。
-
-## § 9 — 最脆弱的假设
-
-最脆弱的假设是：实验所需范围始终可以只用“Q 导通/D 截止”和“Q 截止/D 导通”两个拓扑描述，即电感电流保持 CCM（continuous conduction mode）。Eq. (14)–(18) 只用一个逻辑量 \(u\) 选择两种状态方程；模型没有表示 Q 截止后电感电流降到零、二极管也截止的第三个 DCM 模式（PDF 物理页 3–4，Figs. 3–4 与 Eq. (14)–(18)）[pdf:E03][pdf:E04]。
-
-在低辐照、轻载、小电感或某些 duty 下，\(I_L\) 可能在一个周期内到零。把负值 saturate 到零只能防止非物理负电流，不能恢复零电流区间的正确拓扑、持续时间与状态转移。论文只测试 \(L=16\text{ mH}\)、\(R_o=366\,\Omega\)、\(G=500\text{ W/m}^2\) 和三个开环 duty，没有扫描零电流边界（PDF 物理页 5，Tables III–IV 与 Section VI）[pdf:E05]。若 CCM 假设失效，失效的是核心电路模型，而不只是 fixed-point 误差。
-
-## § 10 — 最小复现实验
-
-一周内最小复现应验证“100 ns 硬件 deadline 与数值一致性是否同时成立”：
-
-1. **数据与参数。** 采用 Tables II–IV：\(R_{sh}=200.32\,\Omega\)、\(R_s=0.3832\,\Omega\)、\(V_t=1.42\text{ V}\)、\(I_0=30.295\text{ pA}\)、\(N_s=60\)、\(I_{Gn}=9.06\text{ A}\)、\(R_t=0.22\,\Omega\)、\(C_1=82\,\mu\text{F}\)、\(C_2=150\,\mu\text{F}\)、\(L=16\text{ mH}\)、\(R_o=366\,\Omega\)、\(G=500\text{ W/m}^2\)、50 kHz PWM（PDF 物理页 5）[pdf:E05]。
-2. **实现。** 先实现 double-precision Eq. (20) golden model，再实现 Eq. (21) fixed-point 版本和两个 \(2^{14}\) LUT；逐级记录位宽、rounding 与 saturation。
-3. **测量。** 报告三个 duty 下三状态的平均、ripple 幅值与相位误差；读取 post-route fmax、critical path、BRAM/DSP/LUT/FF 利用率，并区分 latency 与 initiation interval。
-4. **支持 claim。** 40 MHz 时序收敛，连续状态更新的真实间隔不超过 100 ns，三个状态平均相对误差保持在论文约 0.05% 范围内且无 overflow。
-5. **反驳 claim。** 必须增加周期或降低时钟才能收敛；fixed-point/LUT 误差明显放大；或 100 ns 只是输出 latency，不能按该间隔推进闭环状态。
-
-## § 11 — 最强反例设计
-
-最强反例是在 CCM/DCM 边界附近测试。降低辐照度和负载电流，或减小电感，使 \(I_L\) 在 Q 关断阶段降到零；同时以包含二极管自然关断的高精度开关模型和真实 boost 原型作为参考。逐步扫过零电流边界，比较二极管导通时间、下一周期初始电流、输出电压、纹波相位及控制器观测到的 plant dynamics。
-
-若论文模型在进入 DCM 后仍保持较小平均误差，却持续错误预测导通区间，说明当前 Simulink 对比中的“平均值吻合”掩盖了拓扑错误。若闭环控制器据此得到错误的稳定裕度或 MPPT 瞬态判断，就会直接挑战该内核作为通用 PV-boost HIL plant 的有效性（PDF 物理页 3–4 的两拓扑模型是该反例的直接攻击对象）[pdf:E03][pdf:E04]。
-
-## § 12 — Follow-up Research Idea
-
-**候选想法：面向工作模式有效性与 deadline 证明的自适应 FPGA-HIL 内核。**
-
-（a）未满足需求是：真实 PV 控制器会经历启动、遮阴、轻载、限流和故障，固定 CCM 内核无法保证这些阶段的 HIL 结果可信。（b）电力电子实时仿真的高价值证据应同时包括跨工作区间的实机对照、确定性最坏执行时间、资源代价与误差界。（c）可借鉴 hybrid automaton 的 event detection、多速率实时仿真和 fixed-point interval error analysis：由零电流、二极管电压等事件触发拓扑切换，平滑区使用快速内核，事件邻域切换到局部高保真更新。（d）第一个证伪实验就是上一节 CCM→DCM 扫描；若模式感知内核不能在固定 deadline 内降低真实硬件的换流误差，想法即失败。（e）它与本文的实质区别是评价目标从“一个预设模型的最短算术路径”变为“模型何时有效、何时切换、误差与最坏时间是否可界定”。
-
-在没有系统检索最新 mode-aware FPGA real-time simulation 文献前，这只能称为候选研究方向，不声称具有 novelty。
+| 源 PDF 页 | 资产与版面 | 展示内容摘要 | 建议直看场景 |
+| --- | --- | --- | --- |
+| [pdf:p1 首页] | 题名、英文摘要、第 I 节 | 刊头、基金与作者脚注、代码/视频链接、LabVIEW FPGA 优势与文献综述 [1]–[11] | 核对官方题录、代码链接与定位 |
+| [pdf:p2 Fig. 1–2] | 第 I 节续、II–III 节；Eq. (1)–(6) | 文献综述 [11]–[15]；PV 单二极管等效电路（Fig. 1）与 PV+Boost 拓扑（Fig. 2） | 回查 PV 建模假设与一次接线 |
+| [pdf:p3 Fig. 3–4] | 第 III 节续；Eq. (7)–(19) | 开关两模态子电路（Fig. 3–4）；$x_1$ 变换、忽略 $\dot{G}$ 推导与耦合状态方程 (18)–(19) | 复现状态空间推导与核对 $u$ 极性 |
+| [pdf:p4 Eq. (20)–(23)] | 第 III 节末、IV 节（IV-A、IV-B 头） | 函数上下界；前向欧拉 (20) 与重排式 (21)、AND 掩码、64 KB LUT、`IQ(14,9)` 与 $a$ (22)–(23) | 复现离散重构、LUT 缩放与上界微差 |
+| [pdf:p5 Tabla I–IV] | 第 IV-B 节续、VI 节 | 4 周期/100 ns 延迟表（Tabla I）；工况与耗时；PV（Tabla II–III）与 Boost（Tabla IV）参数 | 核查时钟排程、工况与全套参数 |
+| [pdf:p6 Fig. 5–9] | 第 VI 节续 | $I_L$（Fig. 5–7）与 $V_{C1}$（Fig. 8–9）双仿真对比、放大窗及误差曲线 | 核验 $I_L$ 纹波错位与 `±15 mA` 微差 |
+| [pdf:p7 Fig. 10–13] | 第 VI 节末、VII 节、文献 [1]–[5] | $V_{C1}$（Fig. 10）与 $V_{C2}$（Fig. 11–13）波形与误差；结论（流水线与 4 机并行展望） | 核验 $V_{C1}$ 直流偏置与 $V_{C2}$ 误差 |
+| [pdf:p8 Refs/Bio] | 参考文献 [5]–[16]、前 3 位作者简介 | 完整引文 [5]–[16] 与前 3 位作者英文履历及照片 | 追溯引文 [14]–[16] 与作者背景 |
+| [pdf:p9 Bio] | 第 4 位作者简介 | Fany Rodríguez García 英文履历与照片（半页排版） | 核对第 4 位作者履历 |
