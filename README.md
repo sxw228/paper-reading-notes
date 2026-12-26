@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（644）
+## 全部精读卡（645）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -541,6 +541,7 @@
 | 2018 | `FEX2JNU8` | [A Novel Platform for Powertrain Modeling of Electric Cars With Experimental Validation Using Real-Time Hardware in the Loop (HIL): A Case Study of GM Second Generation Chevrolet Volt](papers/FEX2JNU8-abdelrahman-novel-platform-powertrain2018.md) | 10.1109/tpel.2018.2793818 |
 | 2018 | `7C4FWNPX` | [A Parallel Solver to the Three-Level VSC Modeling for HIL Application](papers/7C4FWNPX-liu-2018-parallel-solver-three-level.md) | 10.1109/itec.2018.8450108 |
 | 2018 | `5LPF9783` | [A System-Level FPGA-Based Hardware-in-the-Loop Test of High-Speed Train](papers/5LPF9783-liu-system-level-fpgabased-hardwareinthe-loop2018.md) | 10.1109/TTE.2018.2866696 |
+| 2018 | `A8NTYDIB` | [An Evaluation of a High-Level Synthesis Approach to the FPGA-Based Submicrosecond Real-Time Simulation of Power Converters](papers/A8NTYDIB-montano-2018-evaluation-high-level-synthesis.md) | 10.1109/tie.2017.2716880 |
 | 2018 | `CG5WUJQN` | [An improved control method for unified power quality conditioner with unbalanced load](papers/CG5WUJQN-patel-improved-control-method2018.md) | 10.1016/j.ijepes.2018.02.035 |
 | 2018 | `9PFHAKN7` | [Design and Implementation of Real-Time Mpsoc-FPGA-Based Electromagnetic Transient Emulator of CIGRÉ DC Grid for HIL Application](papers/9PFHAKN7-shen-2018.md) | 10.1109/JPETS.2018.2866589 |
 | 2018 | `75JVEBMG` | [Detailed Device-Level Electrothermal Modeling of the Proactive Hybrid HVDC Breaker for Real-Time Hardware-in-the-Loop Simulation of DC Grids](papers/75JVEBMG-lin-detailed-device-level-electrothermal2018a.md) | 10.1109/TPEL.2017.2685423 |
