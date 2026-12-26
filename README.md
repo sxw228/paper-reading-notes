@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（692）
+## 全部精读卡（693）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -608,6 +608,7 @@
 | 2016 | `WANJHN6H` | [Detailed Magnetic Equivalent Circuit Based Real-Time Nonlinear Power Transformer Model on FPGA for Electromagnetic Transient Studies](papers/WANJHN6H-liu-detailed-magnetic-equivalent2016a.md) | 10.1109/tie.2015.2477487 |
 | 2016 | `QST9H2TW` | [Evaluation of SoC-based Embedded Real-Time Simulators for Electromechanical Systems](papers/QST9H2TW-tormo-2016-evaluation-soc-embedded-real.md) | 10.1109/iecon.2016.7793185 |
 | 2016 | `AMGZLF8V` | [FPGA based Sinusoidal Pulse Width Modulated Frequency Converter](papers/AMGZLF8V-agarwal-2016-fpga-sinusoidal-pulse-width.md) | 10.1109/icpeices.2016.7853078 |
+| 2016 | `KTZHVUVK` | [MATE Multirate Modelling of Power Electronic Converters with Mixed Integration Rules](papers/KTZHVUVK-galvan-2016-mate-multirate-modelling-power.md) | 10.1109/pscc.2016.7540945 |
 | 2016 | `UNKVFU4P` | [Model-Based Fault Current Estimation for Low Fault-Energy 380VDC Distribution Systems](papers/UNKVFU4P-2016-model-based-fault-current-estimation-for-low-fault-energy-380vdc-distribution-systems.md) | 10.1109/intlec.2016.7749126 |
 | 2016 | `B7JA245N` | [Multirate generalized additive Runge Kutta methods](papers/B7JA245N-gunther-2016-multirate-gark.md) | 10.1007/s00211-015-0756-z |
 | 2016 | `TWTFXPGE` | [Real-Time Simulation-Based Multisolver Decoupling Technique for Complex Power-Electronics Circuits](papers/TWTFXPGE-gregoire-2016-multisolver-decoupling.md) | 10.1109/TPWRD.2016.2565512 |
