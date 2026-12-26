@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（693）
+## 全部精读卡（694）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -261,6 +261,7 @@
 | 2025 | `SUQHQV9B` | [面向实时电力系统仿真的可扩展中央处理器-现场可编程门阵列异构集群](papers/SUQHQV9B-2025-scalable-cpu-fpga-heterogeneous-cluster.md) | 10.11999/JEIT250355 |
 | 2024 | `BN4C9XBE` | [A Controller HIL Testing Approach of High Switching Frequency Power Converter via Slower-Than-Real-Time Simulation](papers/BN4C9XBE-bai-2024-controller-hil-testing-approach-high-switching-frequency-power.md) | 10.1109/tie.2023.3321992 |
 | 2024 | `QBIDR8AW` | [A Data-Driven Modeling Method of Virtual Synchronous Generator Based on LSTM Neural Network](papers/QBIDR8AW-tian-2023-data-driven-modeling-method-virtual-synchronous-generator-lstm.md) | 10.1109/tii.2023.3333673 |
+| 2024 | `YFX5FD53` | [A Distributed Simulation of Electrical Machines on FPGAs Using Low Latency Communication Protocol](papers/YFX5FD53-distributed-electrical-machines-fpga-low-latency.md) | 10.1109/ESARS-ITEC60450.2024.10819883 |
 | 2024 | `XPWVTPC2` | [A Model Review for Controller-Hardware-in-the-Loop Simulation in EV Powertrain Application](papers/XPWVTPC2-gong-2024-model-review-controller-hardware-loop-simulation-ev-powertrain.md) | 10.1109/TTE.2023.3290999 |
 | 2024 | `85WBSMAJ` | [A Modified Algorithm for the L/C-based Switch Model of Power Converters in Real-Time Simulation Based on FPGA](papers/85WBSMAJ-wang-2024-modified-algorithm-l-c-switch-model-power-converters.md) | 10.1109/TIA.2024.3407031 |
 | 2024 | `QE8CSJG9` | [A Multiport Power Electronic Transformer With MVDC Integration Interface for Multiple DC Units](papers/QE8CSJG9-zhu-2023-multiport-power-electronic-transformer-mvdc-integration-interface-multiple.md) | 10.1109/tie.2023.3331147 |
