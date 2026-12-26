@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（561）
+## 全部精读卡（562）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -128,6 +128,7 @@
 | 2025 | `C4GXR78J` | [An Accurate SiC MOSFET Transient Modeling Method for the FPGA-Based Real-Time Simulation of Power Electronic Converters](papers/C4GXR78J-2025-sic-mosfet-transient-fpga-modeling.md) | 10.1109/OJPEL.2025.3538881 |
 | 2025 | `69CY3T2T` | [An Equivalent Switching Model for FPGA-Based Real-Time Simulation of SiC MOSFET Transient Behaviors in Power Electronic Converters](papers/69CY3T2T-wang-2025-equivalent-switching-model-fpga-real-time.md) | 10.1109/TPEL.2025.3573128 |
 | 2025 | `HGT3A92C` | [An Extendable High-Voltage Gain Soft-Switching Bidirectional DC–DC Converter With Coupled Inductor](papers/HGT3A92C-yuan-2025-extendable-high-voltage-gain-soft-switching.md) | — |
+| 2025 | `L4X5PMZV` | [An FPGA-accelerated multi-level AI-integrated simulation framework for multi-time domain power systems with high penetration of power converters](papers/L4X5PMZV-liu-2025-fpga-accelerated-multi-level.md) | 10.1016/j.egyai.2025.100574 |
 | 2025 | `CNK47NVX` | [An LLM-Powered Multi-Agent Framework for Automated Controller Tuning and Calibration](papers/CNK47NVX-llm-controller-tuning.md) | 10.1109/peas66638.2025.11403728 |
 | 2025 | `GYR82VTM` | [An Overview of Digital Twin Technology for Power Electronics: State-of-the-Art and Future Trends](papers/GYR82VTM-wu-2025-overview-digital-twin-technology-power-electronics.md) | 10.1109/TPEL.2025.3570638 |
 | 2025 | `CAGZTXZP` | [AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs](papers/CAGZTXZP-lai-2026-analogcoder-pro.md) | 10.1109/TCAD.2026.3673493 |
