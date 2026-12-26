@@ -206,7 +206,7 @@
 | 2025 | `DQQ2BHC4` | [Reconfigurable LLC Resonant Converter for Wide Voltage Range and Reduced Voltage Stress in DC-Connected EV Charging Stations](papers/DQQ2BHC4-zuo-2025-reconfigurable-llc.md) | — |
 | 2025 | `GR9HCSJ6` | [RepairLLaMA: Efficient Representations and Fine-Tuned Adapters for Program Repair](papers/GR9HCSJ6-silva-2025-repairllama.md) | 10.1109/TSE.2025.3581062 |
 | 2025 | `UP2RVZ23` | [Research on Acceleration Methods for Electromagnetic Transient Simulation of Large-scale Photovoltaic Power Plants](papers/UP2RVZ23-large-scale-pv-emt-acceleration.md) | 10.1109/ACFPE67232.2025.11451161 |
-| 2025 | `S3ZJ4442` | [Resilient Control of Networked Microgrids Using Vertical Federated Reinforcement Learning: Designs and Real-Time Test-Bed Validations](papers/S3ZJ4442-mukherjee-2025-resilient-control-networked-microgrids-vertical-federated.md) | — |
+| 2025 | `S3ZJ4442` | [Resilient Control of Networked Microgrids Using Vertical Federated Reinforcement Learning: Designs and Real-Time Test-Bed Validations](papers/S3ZJ4442-mukherjee-2025-resilient-control-networked-microgrids-vertical-federated.md) | 10.1109/tsg.2024.3466768 |
 | 2025 | `SUV9VFSH` | [Resource and Phase Awareness for Dynamically Scheduled High-Level Synthesis](papers/SUV9VFSH-resource-phase-aware-hls.md) | 10.1145/3728179.3728194 |
 | 2025 | `HKEFMNJS` | [Review and Outlook on Power Converters Exploiting Artificial Neural Networks: Recent Advances and Perspectives](papers/HKEFMNJS-boscaino-2025-review-outlook-power-converters.md) | 10.1109/access.2025.3635893 |
 | 2025 | `5HJ735FV` | [Robust Data-Light Parameter Estimation for DAB Converters with Physics-Informed Neural Network](papers/5HJ735FV-xie-2025-robust-data-light-parameter.md) | 10.1109/ecce58356.2025.11260291 |
