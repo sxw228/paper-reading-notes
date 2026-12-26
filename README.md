@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（629）
+## 全部精读卡（630）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -259,6 +259,7 @@
 | 2024 | `H9HXDQGA` | [A New Time-Based Converter Model Applied to Converter Automated Design](papers/H9HXDQGA-ouzouigh-2024-time-converter-model-applied.md) | 10.1109/dmc62632.2024.10812144 |
 | 2024 | `33S4JS23` | [A Physics-informed Neural Network Method for LC Parameter Estimation in Three-Phase Inverter](papers/33S4JS23-kong-2024-physics-informed-neural-network.md) | 10.1109/ipemc-ecceasia60879.2024.10567996 |
 | 2024 | `9ELPM74G` | [A Semi-Implicit Parallel Leapfrog Solver With Half-Step Sampling Technique for FPGA-Based Real-Time HIL Simulation of Power Converters](papers/9ELPM74G-zheng-2024-semi-implicit-parallel-leapfrog-solver-half-step-sampling.md) | 10.1109/TIE.2023.3265042 |
+| 2024 | `ILNGV7BK` | [A status pre-matching method for the real-time simulation of power electronic converters](papers/ILNGV7BK-sun-2024-status-pre-matching-real.md) | 10.1016/j.ijepes.2023.109671 |
 | 2024 | `6QX5VA5Z` | [Accuracy Quantification of Multi-Rate Electromagnetic Transients Simulation](papers/6QX5VA5Z-2024-accuracy-quantification-of-multi-rate-electromagnetic-transients-simulation.md) | 10.1109/TPWRD.2023.3348467 |
 | 2024 | `RMHNNZAK` | [Adaptive Neuron Adjustment for Transient Accuracy Enhancement in FPGA-Based Power Electronics Simulation](papers/RMHNNZAK-adaptive-neuron-fpga-simulation.md) | 10.23919/ICEMS60997.2024.10921361 |
 | 2024 | `IGA4MHRU` | [Adaptive Synchronization Interface With Key-Frame Prediction Method for Accelerating Power Electronics Co-Simulation](papers/IGA4MHRU-2024-adaptive-sync-keyframe-prediction.md) | 10.1109/jestpe.2024.3425630 |
