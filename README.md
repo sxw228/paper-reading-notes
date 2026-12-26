@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（554）
+## 全部精读卡（555）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -95,6 +95,7 @@
 | 2026 | `EGRMFTSA` | [Recursive Self-Improvement LLM Agents for Inverter Dynamic Model Identification](papers/EGRMFTSA-feng-2026-rsi-llm-inverter.md) | 10.48550/arxiv.2609.14260 |
 | 2026 | `RUA77GAI` | [Sequential Operating Simulation of Solid State Transformer-Driven Next-Generation 800 VDC Data Center](papers/RUA77GAI-2026-sequential-operating-simulation-of-solid-state-transformer-driven-next-generation-800-vdc-data.md) | 10.48550/arxiv.2601.16502 |
 | 2026 | `PZMEFVMK` | [Short-Circuit Analysis of Solid-State Transformer-Based DC Distribution in Data Center](papers/PZMEFVMK-2026-short-circuit-analysis-of-solid-state-transformer-based-dc-distribution-in-data-center.md) | 10.1109/APEC51134.2026.11516866 |
+| 2026 | `5QP6CB8E` | [Simulation of a closed-loop dc-dc converter using a physics-informed neural network-based model](papers/5QP6CB8E-coulombe-2026-simulation-closed-loop-dc.md) | 10.1016/j.epsr.2025.112408 |
 | 2026 | `T3WUGDD2` | [SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation](papers/T3WUGDD2-zhang-2026-simuverity-simulink-benchmark.md) | 10.48550/arXiv.2610.02304 |
 | 2026 | `95HWVNZV` | [SNAC-Pack 2.0: Scaled-Out Surrogate Neural Architecture Codesign](papers/95HWVNZV-weitz-2026-snac-pack2-codesign.md) | 10.48550/arxiv.2605.16138 |
 | 2026 | `MIMWVZ63` | [Stability-improved network partition based on a small-step synthesis model for electromagnetic transient simulation](papers/MIMWVZ63-zhao-2026-stability-improved-network-partition.md) | 10.1016/j.ijepes.2026.111709 |
