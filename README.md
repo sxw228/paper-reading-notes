@@ -371,7 +371,7 @@
 | 2023 | `CHDX75V7` | [Streaming Task Graph Scheduling for Dataflow Architectures](papers/CHDX75V7-streaming-task-graph-scheduling.md) | 10.1145/3588195.3592999 |
 | 2023 | `ZF6SEKTE` | [Supervisory Control System for a Grid-Connected MVDC Microgrid Based on Z-Source Converters With PV, Battery Storage, Green Hydrogen System and Charging Station of Electric Vehicles](papers/ZF6SEKTE-garcia-trivino-2023-supervisory-control-system-for-a-grid-connected-mvdc-microgrid.md) | — |
 | 2023 | `ITT9T857` | [System Identification–Based Adaptive Real-Time Simulators for Power Electronic Converters—Application to Three-Phase and NPC Inverters](papers/ITT9T857-system-identification-adaptive-erts.md) | 10.3390/electronics12051094 |
-| 2023 | `MD6QA74X` | [Time-Domain Generalization of Kron Reduction](papers/MD6QA74X-singh-2023-time-domain-kron-reduction.md) | 10.1109/LCSYS.2022.3185939 |
+| 2023 | `MD6QA74X` | [Time-Domain Generalization of Kron Reduction](papers/MD6QA74X-singh-2023-time-domain-kron-reduction.md) | 10.1109/lcsys.2022.3185939 |
 | 2023 | `BJA95GRI` | [Unified Buffer: Compiling Image Processing and Machine Learning Applications to Push-Memory Accelerators](papers/BJA95GRI-unified-buffer-push-memory-accelerators.md) | 10.1145/3572908 |
 | 2023 | `PZAPQ5B3` | [Unified Real-Time Simulation Method for DC/DC Conversion Systems Consisting of Cascaded Dual-Port Submodules](papers/PZAPQ5B3-li-unified-real-time-simulation2023a.md) | 10.1109/tie.2022.3227269 |
 | 2023 | `5EF8STIQ` | [Universal Equivalent Model for Real-Time CPU/FPGA Co-Simulation of Hybrid Cascaded Multilevel Converters](papers/5EF8STIQ-bieber-2023.md) | 10.1109/ACCESS.2023.3235272 |
