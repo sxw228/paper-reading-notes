@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（569）
+## 全部精读卡（570）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -246,6 +246,7 @@
 | 2024 | `T6QUXW9V` | [Deep Learning-Based Equivalent Modelling of Hybrid RES Plant for Efficient, Repetitive Power System Transient Stability Studies](papers/T6QUXW9V-radovanovic-2023-deep-learning-equivalent-modelling-hybrid-res-plant-efficient.md) | 10.1109/tpwrs.2023.3281498 |
 | 2024 | `TU5BENUB` | [Detailed Multi-Domain Modeling and Faster-Than-Real-Time Hardware Emulation of Small Modular Reactor for EMT Studies](papers/TU5BENUB-chen-2024-detailed-multi-domain-modeling-faster-than-real-time.md) | 10.1109/TEC.2024.3375256 |
 | 2024 | `BCAW29EC` | [Detailed Nonlinear Modeling and High-Fidelity Parallel Simulation of MMC With Embedded Energy Storage for Wind Farm Grid Integration](papers/BCAW29EC-shang-2024-gpu-mmc-ees-wind-farm.md) | 10.1109/oajpe.2024.3392246 |
+| 2024 | `7PJRTE2M` | [Digital Twins for Modern Power Electronics: An investigation into the enabling technologies and applications](papers/7PJRTE2M-bai-2024-digital-twins-modern-power.md) | 10.1109/mele.2024.3423111 |
 | 2024 | `JHNTKSKD` | [DISC: Exploiting Data Parallelism of Non-Stencil Computations on CGRAs via Dynamic Iteration Scheduling](papers/JHNTKSKD-disc-dynamic-iteration-scheduling.md) | 10.1145/3676536.3676734 |
 | 2024 | `9E2J63DH` | [FireAxe：面向大规模 RTL 设计的分区式 FPGA 加速仿真](papers/9E2J63DH-whangbo-2024-fireaxe-partitioned-fpga.md) | 10.1109/ISCA59077.2024.00044 |
 | 2024 | `6SS8DG4H` | [FOSS: A Self-Learned Doctor for Query Optimizer](papers/6SS8DG4H-foss-query-optimizer.md) | 10.1109/ICDE60146.2024.00330 |
