@@ -31,7 +31,7 @@
 | 2026 | `A27NNMEH` | [A comprehensive survey on generative AI for power systems: Methods, applications, and emerging trends](papers/A27NNMEH-chen-2026-genai-power-systems-survey.md) | 10.26599/cai.2026.9390018 |
 | 2026 | `4JETCWNK` | [A Digital Twin Framework With Deep Feature Extraction and Gaussian Process for Multi-Objective Optimization in Semiconductor Manufacturing](papers/4JETCWNK-lin-2026-digital-twin-semiconductor.md) | 10.1109/TASE.2025.3650620 |
 | 2026 | `WGUS4P5R` | [A General FPGA-Based Accelerated Solver for Electromagnetic Transient Simulations](papers/WGUS4P5R-liang-2026-general-fpga-solver.md) | 10.3390/electronics15030606 |
-| 2026 | `6EN6SEVB` | [A Generalized Fixed-Admittance ADC Model for Two-Level Converters in EMT Simulation](papers/6EN6SEVB-cao-2026-generalized-fixed-admittance-adc.md) | — |
+| 2026 | `6EN6SEVB` | [A Generalized Fixed-Admittance ADC Model for Two-Level Converters in EMT Simulation](papers/6EN6SEVB-cao-2026-generalized-fixed-admittance-adc.md) | 10.1109/tpel.2025.3634392 |
 | 2026 | `EWAR4WII` | [A Generalized High-Order Nodal Formulation for Accelerated Electromagnetic Transient Simulation](papers/EWAR4WII-huang-2026-generalized-high-order-nodal.md) | 10.1109/oajpe.2026.3652419 |
 | 2026 | `NNSBT8RA` | [A High-Speed and High-Precision Real-Time Simulation Method for Power Electronic Converters With Low FPGA Resource Consumption](papers/NNSBT8RA-sun-2026-high-speed-high-precision-real-time-simulation-power-electronic-converters.md) | 10.1109/TPEL.2026.3705740 |
 | 2026 | `HMZB9NFG` | [A High-Stability Real-Time Simulation Model for DC–AC Power Electronic Converters and Digital Twin Applications](papers/HMZB9NFG-high-stability-real-time-simulation-model.md) | 10.1109/tie.2025.3634404 |
