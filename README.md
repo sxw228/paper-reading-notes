@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（618）
+## 全部精读卡（617）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -169,7 +169,6 @@
 | 2025 | `2QU5U53K` | [Fast Transient Simulation of System-Level Power Delivery Networks via Parallel Waveform Relaxation](papers/2QU5U53K-moglia-2025-fast-transient-simulation-system-level-power.md) | 10.1109/tcpmt.2024.3410146 |
 | 2025 | `6JIN636Z` | [Fault Current Limiting Control of Solid-State Circuit Breakers for Protection Coordination in DC Distribution](papers/6JIN636Z-2025-fault-current-limiting-control-of-solid-state-circuit-breakers-for-protection-coordination-in-d.md) | 10.1109/ECCE58356.2025.11260405 |
 | 2025 | `RN4D47F6` | [Few-Shot Data-Driven Modeling of Unified Grid Tied VSCs for Multioperation Impedance Identification Based on PINN](papers/RN4D47F6-few-shot-unified-vsc-impedance-pinn.md) | 10.1109/tie.2024.3508059 |
-| 2025 | `TNWTPJ4C` | [Fine-grained hardware resource optimization and design for FPGA-based real-time simulation of large-scale renewable energy generations](papers/TNWTPJ4C-li-2025-fine-grained-hardware-resource-optimization-fpga.md) | 10.1016/j.ijepes.2025.110754 |
 | 2025 | `TVEYNHN9` | [Fine-grained hardware resource optimization and design for FPGA-based real-time simulation of large-scale renewable energy generations](papers/TVEYNHN9-li-2025-fine-grained-hardware-resource-optimization.md) | 10.1016/j.ijepes.2025.110754 |
 | 2025 | `3HJ3S9GJ` | [Flexible, Scalable FPGA-based Real-Time Simulation Model for Solid-State Transformer Studies](papers/3HJ3S9GJ-2025-flexible-scalable-fpga-based-real-time-simulation-model-for-solid-state-transformer-studies.md) | 10.1109/ECCE58356.2025.11260145 |
 | 2025 | `UXCRX7BC` | [FPGA Accelerated Large-Scale State-Space Equations for Multi-Converter Systems](papers/UXCRX7BC-fpga-accelerated-large-scale-state-space-equations.md) | 10.3390/electronics14193966 |
