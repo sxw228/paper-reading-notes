@@ -532,7 +532,7 @@
 | 2017 | `VDDG32T6` | [A Novel Approach for Handling Discontinuities in Non-iterative Co-simulation](papers/VDDG32T6-dejaco-2017-discontinuities-noniterative-cosimulation.md) | 10.5220/0006440402880295 |
 | 2017 | `VJM8SKS5` | [Behavioral Device-Level Modeling of Modular Multilevel Converters in Real Time for Variable-Speed Drive Applications](papers/VJM8SKS5-lin-behavioral-device-level-modeling2017.md) | 10.1109/JESTPE.2017.2673818 |
 | 2017 | `27W8T9ID` | [CPU/FPGA-Based Real-Time Simulation of a Two-Terminal MMC-HVDC System](papers/27W8T9ID-ould-bachir-2015-cpu-fpga-mmc-hvdc.md) | 10.1109/TPWRD.2015.2508381 |
-| 2017 | `LEPB3LJE` | [Dynamic Variable Time-Stepping Schemes for Real-Time FPGA-Based Nonlinear Electromagnetic Transient Emulation](papers/LEPB3LJE-shen-dynamic-variable-time-stepping2017.md) | 10.1109/TIE.2017.2652403 |
+| 2017 | `LEPB3LJE` | [Dynamic Variable Time-Stepping Schemes for Real-Time FPGA-Based Nonlinear Electromagnetic Transient Emulation](papers/LEPB3LJE-shen-dynamic-variable-time-stepping2017.md) | 10.1109/tie.2017.2652403 |
 | 2017 | `5XXPCXPG` | [Impedance Decoupling in DC Distributed Systems to Maintain Stability and Dynamic Performance](papers/5XXPCXPG-aldhaheri-2017-impedance-decoupling-dc-distributed.md) | 10.3390/en10040470 |
 | 2017 | `VUCVVSC7` | [Linear time complexity sorting algorithms for electromagnetic transient simulation of MMC-HVdc system](papers/VUCVVSC7-xu-2017-linear-sorting-mmc-hvdc.md) | 10.1049/iet-gtd.2017.0397 |
 | 2017 | `IUNFWK5C` | [Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations](papers/IUNFWK5C-raissi-2018-physics-informed-neural-networks.md) | 10.1016/j.jcp.2018.10.045 |
