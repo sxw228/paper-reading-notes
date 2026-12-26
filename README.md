@@ -603,7 +603,7 @@
 | 2006 | `WMSCF7WU` | [A Voltage-Behind-Reactance Synchronous Machine Model for the EMTP-Type Solution](papers/WMSCF7WU-wang-voltage-behind-reactance-synchronous-machine2006.md) | 10.1109/tpwrs.2006.883670 |
 | 2006 | `6J7M57IZ` | [Platform-Based Resource Binding Using a Distributed Register-File Microarchitecture](papers/6J7M57IZ-cong-2006-distributed-register-file-binding.md) | — |
 | 2005 | `KBDGFVZS` | [Real-Time Simulation of Voltage Source Converters Based on Time Average Method](papers/KBDGFVZS-lian-real-time-simulation-voltage2005.md) | 10.1109/tpwrs.2004.831254 |
-| 2004 | `TN5WKIIU` | [Flexible Numerical Integration for Efficient Representation of Switching in Real Time Electromagnetic Transients Simulation](papers/TN5WKIIU-strunz-flexible-numerical-integration2004.md) | 10.1109/TPWRD.2004.824387 |
+| 2004 | `TN5WKIIU` | [Flexible Numerical Integration for Efficient Representation of Switching in Real Time Electromagnetic Transients Simulation](papers/TN5WKIIU-strunz-flexible-numerical-integration2004.md) | 10.1109/tpwrd.2004.824387 |
 | 2004 | `MZ722MSS` | [Node-splitting Approach Used for Network Partition and Parallel Processing in Electromagnetic Transient Simulation](papers/MZ722MSS-yu-2005-node-splitting-used-network.md) | 10.1109/icpst.2004.1460032 |
 | 2003 | `77RFV9T6` | [Real Time Network Simulation With PC-Cluster](papers/77RFV9T6-hollman-real-time-network2003.md) | 10.1109/TPWRS.2002.804917 |
 | 2001 | `SNNPM3J4` | [Latency Insertion Method (LIM) for the Fast Transient Simulation of Large Networks](papers/SNNPM3J4-schuttaine-2001-latency-insertion-lim-fast.md) | 10.1109/81.903190 |
