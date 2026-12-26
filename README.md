@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（689）
+## 全部精读卡（690）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -304,6 +304,7 @@
 | 2024 | `58HTEDAV` | [LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits](papers/58HTEDAV-chang-2024-lamagic-topology-generation.md) | 10.48550/arxiv.2407.18269 |
 | 2024 | `8SJQSIC8` | [Low Cost and Optimized FPGA-HIL Real Time Simulation of a Boost Converter Powered by a Photovoltaic Panel](papers/8SJQSIC8-low-cost-optimized-fpga-hil-pv-boost.md) | 10.1109/tla.2024.10738270 |
 | 2024 | `7G3RKDGD` | [Modeling Method for the Real-Time Simulation of Bridge-Based High-Switching-Frequency Power Electronic Converters](papers/7G3RKDGD-sun-2024-modeling-method-real-time-simulation-bridge-high-switching.md) | 10.1109/tpel.2024.3402428 |
+| 2024 | `WV4C7ULJ` | [Modular model reduction of interconnected systems: A robust performance analysis perspective](papers/WV4C7ULJ-janssen-2024-modular-model-reduction-interconnected.md) | 10.1016/j.automatica.2023.111423 |
 | 2024 | `RTSQC3D8` | [MPSoC-Based Dynamic Adjustable Time-Stepping Scheme With Switch Event Oversampling Technique for Real-Time HIL Simulation of Power Converters](papers/RTSQC3D8-zheng-2024-mpsoc-dynamic-adjustable-time-stepping-scheme-switch-event.md) | 10.1109/TTE.2023.3310509 |
 | 2024 | `SDDPKDTK` | [Neural ODE Model of Power Electronic Converters With Accelerated Computation and High Fidelity](papers/SDDPKDTK-ge-2024-neural-ode-model-power-electronic-converters-accelerated-computation.md) | 10.1109/TCSI.2024.3460803 |
 | 2024 | `IIZI5QDP` | [On Model Order Reduction and Exponential Integrator for Transient Circuit Simulation](papers/IIZI5QDP-wang-2023-model-order-reduction-exponential-integrator-transient-circuit-simulation.md) | 10.1109/tcad.2023.3309734 |
