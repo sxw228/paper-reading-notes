@@ -147,6 +147,7 @@
 | 2025 | `JZPQJSQK` | [CodeV: Empowering LLMs with HDL Generation through Multi-Level Summarization](papers/JZPQJSQK-zhao-2025-codev.md) | 10.1109/TCAD.2025.3604320 |
 | 2025 | `ZT4PN5ZQ` | [Compensation Method, Diakoptics, and MATE](papers/ZT4PN5ZQ-mahseredjian-2025-compensation-method-diakoptics-mate.md) | 10.1109/ACCESS.2025.3589280 |
 | 2025 | `WNESRKY6` | [Computational Efficiency–Accuracy Trade-Offs in EMT Modeling of ANPC Converters: Comparative Study and Real-Time HIL Validation](papers/WNESRKY6-yan-2025-computational-efficiencyaccuracy-trade-offs.md) | 10.3390/en18195173 |
+| 2025 | `2ADTFV6F` | [Constraint-Aware E-Graph Rewriting for Hardware Performance Optimization](papers/2ADTFV6F-constraint-aware-egraph-hardware.md) | 10.1109/TCAD.2024.3483096 |
 | 2025 | `7E5QP3C2` | [Control Hardware In the Loop simulations of a bipolar SSCB in ring topology MVDC grid](papers/7E5QP3C2-2025-control-hardware-in-the-loop-simulations-of-a-bipolar-sscb-in-ring-topology-mvdc-grid.md) | 10.1109/ECCE-EUROPE62795.2025.11238478 |
 | 2025 | `E2XUA9FR` | [Convergence Enhancement for Neural Network Integrated Power System Time Domain Simulation](papers/E2XUA9FR-wang-2024-convergence-enhancement-neural-network-integrated-power-system-time.md) | 10.1109/tpwrs.2024.3421902 |
 | 2025 | `TPGUAMTS` | [Converter Dynamics Prediction Beyond Training Data Using Heterogeneous-Physics-Informed GNN](papers/TPGUAMTS-khamis-2025-converter-dynamics-prediction-beyond.md) | 10.1109/ecce58356.2025.11259933 |
@@ -699,7 +700,6 @@
 | 1969 | `3MTIVAU5` | [Digital Computer Solution of Electromagnetic Transients in Single- and Multiphase Networks](papers/3MTIVAU5-dommel-digital-computer-solution1969.md) | 10.1109/tpas.1969.292459 |
 | — | `M99XG4W2` | [Ansor: Generating High-Performance Tensor Programs for Deep Learning](papers/M99XG4W2-ansor-tensor-programs.md) | — |
 | — | `UIAINUF3` | [Better Together: Unifying Datalog and Equality Saturation](papers/UIAINUF3-egglog-better-together.md) | — |
-| — | `2ADTFV6F` | [Constraint-Aware E-Graph Rewriting for Hardware Performance Optimization](papers/2ADTFV6F-constraint-aware-egraph-hardware.md) | — |
 | — | `NBCEH6H6` | [Fast and Optimal Extraction for Sparse Equality Graphs](papers/NBCEH6H6-fast-optimal-egraph-extraction.md) | — |
 | — | `E8KGE3K6` | [FexMo: Enabling Fuse Execution Mode for Multi-task CGRAs](papers/E8KGE3K6-fexmo-multitask-cgra.md) | — |
 | — | `TDSNVDUI` | [Free Join: Unifying Worst-Case Optimal and Traditional Joins](papers/TDSNVDUI-free-join.md) | — |
