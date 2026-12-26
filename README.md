@@ -184,7 +184,7 @@
 | 2025 | `QK8IUSV2` | [High-Order Generalized Averaging Method for Power Electronics Modeling From DC to Above Half the Switching Frequency](papers/QK8IUSV2-li-2024-high-order-generalized-averaging-method-power-electronics-modeling.md) | 10.1109/TPEL.2024.3450712 |
 | 2025 | `6GJIM4B2` | [High-Performance Computing Based EMT Simulation: Power Grid with IBRs](papers/6GJIM4B2-marthi-2025-high-performance-computing-emt.md) | 10.1109/sustech63138.2025.11025731 |
 | 2025 | `GYD4TZC3` | [hls4ml: A Flexible, Open-Source Platform for Deep Learning Acceleration on Reconfigurable Hardware](papers/GYD4TZC3-schulte-2025-hls4ml-flexible-open-source.md) | 10.48550/arxiv.2512.01463 |
-| 2025 | `ERGUNQ4T` | [Improving Accuracy of Interpolation Algorithm in EMT Simulation: A Padé Approximation and Switching Theorem Based Approach](papers/ERGUNQ4T-cao-improving-accuracy-interpolation2025.md) | — |
+| 2025 | `ERGUNQ4T` | [Improving Accuracy of Interpolation Algorithm in EMT Simulation: A Padé Approximation and Switching Theorem Based Approach](papers/ERGUNQ4T-cao-improving-accuracy-interpolation2025.md) | 10.1109/tia.2024.3481369 |
 | 2025 | `92D8V2EG` | [Integration of EV Fast Charging Station into a DC-Based Microgrid](papers/92D8V2EG-dicorato-2025-ev-fast-charging.md) | — |
 | 2025 | `B2VFUNGH` | [Isolated Three-Phase Soft-Switching DC-DC Converter With Reduced Voltage Stress on Rectifier Diodes for Off-Board Chargers](papers/B2VFUNGH-oliveira-2025-isolated-three-phase-soft-switching-dc.md) | 10.1109/TPEL.2025.3544514 |
 | 2025 | `VSGHRUZC` | [Latent-Feature-Informed Neural ODE Modeling for Lightweight Stability Evaluation of Black-box Grid-Tied Inverters](papers/VSGHRUZC-zheng-2025-latent-feature-informed-neural-ode-modeling.md) | 10.1109/TPEL.2025.3631402 |
