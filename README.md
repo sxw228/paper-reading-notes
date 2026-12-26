@@ -419,6 +419,7 @@
 | 2021 | `FPWIN5VD` | [A Review of Solid-State Circuit Breakers](papers/FPWIN5VD-2021-a-review-of-solid-state-circuit-breakers.md) | 10.1109/TPEL.2020.3003358 |
 | 2021 | `AMTY4M96` | [Accurate and Stable Hardware-in-the-Loop (HIL) Real-Time Simulation of Integrated Power Electronics and Power Systems](papers/AMTY4M96-lauss-accurate-stable-hardwareinthe-loop2021.md) | 10.1109/tpel.2020.3040071 |
 | 2021 | `XU9MUVXF` | [An Automated Semi–symbolic State Equation Generation Method for Simulation of Power Electronic Systems](papers/XU9MUVXF-yu-2021-an-automated-semi-symbolic-state-equation-generation-method-for-simulation-of.md) | 10.1109/TPEL.2020.3025785 |
+| 2021 | `48BGU93J` | [An Inverter Model Simulating Accurate Harmonics With Low Computational Burden for Electromagnetic Transient Simulations](papers/48BGU93J-horiuchi-inverter-model-simulating2020.md) | 10.1109/tpel.2020.3026721 |
 | 2021 | `6PIINQUZ` | [An Overview of Artificial Intelligence Applications for Power Electronics](papers/6PIINQUZ-zhao-2020-overview-artificial-intelligence-applications.md) | 10.1109/tpel.2020.3024914 |
 | 2021 | `MGDS4WD8` | [Average-Value Modeling of Direct-Driven PMSG-Based Wind Energy Conversion Systems](papers/MGDS4WD8-zhang-2021-average-value-modeling-of-direct-driven-pmsg-based-wind-energy-conversion.md) | 10.1109/TEC.2021.3095486 |
 | 2021 | `NZ9RU5KW` | [Average-Value Modeling of Line-Commutated AC–DC Converters With Unbalanced AC Network](papers/NZ9RU5KW-ebrahimi-2021-average-value-modeling-of-line-commutated-ac-dc-converters-with.md) | 10.1109/TEC.2021.3084124 |
@@ -461,7 +462,6 @@
 | 2020 | `EZGA894Q` | [A Latency-Insensitive Design Approach to Programmable FPGA-Based Real-Time Simulators](papers/EZGA894Q-montano-2020-latency-insensitive-programmable-fpga-real-time-simulators.md) | 10.3390/electronics9111838 |
 | 2020 | `3I3CW3CP` | [A multi-area Thevenin equivalent based multi-rate co-simulation for control design of practical LCC HVDC system](papers/3I3CW3CP-li-2020-multi-area-thevenin-equivalent.md) | 10.1016/j.ijepes.2019.105479 |
 | 2020 | `5U6PBZ3T` | [A Pulse-Source-Pair-Based AC/DC Interactive Simulation Approach for Multiple-VSC Grids](papers/5U6PBZ3T-yu-2020-pulse-source-pair-acdc.md) | 10.1109/TPWRD.2020.2984275 |
-| 2020 | `48BGU93J` | [An Inverter Model Simulating Accurate Harmonics With Low Computational Burden for Electromagnetic Transient Simulations](papers/48BGU93J-horiuchi-inverter-model-simulating2020.md) | — |
 | 2020 | `9DBTAXC4` | [Black-Box Modelling of a DC-DC Buck Converter Based on a Recurrent Neural Network](papers/9DBTAXC4-duenas-2020-black-box-modelling-dc.md) | 10.1109/icit45562.2020.9067098 |
 | 2020 | `6VBBGPVG` | [Comprehensive Modeling of Large Photovoltaic Systems for Heterogeneous Parallel Transient Simulation of Integrated AC/DC Grid](papers/6VBBGPVG-lin-2020-large-pv-heterogeneous-gpu-emt.md) | 10.1109/tec.2020.2966729 |
 | 2020 | `X9QJWTZ4` | [Coupled Multirate Infinitesimal GARK Schemes for Stiff Systems with Multiple Time Scales](papers/X9QJWTZ4-roberts-2020-coupled-mri-gark.md) | 10.1137/19M1266952 |
