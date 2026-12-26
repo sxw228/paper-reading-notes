@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（615）
+## 全部精读卡（616）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -287,6 +287,7 @@
 | 2024 | `93TE92M4` | [PASTA: Programming and Automation Support for Scalable Task-Parallel HLS Programs on Modern Multi-Die FPGAs](papers/93TE92M4-khatti-2024-pasta-task-parallel-hls.md) | 10.1145/3676849 |
 | 2024 | `S3UTQMTH` | [Physics-Aware Neural Dynamic Equivalence of Power Systems](papers/S3UTQMTH-shen-2023-physics-aware-neural-dynamic-equivalence-power-systems.md) | 10.1109/tpwrs.2023.3328162 |
 | 2024 | `MRR5H86Z` | [PI-Controlled Variable Time-Step Power System Simulation Using an Adaptive Order Differential Transformation Method](papers/MRR5H86Z-huang-2024-pi-controlled-variable-time-step-power-system-simulation.md) | 10.1109/TPWRS.2024.3361442 |
+| 2024 | `BW52PZPI` | [PRBS-Based Impedance Measurement Tool for Stability Analysis of Black-Box EMT Models in PSCAD](papers/BW52PZPI-mohammed-2024-prbs-impedance-measurement-tool.md) | 10.1109/esmarta62850.2024.10638870 |
 | 2024 | `SX8S4SN6` | [Shifted frequency analysis based, faster-than-real-time simulation of power systems on graphics processing unit](papers/SX8S4SN6-zhang-2024-sfa-gpu-faster-realtime.md) | 10.1016/j.ijepes.2024.110014 |
 | 2024 | `P93T3JQ8` | [Splitting State-Space Method for Converter-Integrated Power Systems EMT Simulations](papers/P93T3JQ8-fu-2025-splitting-state-space-method-converter-integrated.md) | 10.1109/tpwrd.2024.3514294 |
 | 2024 | `43HISH3I` | [Temporal Modeling for Power Converters With Physics-in-Architecture Recurrent Neural Network](papers/43HISH3I-li-2024-temporal-modeling-power-converters-physics-architecture-recurrent-neural.md) | 10.1109/TIE.2024.3352119 |
