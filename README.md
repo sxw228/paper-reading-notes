@@ -307,7 +307,7 @@
 | 2023 | `BUPEE4PJ` | [Applications of Physics-Informed Neural Networks in Power Systems - A Review](papers/BUPEE4PJ-huang-2022-applications-of-physics-informed-neural-networks-in-power-systems-a-review.md) | 10.1109/tpwrs.2022.3162473 |
 | 2023 | `RJSP392X` | [Asynchronous multi-rate method of real-time simulation for active distribution networks](papers/RJSP392X-fu-2022-asynchronous-multirate-adn.md) | — |
 | 2023 | `D4DP8F8J` | [Automated Data–Driven Model Extraction and Validation of Inverter Dynamics with Grid Support Function](papers/D4DP8F8J-subedi-2023-automated-datadriven-model-extraction.md) | 10.1016/j.prime.2023.100365 |
-| 2023 | `IIP2G4XE` | [Basics of Electromagnetic Transients: Underlying mathematics](papers/IIP2G4XE-ma-basics-electromagnetic-transients2023.md) | — |
+| 2023 | `IIP2G4XE` | [Basics of Electromagnetic Transients](papers/IIP2G4XE-ma-basics-electromagnetic-transients2023.md) | 10.1109/mele.2023.3320485 |
 | 2023 | `ECLDNFNT` | [Compact Real-time Simulator with Spatial-temporal Parallel Design for Large-scale Wind Farms](papers/ECLDNFNT-fu-2023-compact-real-time-simulator-spatial-temporal-parallel-large-scale-wind-farms.md) | 10.17775/CSEEJPES.2021.00200 |
 | 2023 | `UXWRM3U7` | [Comparative Modeling and Analysis of EMT and Phasor RMS Grid-Forming Converters Under Different Power System Dynamics](papers/UXWRM3U7-favuzza-comparative-modeling-analysis2023.md) | — |
 | 2023 | `I7PMA3DJ` | [Compensation Method for Parallel and Iterative Real-Time Simulation of Electromagnetic Transients](papers/I7PMA3DJ-bruned-2023-compensation-method-parallel-iterative-real-time-simulation-electromagnetic.md) | 10.1109/TPWRD.2023.3238422 |
