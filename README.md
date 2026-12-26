@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（675）
+## 全部精读卡（676）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -660,6 +660,7 @@
 | 2006 | `M73ERFX2` | [InfiniBand-Based Real-Time Simulation of HVDC, STATCOM, and SVC Devices with Commercial-Off-The-Shelf PCs and FPGAs](papers/M73ERFX2-dufour-2006-infiniband-real-time-simulation.md) | 10.1109/iecon.2006.347675 |
 | 2006 | `6J7M57IZ` | [Platform-Based Resource Binding Using a Distributed Register-File Microarchitecture](papers/6J7M57IZ-cong-2006-distributed-register-file-binding.md) | — |
 | 2005 | `KBDGFVZS` | [Real-Time Simulation of Voltage Source Converters Based on Time Average Method](papers/KBDGFVZS-lian-real-time-simulation-voltage2005.md) | 10.1109/tpwrs.2004.831254 |
+| 2004 | `K2GAR9KG` | [A Real-Time Simulator for Doubly Fed Induction Generator based Wind Turbine Applications](papers/K2GAR9KG-dufour-2004-real-time-simulator-doubly.md) | 10.1109/pesc.2004.1355112 |
 | 2004 | `TN5WKIIU` | [Flexible Numerical Integration for Efficient Representation of Switching in Real Time Electromagnetic Transients Simulation](papers/TN5WKIIU-strunz-flexible-numerical-integration2004.md) | 10.1109/tpwrd.2004.824387 |
 | 2004 | `MZ722MSS` | [Node-splitting Approach Used for Network Partition and Parallel Processing in Electromagnetic Transient Simulation](papers/MZ722MSS-yu-2005-node-splitting-used-network.md) | 10.1109/icpst.2004.1460032 |
 | 2003 | `77RFV9T6` | [Real Time Network Simulation With PC-Cluster](papers/77RFV9T6-hollman-real-time-network2003.md) | 10.1109/TPWRS.2002.804917 |
