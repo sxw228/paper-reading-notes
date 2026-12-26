@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（619）
+## 全部精读卡（620）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -159,6 +159,7 @@
 | 2025 | `IHR4UK2P` | [Data-Driven Warm-Start for Real-Time Deep Learning Model Predictive Control in Rotary Kilns](papers/IHR4UK2P-wang-2025-data-driven-warm-start.md) | 10.1109/ieeeconf65522.2025.11137328 |
 | 2025 | `39XCSPF6` | [Data-Enabled Finite State Predictive Control for Power Converters via Adaline Neural Network](papers/39XCSPF6-wu-2025-data-enabled-finite-state-predictive-control.md) | 10.1109/tie.2024.3413837 |
 | 2025 | `8KSTAJ2W` | [Demonstration of Grid-Forming Controls in Hybrid AC/DC Grid in a Real-Time PHiL Environment](papers/8KSTAJ2W-2025-grid-forming-hybrid-acdc-phil.md) | 10.3390/electronics14040730 |
+| 2025 | `6PJE7G7J` | [Digital Twin-Based Online Health Monitoring of Power Electronics Systems With Self-Evolving Compensators and Improved Parameter Identification Capability](papers/6PJE7G7J-liu-2025-digital-twin-online-health.md) | 10.1109/jestpe.2024.3495017 |
 | 2025 | `ZT7XG5D8` | [Discretized Impedance-Based Modeling of Converter-Interfaced Energy Resources for State-Variable-Based Real-Time EMT Simulators](papers/ZT7XG5D8-vahabzadeh-2025-discretized-impedance-modeling-converter.md) | 10.1109/OJPEL.2024.3525019 |
 | 2025 | `K4ZDH8U5` | [Dropout Kolmogorov–Arnold Networks: A Novel Data-Driven Impedance Modeling Approach for Voltage-Source Converters](papers/K4ZDH8U5-ali-2025-dropout-kolmogorovarnold-networks-data.md) | 10.1109/ojpel.2025.3556430 |
 | 2025 | `B9CEUDKD` | [Electromagnetic Oscillation Stabilizer for Large-Scale Power Electronics-Dominated Power Systems in LTP Framework - Part I: Functional Derivative-Based Measures of Modal Controllability and Observability](papers/B9CEUDKD-du-2025-electromagnetic-oscillation-stabilizer-large-scale-power.md) | — |
