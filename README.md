@@ -376,6 +376,7 @@
 | 2022 | `28WF29I5` | [Analysis of the aliasing effect caused in hardware-in-the-loop when reading PWM inputs of power converters](papers/28WF29I5-zamiri-2021-aliasing-effect.md) | 10.1016/j.ijepes.2021.107678 |
 | 2022 | `BUWCJ43B` | [ChordMap: Automated Mapping of Streaming Applications Onto CGRA](papers/BUWCJ43B-chordmap-streaming-cgra.md) | 10.1109/TCAD.2021.3058313 |
 | 2022 | `M3DQ26J6` | [Closed-Loop Interconnected Model of Multi-Inverter-Paralleled System and Its Application to Impact Assessment of Interactions on Damping Characteristics](papers/M3DQ26J6-liao-2022-closed-loop-interconnected-model-of-multi-inverter-paralleled-system-and-its.md) | 10.1109/TSG.2022.3194148 |
+| 2022 | `2DMZSU5N` | [Comparison and Selection of Grid-Tied Inverter Models for Accurate and Efficient EMT Simulations](papers/2DMZSU5N-sano-comparison-selection-grid-tied2021.md) | 10.1109/tpel.2021.3117633 |
 | 2022 | `9XPKVH4Z` | [DASS: Combining Dynamic & Static Scheduling in High-Level Synthesis](papers/9XPKVH4Z-dass-dynamic-static-hls.md) | 10.1109/TCAD.2021.3065902 |
 | 2022 | `H4NQVH66` | [Data-driven load profiles and the dynamics of residential electricity consumption](papers/H4NQVH66-anvari-2022-data-driven-load-profiles.md) | 10.1038/s41467-022-31942-9 |
 | 2022 | `BJEJF4WW` | [Deep Neural Network-based Black-box Modeling of Power Electronic Converters Using Transfer Learning](papers/BJEJF4WW-qashqai-2022-deep-neural-network-black.md) | 10.1109/ecce50734.2022.9947749 |
@@ -425,7 +426,6 @@
 | 2021 | `LX3QYBSD` | [Characterization of Time Delay in Power Hardware in the Loop Setups](papers/LX3QYBSD-guillo-sansano-characterization-time-delay2021.md) | 10.1109/TIE.2020.2972454 |
 | 2021 | `5VFH8MFD` | [Clockwork: Resource-Efficient Static Scheduling for Multi-Rate Image Processing Applications on FPGAs](papers/5VFH8MFD-clockwork-static-scheduling.md) | 10.1109/FCCM51124.2021.00030 |
 | 2021 | `D299JA8D` | [Clustering-Based Modeling and Interaction Analysis of Multiple Differently Parameterized Grid-Side Inverters in PMSG Wind Turbines](papers/D299JA8D-liao-2021-clustering-based-modeling-and-interaction-analysis-of-multiple-differently.md) | 10.1109/TEC.2021.3071155 |
-| 2021 | `2DMZSU5N` | [Comparison and Selection of Grid-Tied Inverter Models for Accurate and Efficient EMT Simulations](papers/2DMZSU5N-sano-comparison-selection-grid-tied2021.md) | — |
 | 2021 | `QSWWGCX2` | [Compensation method for parallel real-time EMT studies](papers/QSWWGCX2-bruned-compensation-method-parallel2021b.md) | 10.1016/j.epsr.2021.107341 |
 | 2021 | `ZZ7QBXK3` | [Current-Source Solid-State DC Transformer Integrating LVDC Microgrid, Energy Storage, and Renewable Energy Into MVDC Grid](papers/ZZ7QBXK3-zheng-2021-current-source-solid-state-dc-transformer-integrating-lvdc-microgrid-energy.md) | 10.1109/TPEL.2021.3101482 |
 | 2021 | `9BD9DCSF` | [DCN V2: Improved Deep & Cross Network and Practical Lessons for Web-scale Learning to Rank Systems](papers/9BD9DCSF-wang-2021-dcn-v2-improved-deep.md) | 10.1145/3442381.3450078 |
