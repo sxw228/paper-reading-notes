@@ -626,7 +626,7 @@
 | 1989 | `TI7M8DT3` | [Parallel Tree Contraction Part I: Fundamentals](papers/TI7M8DT3-miller-1989-parallel-tree-contraction-part-1-fundamentals.md) | — |
 | 1989 | `GKDER7DW` | [Real-Time Digital Simulator of the Electromagnetic Transients of Transmission Lines with Frequency Dependence](papers/GKDER7DW-wang-realtime-digital-simulator1989a.md) | 10.1109/61.35654 |
 | 1989 | `B49IQ77A` | [Suppression of Numerical Oscillations in the EMTP](papers/B49IQ77A-marti-suppression-numerical-oscillations1989.md) | 10.1109/59.193849 |
-| 1989 | `U6HIF8TT` | [Task Scheduling for Parallel Sparse Cholesky Factorization](papers/U6HIF8TT-geist-ng-1989-parallel-sparse-cholesky-scheduling.md) | — |
+| 1989 | `U6HIF8TT` | [Task Scheduling for Parallel Sparse Cholesky Factorization](papers/U6HIF8TT-geist-ng-1989-parallel-sparse-cholesky-scheduling.md) | 10.1007/bf01407861 |
 | 1981 | `MGI4MS4J` | [The Maximum Sampling Rate of Digital Filters Under Hardware Speed Constraints](papers/MGI4MS4J-renfors-1981-maximum-sampling-rate.md) | — |
 | 1974 | `BR8MRFK8` | [Computation of Electromagnetic Transients](papers/BR8MRFK8-dommel-computation-electromagnetic-transients1974a.md) | 10.1109/proc.1974.9550 |
 | 1971 | `CT8HAT9V` | [Nonlinear and Time-Varying Elements in Digital Simulation of Electromagnetic Transients](papers/CT8HAT9V-dommel-nonlinear-time-varying-elements1971.md) | 10.1109/tpas.1971.292905 |
