@@ -290,6 +290,7 @@
 | 2024 | `7PJRTE2M` | [Digital Twins for Modern Power Electronics: An investigation into the enabling technologies and applications](papers/7PJRTE2M-bai-2024-digital-twins-modern-power.md) | 10.1109/mele.2024.3423111 |
 | 2024 | `JHNTKSKD` | [DISC: Exploiting Data Parallelism of Non-Stencil Computations on CGRAs via Dynamic Iteration Scheduling](papers/JHNTKSKD-disc-dynamic-iteration-scheduling.md) | 10.1145/3676536.3676734 |
 | 2024 | `AU5F8PRZ` | [DMM-ESH Technique for Real-time Simulation of Three-level NPC Dual Active Bridge Converter](papers/AU5F8PRZ-yan-2024-dmm-esh-technique-real.md) | 10.1109/iecon55916.2024.10905616 |
+| 2024 | `NBCEH6H6` | [Fast and Optimal Extraction for Sparse Equality Graphs](papers/NBCEH6H6-fast-optimal-egraph-extraction.md) | 10.1145/3689801 |
 | 2024 | `9E2J63DH` | [FireAxe: Partitioned FPGA-Accelerated Simulation of Large-Scale RTL Designs](papers/9E2J63DH-whangbo-2024-fireaxe-partitioned-fpga.md) | 10.1109/ISCA59077.2024.00044 |
 | 2024 | `6SS8DG4H` | [FOSS: A Self-Learned Doctor for Query Optimizer](papers/6SS8DG4H-foss-query-optimizer.md) | 10.1109/icde60146.2024.00330 |
 | 2024 | `7BZSU9CP` | [FPGA-Based Implicit–Explicit Real-Time Simulation Solver for Railway Wireless Power Transfer With Nonlinear Magnetic Coupling Components](papers/7BZSU9CP-xu-2024-fpga-implicit-explicit-real-time-simulation-solver-railway.md) | 10.1109/TTE.2023.3332583 |
@@ -703,7 +704,6 @@
 | 1969 | `3MTIVAU5` | [Digital Computer Solution of Electromagnetic Transients in Single- and Multiphase Networks](papers/3MTIVAU5-dommel-digital-computer-solution1969.md) | 10.1109/tpas.1969.292459 |
 | — | `M99XG4W2` | [Ansor: Generating High-Performance Tensor Programs for Deep Learning](papers/M99XG4W2-ansor-tensor-programs.md) | — |
 | — | `UIAINUF3` | [Better Together: Unifying Datalog and Equality Saturation](papers/UIAINUF3-egglog-better-together.md) | — |
-| — | `NBCEH6H6` | [Fast and Optimal Extraction for Sparse Equality Graphs](papers/NBCEH6H6-fast-optimal-egraph-extraction.md) | — |
 | — | `TDSNVDUI` | [Free Join: Unifying Worst-Case Optimal and Traditional Joins](papers/TDSNVDUI-free-join.md) | — |
 | — | `MP9ZE98M` | [Heterogeneous Real-Time Co-Emulation for Communication-Enabled Global Control of AC/DC Grid Integrated With Renewable Energy](papers/MP9ZE98M-zotero-item-941.md) | — |
 | — | `JHKPT5RD` | [Large-scale periodic scheduling in time-sensitive networks](papers/JHKPT5RD-large-scale-periodic-scheduling-tsn.md) | — |
