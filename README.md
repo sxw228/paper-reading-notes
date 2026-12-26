@@ -484,7 +484,7 @@
 | 2020 | `9C62Z4RV` | [Real-Time Hardware-in-the-Loop Emulation of High-Speed Rail Power System With SiC-Based Energy Conversion](papers/9C62Z4RV-liang-real-time-hardwareinthe-loop-emulation2020.md) | 10.1109/access.2020.3006904 |
 | 2020 | `YRXGNX4M` | [Real-Time Simulation of Power Electronic Systems Based on Predictive Behavior](papers/YRXGNX4M-liu-real-time-simulation-power2020.md) | 10.1109/TIE.2019.2941135 |
 | 2020 | `65GH88NM` | [Real-Time Simulation-Based Testing of Modern Energy Systems: A Review and Discussion](papers/65GH88NM-benigni-real-time-simulation-based-testing2020a.md) | 10.1109/mie.2019.2957996 |
-| 2020 | `C6WAFSRS` | [Review of Real-time Simulation of Power Electronics](papers/C6WAFSRS-li-review-realtime-simulation2020.md) | — |
+| 2020 | `C6WAFSRS` | [Review of Real-time Simulation of Power Electronics](papers/C6WAFSRS-li-review-realtime-simulation2020.md) | 10.35833/mpce.2018.000560 |
 | 2020 | `RSKIIMX9` | [SPORES: Sum-Product Optimization via Relational Equality Saturation for Large Scale Linear Algebra](papers/RSKIIMX9-spores-relational-equality-saturation.md) | 10.14778/3407790.3407799 |
 | 2020 | `48FKD8EU` | [Use of efficient task allocation algorithm for parallel real-time EMT simulation](papers/48FKD8EU-bruned-use-efficient-task2020b.md) | 10.1016/j.epsr.2020.106604 |
 | 2019 | `P2SAJ8VM` | [A Fast and Stable Method for Modeling Generalized Nonlinearities in Power Electronic Circuit Simulation and Its Real-Time Implementation](papers/P2SAJ8VM-huang-fast-stable-method2018.md) | 10.1109/TPEL.2018.2851570 |
