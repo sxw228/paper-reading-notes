@@ -216,7 +216,7 @@
 | 2025 | `TUX7SRER` | [Pruner: A Draft-then-Verify Exploration Mechanism to Accelerate Tensor Program Tuning](papers/TUX7SRER-pruner-draft-verify-tensor-tuning.md) | 10.1145/3676641.3716269 |
 | 2025 | `L43KXQGH` | [Real-Time Modeling Method for Large-Scale Photovoltaic Power Stations Using Nested Fast and Simultaneous Solution](papers/L43KXQGH-xia-nested-fast-simultaneous-solution.md) | 10.1109/TIE.2024.3440469 |
 | 2025 | `3Z3KVXUH` | [Real-Time Multi-Stability Risk Assessment and Visualization of Power Systems: A Graph Neural Network-Based Method](papers/3Z3KVXUH-chen-2025-real-time-multi-stability-risk-assessment.md) | 10.1109/tpwrs.2024.3524406 |
-| 2025 | `QLM3QRG5` | [Real-Time Simulation Method Based on Voltage Controlled Current Source for Power Electronic Converters With Low Resource Consumption](papers/QLM3QRG5-sun-2025-real-time-simulation-method-voltage-controlled.md) | — |
+| 2025 | `QLM3QRG5` | [Real-Time Simulation Method Based on Voltage Controlled Current Source for Power Electronic Converters With Low Resource Consumption](papers/QLM3QRG5-sun-2025-real-time-simulation-method-voltage-controlled.md) | 10.1109/tpel.2025.3590196 |
 | 2025 | `8TC6G8FU` | [Real-Time Simulation Method for High-Frequency Power Electronic Converters With Blocking Mode](papers/8TC6G8FU-sun-2025-blocking-mode.md) | 10.1109/TIE.2025.3589443 |
 | 2025 | `HYAUIIK9` | [Real-Time Simulation Method for Power Electronic Converters With Low Resource Consumption](papers/HYAUIIK9-sun-2025-real-time-simulation-method-power-electronic.md) | 10.1109/tpel.2024.3485920 |
 | 2025 | `DQQ2BHC4` | [Reconfigurable LLC Resonant Converter for Wide Voltage Range and Reduced Voltage Stress in DC-Connected EV Charging Stations](papers/DQQ2BHC4-zuo-2025-reconfigurable-llc.md) | — |
