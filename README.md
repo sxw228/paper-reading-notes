@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（686）
+## 全部精读卡（687）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -242,6 +242,7 @@
 | 2025 | `3PGU2V7G` | [RTLCoder: Fully Open-Source and Efficient LLM-Assisted RTL Code Generation Technique](papers/3PGU2V7G-liu-2025-rtlcoder.md) | 10.1109/TCAD.2024.3483089 |
 | 2025 | `AD4UYL5V` | [Scalable and Real-Time Power System Simulation Based on Heterogeneous CPU-FPGA Co-operation](papers/AD4UYL5V-yang-scalable-real-time-power2025.md) | 10.1109/ISCAS56072.2025.11043656 |
 | 2025 | `TDUBN6HS` | [SkyEgg: Joint Implementation Selection and Scheduling for Hardware Synthesis using E-graphs](papers/TDUBN6HS-skyegg-joint-implementation-scheduling.md) | — |
+| 2025 | `UPYV5MHQ` | [Stability Assessment of Multi-Rate Electromagnetic Transient Simulations](papers/UPYV5MHQ-sinkar-2025-stability-assessment-multi-rate.md) | 10.1109/tpwrd.2025.3590630 |
 | 2025 | `35GUSIX4` | [Stardust: Compiling Sparse Tensor Algebra to a Reconfigurable Dataflow Architecture](papers/35GUSIX4-hsu-2025-stardust.md) | 10.1145/3696443.3708918 |
 | 2025 | `B4XIDARI` | [State-Space Driven Digital Twin for Condition Monitoring and Predictive Health Assessment in Grid-Integrated Power Converter System](papers/B4XIDARI-kumar-2025-state-space-driven-digital-twin-condition.md) | 10.1109/ticps.2025.3586823 |
 | 2025 | `MN6BP6C6` | [Study on HILS Implementation of FPGA-Based PFC Circuits Using Sub-Cycle Average Models](papers/MN6BP6C6-kim-2025-hils-implementation-fpga-pfc.md) | 10.3390/en18246443 |
