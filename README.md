@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（578）
+## 全部精读卡（579）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -353,6 +353,7 @@
 | 2022 | `BUWCJ43B` | [ChordMap: Automated Mapping of Streaming Applications Onto CGRA](papers/BUWCJ43B-chordmap-streaming-cgra.md) | 10.1109/TCAD.2021.3058313 |
 | 2022 | `M3DQ26J6` | [Closed-Loop Interconnected Model of Multi-Inverter-Paralleled System and Its Application to Impact Assessment of Interactions on Damping Characteristics](papers/M3DQ26J6-liao-2022-closed-loop-interconnected-model-of-multi-inverter-paralleled-system-and-its.md) | 10.1109/TSG.2022.3194148 |
 | 2022 | `9XPKVH4Z` | [DASS: Combining Dynamic & Static Scheduling in High-Level Synthesis](papers/9XPKVH4Z-dass-dynamic-static-hls.md) | 10.1109/TCAD.2021.3065902 |
+| 2022 | `H4NQVH66` | [Data-driven load profiles and the dynamics of residential electricity consumption](papers/H4NQVH66-anvari-2022-data-driven-load-profiles.md) | 10.1038/s41467-022-31942-9 |
 | 2022 | `BJEJF4WW` | [Deep Neural Network-based Black-box Modeling of Power Electronic Converters Using Transfer Learning](papers/BJEJF4WW-qashqai-2022-deep-neural-network-black.md) | 10.1109/ecce50734.2022.9947749 |
 | 2022 | `FU4FCKQE` | [Design and Implementation of a Reconfigurable Phase Shift Full-Bridge Converter for Wide Voltage Range EV Charging Application](papers/FU4FCKQE-lyu-2022-design-and-implementation-of-a-reconfigurable-phase-shift-full-bridge.md) | 10.1109/TTE.2022.3176826 |
 | 2022 | `3W3VNJJR` | [Direct Interfacing of Parametric Average-Value Models of AC–DC Converters for Nodal Analysis-Based Solution](papers/3W3VNJJR-ebrahimi-direct-interfacing-parametric2022.md) | 10.1109/TEC.2022.3177131 |
