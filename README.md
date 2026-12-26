@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（687）
+## 全部精读卡（688）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -355,6 +355,7 @@
 | 2023 | `TDSNVDUI` | [Free Join: Unifying Worst-Case Optimal and Traditional Joins](papers/TDSNVDUI-free-join.md) | 10.1145/3589295 |
 | 2023 | `F2HU8FFA` | [From Graph Theory to Graph Neural Networks (GNNs): The Opportunities of GNNs in Power Electronics](papers/F2HU8FFA-li-2023-gnn-opportunities-power-electronics.md) | 10.1109/ACCESS.2023.3345795 |
 | 2023 | `6JSNDWH8` | [HGBO-DSE: Hierarchical GNN and Bayesian Optimization based HLS Design Space Exploration](papers/6JSNDWH8-hgbo-dse-hls.md) | 10.1109/icfpt59805.2023.00017 |
+| 2023 | `452NBFH6` | [Hybrid ML-EMT-Based Digital Twin for Device-Level HIL Real-Time Emulation of Ship-Board Microgrid on FPGA](papers/452NBFH6-zhang-2023-hybrid-ml-emt-digital.md) | 10.1109/jestie.2023.3282776 |
 | 2023 | `KMA5XUKW` | [Impedance Reshaping Method of DFIG System Based on Compensating Rotor Current Dynamic to Eliminate PLL Influence](papers/KMA5XUKW-xiong-2023-impedance-reshaping-method-dfig-system-compensating-rotor-current.md) | 10.1109/tpel.2023.3346042 |
 | 2023 | `Q5W4UKM2` | [Improved Interpolation Algorithm Accounting for Multiple Switching Actions and Reinitialization](papers/Q5W4UKM2-cao-improved-interpolation-algorithm2023.md) | 10.1109/etfg55873.2023.10408552 |
 | 2023 | `ZFMDNBXF` | [Manticore: Hardware-Accelerated RTL Simulation with Static Bulk-Synchronous Parallelism](papers/ZFMDNBXF-emami-2023-manticore-static-bsp.md) | 10.1145/3623278.3624750 |
