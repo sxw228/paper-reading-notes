@@ -428,7 +428,7 @@
 | 2022 | `8CZGF44R` | [Real-Time Simulation of Hybrid Three-Level and Modular Multilevel Converter Based on Complete Equivalent Model for High Voltage Direct Current Transmission System](papers/8CZGF44R-han-2022-hybrid-three-level-mmc.md) | 10.1109/OAJPE.2021.3138345 |
 | 2022 | `CAQJVVPV` | [Real-Time Simulation of Power System Electromagnetic Transients on FPGA Using Adaptive Mixed-Precision Calculations](papers/CAQJVVPV-ma-2022.md) | — |
 | 2022 | `R6RA22XZ` | [Research on Harmonic State-Space Modeling and Calculation Analysis of Low-Switching-Frequency Grid-Connected Inverter Considering the Impact of Digitization](papers/R6RA22XZ-cai-2022-research-on-harmonic-state-space-modeling-and-calculation-analysis-of-low.md) | 10.1109/TPEL.2022.3201626 |
-| 2022 | `IWAB26RM` | [Scalable Many-Core Algorithms for Tridiagonal Solvers](papers/IWAB26RM-balogh-2022-scalable-many-core-tridiagonal.md) | — |
+| 2022 | `IWAB26RM` | [Scalable Many-Core Algorithms for Tridiagonal Solvers](papers/IWAB26RM-balogh-2022-scalable-many-core-tridiagonal.md) | 10.1109/mcse.2021.3130544 |
 | 2022 | `M786E779` | [Simulation of Switched-Mode Power Conversion Circuits With Extended Impedance Method](papers/M786E779-liu-2022-simulation-of-switched-mode-power-conversion-circuits-with-extended-impedance.md) | 10.1109/TCSI.2022.3178447 |
 | 2022 | `FTNRHE5S` | [Sketch-Guided Equality Saturation: Scaling Equality Saturation to Complex Optimizations of Functional Programs](papers/FTNRHE5S-sketch-guided-equality-saturation.md) | — |
 | 2022 | `6EBZEVAX` | [State-Feedback Reshaping Control of Voltage Source Converter](papers/6EBZEVAX-cecati-2022-state-feedback-reshaping-control-of-voltage-source-converter.md) | 10.1109/TPEL.2022.3191428 |
