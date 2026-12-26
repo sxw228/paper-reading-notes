@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（593）
+## 全部精读卡（594）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -537,6 +537,7 @@
 | 2014 | `BNFRNR38` | [A General Framework for FPGA-Based Real-Time Emulation of Electrical Machines for HIL Applications](papers/BNFRNR38-tavana-general-framework-fpgabased2014a.md) | — |
 | 2014 | `K7FGD3VE` | [A Parallel Approach to Real-Time Simulation of Power Electronics Systems](papers/K7FGD3VE-benigni-parallel-approach-real-time2014.md) | 10.1109/TPEL.2014.2361868 |
 | 2014 | `H3W376GN` | [Direct Interfacing of Dynamic Average Models of Line-Commutated Rectifier Circuits in Nodal Analysis EMTP-Type Solution](papers/H3W376GN-chiniforoosh-direct-interfacing-dynamic2014.md) | 10.1109/TCSI.2013.2290830 |
+| 2014 | `FH7UMV8X` | [Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling](papers/FH7UMV8X-chung-2014-empirical-evaluation-gated-recurrent.md) | 10.48550/arxiv.1412.3555 |
 | 2014 | `25FW7XW4` | [FPGA-Based Real-Time Simulation of a DC/DC Converter](papers/25FW7XW4-deter-2014-fpga-real-time-dcdc-converter.md) | — |
 | 2014 | `2TKT64RA` | [Hardware Emulation Building Blocks for Real-Time Simulation of Large-Scale Power Grids](papers/2TKT64RA-chen-hardware-emulation-building2013a.md) | 10.1109/TII.2013.2243742 |
 | 2014 | `LEC7ZLHR` | [Latency-Based Approach to the Simulation of Large Power Electronics Systems](papers/LEC7ZLHR-benigni-2014-latency-simulation-large-power.md) | 10.1109/tpel.2013.2274175 |
