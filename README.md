@@ -624,7 +624,7 @@
 | 1991 | `QNSJH7TM` | [Power Converter Simulation Module Connected to the EMTP](papers/QNSJH7TM-mahseredjian-power-converter-simulation1991.md) | 10.1109/59.76692 |
 | 1990 | `WMRKXT92` | [A REAL TIME POWER SYSTEM SIMULATION LABORATORY ENVIRONMENT](papers/WMRKXT92-foley-real-time-power1990a.md) | 10.1109/59.99392 |
 | 1989 | `TI7M8DT3` | [Parallel Tree Contraction Part I: Fundamentals](papers/TI7M8DT3-miller-1989-parallel-tree-contraction-part-1-fundamentals.md) | — |
-| 1989 | `GKDER7DW` | [Real-time digital simulator of the electromagnetic transients of transmission lines with frequency dependence](papers/GKDER7DW-wang-realtime-digital-simulator1989a.md) | 10.1109/61.35654 |
+| 1989 | `GKDER7DW` | [Real-Time Digital Simulator of the Electromagnetic Transients of Transmission Lines with Frequency Dependence](papers/GKDER7DW-wang-realtime-digital-simulator1989a.md) | 10.1109/61.35654 |
 | 1989 | `B49IQ77A` | [Suppression of Numerical Oscillations in the EMTP](papers/B49IQ77A-marti-suppression-numerical-oscillations1989.md) | 10.1109/59.193849 |
 | 1989 | `U6HIF8TT` | [Task Scheduling for Parallel Sparse Cholesky Factorization](papers/U6HIF8TT-geist-ng-1989-parallel-sparse-cholesky-scheduling.md) | — |
 | 1981 | `MGI4MS4J` | [The Maximum Sampling Rate of Digital Filters Under Hardware Speed Constraints](papers/MGI4MS4J-renfors-1981-maximum-sampling-rate.md) | — |
