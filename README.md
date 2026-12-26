@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（627）
+## 全部精读卡（628）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -146,6 +146,7 @@
 | 2025 | `QQCDD7ME` | [Automated Translation Validation of a Compiler for Statically Scheduled Accelerators](papers/QQCDD7ME-melchert-2025-translation-validation-static-accelerators.md) | 10.34727/2025/isbn.978-3-85448-084-6_26 |
 | 2025 | `JZPQJSQK` | [CodeV: Empowering LLMs with HDL Generation through Multi-Level Summarization](papers/JZPQJSQK-zhao-2025-codev.md) | 10.1109/TCAD.2025.3604320 |
 | 2025 | `ZT4PN5ZQ` | [Compensation Method, Diakoptics, and MATE](papers/ZT4PN5ZQ-mahseredjian-2025-compensation-method-diakoptics-mate.md) | 10.1109/ACCESS.2025.3589280 |
+| 2025 | `WNESRKY6` | [Computational Efficiency–Accuracy Trade-Offs in EMT Modeling of ANPC Converters: Comparative Study and Real-Time HIL Validation](papers/WNESRKY6-yan-2025-computational-efficiencyaccuracy-trade-offs.md) | 10.3390/en18195173 |
 | 2025 | `7E5QP3C2` | [Control Hardware In the Loop simulations of a bipolar SSCB in ring topology MVDC grid](papers/7E5QP3C2-2025-control-hardware-in-the-loop-simulations-of-a-bipolar-sscb-in-ring-topology-mvdc-grid.md) | 10.1109/ECCE-EUROPE62795.2025.11238478 |
 | 2025 | `E2XUA9FR` | [Convergence Enhancement for Neural Network Integrated Power System Time Domain Simulation](papers/E2XUA9FR-wang-2024-convergence-enhancement-neural-network-integrated-power-system-time.md) | 10.1109/tpwrs.2024.3421902 |
 | 2025 | `TPGUAMTS` | [Converter Dynamics Prediction Beyond Training Data Using Heterogeneous-Physics-Informed GNN](papers/TPGUAMTS-khamis-2025-converter-dynamics-prediction-beyond.md) | 10.1109/ecce58356.2025.11259933 |
