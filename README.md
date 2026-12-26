@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（621）
+## 全部精读卡（622）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -204,6 +204,7 @@
 | 2025 | `UFC7VDPM` | [Mutual Information-Enhanced NARX-NN Digital Twins for Power Electronics in Smart Grid Applications](papers/UFC7VDPM-nalepa-2025-mutual-information-narx-nn.md) | 10.1109/tsg.2025.3601021 |
 | 2025 | `XP9GCKMD` | [Neural Network Based Digital Twin of Three-Phase Inverter](papers/XP9GCKMD-liang-2025-neural-network-digital-twin.md) | 10.1109/iscas56072.2025.11043219 |
 | 2025 | `CADSWPIT` | [Numerically Enhanced Interfacings for Average-Value Models of Voltage-Source Converters in Nodal-Based EMT Simulators](papers/CADSWPIT-ebrahimi-2025-numerically-enhanced-interfacings-average.md) | 10.3390/en18164400 |
+| 2025 | `8E2PVFGW` | [Overview of Digital Twin Development in Power Electronics](papers/8E2PVFGW-bhoi-2025-overview-digital-twin-development.md) | 10.1109/ojpel.2025.3615238 |
 | 2025 | `7QTTC8RG` | [Parallel multi-rate simulation scheme for modular multilevel converter-based high-voltage direct current with accurate simulation of high-frequency characteristics and field programmable gate array-based implementation](papers/7QTTC8RG-liu-2025-parallel-multi-rate-mmc-hvdc-fpga.md) | 10.1049/hve2.12418 |
 | 2025 | `QTJ8TPPD` | [Partial Refactorization Techniques for Electromagnetic Transient Simulations](papers/QTJ8TPPD-bruned-2025-partial-refactorization.md) | 10.1109/TPWRD.2025.3574482 |
 | 2025 | `S4QT4BDU` | [PE-GPT: A New Paradigm for Power Electronics Design](papers/S4QT4BDU-lin-2025-pe-gpt-power-electronics-design.md) | 10.1109/TIE.2024.3454408 |
