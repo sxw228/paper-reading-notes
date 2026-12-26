@@ -617,12 +617,12 @@
 | 1994 | `C4WRUI2U` | [Decoupled Simulation of DC-Linked Power Electronic Systems Using Transmission-Line Links](papers/C4WRUI2U-hui-1994-decoupled-simulation-dc-linked.md) | 10.1109/63.285497 |
 | 1993 | `63CW5JDI` | [用双步长或多步长计算电磁暂态：让线路的物理衰减支撑局部精细积分](papers/63CW5JDI-1993-computation-of-electromagnetic-transients-using-dual-or-multiple-time-steps.md) | 10.1109/59.260867 |
 | 1992 | `DTXXBU2G` | [A REAL TIME DIGITAL SIMULATOR FOR TESTING RELAYS](papers/DTXXBU2G-mclaren-real-time-digital1992.md) | 10.1109/61.108909 |
-| 1992 | `TUDTMNXF` | [Highly Parallel Sparse Cholesky Factorization](papers/TUDTMNXF-gilbert-schreiber-1992-highly-parallel-sparse-cholesky.md) | — |
 | 1992 | `HQTCN65V` | [Maximally Fast and Arbitrarily Fast Implementation of Linear Computations](papers/HQTCN65V-potkonjak-1992-fast-linear-computations.md) | — |
 | 1992 | `X39IQQMX` | [Real-Time Digital Simulator for Power System Analysis on a Hypercube Computer](papers/X39IQQMX-taoka-realtime-digital-simulator1992a.md) | 10.1109/59.141680 |
 | 1991 | `DC7HAQGF` | [Computer Simulation of a Converter-Fed DC Drive Using the Transmission-Line Modeling Technique](papers/DC7HAQGF-hui-1991-computer-simulation-converter-fed.md) | 10.1109/63.97763 |
 | 1991 | `QNSJH7TM` | [Power Converter Simulation Module Connected to the EMTP](papers/QNSJH7TM-mahseredjian-power-converter-simulation1991.md) | 10.1109/59.76692 |
 | 1990 | `WMRKXT92` | [A REAL TIME POWER SYSTEM SIMULATION LABORATORY ENVIRONMENT](papers/WMRKXT92-foley-real-time-power1990a.md) | 10.1109/59.99392 |
+| 1990 | `TUDTMNXF` | [Highly Parallel Sparse Cholesky Factorization](papers/TUDTMNXF-gilbert-schreiber-1992-highly-parallel-sparse-cholesky.md) | 10.1137/0913067 |
 | 1989 | `TI7M8DT3` | [Parallel Tree Contraction Part I: Fundamentals](papers/TI7M8DT3-miller-1989-parallel-tree-contraction-part-1-fundamentals.md) | — |
 | 1989 | `GKDER7DW` | [Real-Time Digital Simulator of the Electromagnetic Transients of Transmission Lines with Frequency Dependence](papers/GKDER7DW-wang-realtime-digital-simulator1989a.md) | 10.1109/61.35654 |
 | 1989 | `B49IQ77A` | [Suppression of Numerical Oscillations in the EMTP](papers/B49IQ77A-marti-suppression-numerical-oscillations1989.md) | 10.1109/59.193849 |
