@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（641）
+## 全部精读卡（642）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -531,6 +531,7 @@
 | 2019 | `MVM9WQ5V` | [Real-Time Multi-FPGA Simulation of Energy Conversion Systems](papers/MVM9WQ5V-milton-2019-lb-lmc-multi-fpga.md) | 10.1109/TEC.2019.2938811 |
 | 2019 | `DESMS3TW` | [Real-time simulation of large-scale HTS systems: multi-scale and homogeneous models using the T–A formulation](papers/DESMS3TW-berrospe-juarez-realtime-simulation-largescale2019a.md) | 10.1088/1361-6668/ab0d66 |
 | 2019 | `5M9U5576` | [Small Time-Step FPGA-Based Real-Time Simulation of Power Systems Including Multiple Converters](papers/5M9U5576-mirzahosseini-2019-small-timestep-fpga-converters.md) | 10.1109/TPWRD.2019.2933610 |
+| 2019 | `8F7KT223` | [Software and Synthesis Development Libraries for Power Electronic System Real-Time Simulation](papers/8F7KT223-milton-2019-software-synthesis-development-libraries.md) | 10.1109/ests.2019.8847940 |
 | 2019 | `DTD3ZZTF` | [Variable Time-Stepping Modular Multilevel Converter Model for Fast and Parallel Transient Simulation of Multiterminal DC Grid](papers/DTD3ZZTF-lin-variable-time-stepping-modular2019a.md) | 10.1109/TIE.2018.2880671 |
 | 2018 | `VPG57F8G` | [A 400-V/50-kVA Digital–Physical Hybrid Real-Time Simulation Platform for Power Systems](papers/VPG57F8G-mao400-v50k-vadigital2018.md) | 10.1109/tie.2017.2760844 |
 | 2018 | `X5A2JZWW` | [A Benchmark System for Hardware-in-the-Loop Testing of Distributed Energy Resources](papers/X5A2JZWW-kotsampopoulos-benchmark-system-hardwareinthe-loop2018a.md) | 10.1109/JPETS.2018.2861559 |
