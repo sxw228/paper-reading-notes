@@ -342,6 +342,7 @@
 | 2023 | `KDH2T488` | [Extended Discrete-State Event-Driven Hardware-in-the-Loop Simulation for Power Electronic Systems Based on Virtual-Time-Ratio Regulation](papers/KDH2T488-zeng-extended-discrete-state-event-driven2023.md) | 10.1109/JESTPE.2023.3266348 |
 | 2023 | `F5D8K2X9` | [Fast DC Charging Infrastructures for Electric Vehicles: Overview of Technologies, Standards, and Challenges](papers/F5D8K2X9-franzese-2023-fast-dc-charging-infrastructures-electric-vehicles-overview-technologies.md) | 10.1109/TTE.2023.3239224 |
 | 2023 | `2ZKZGNBR` | [FPGA-Based Hardware-in-the-Loop (HIL) Emulation of Power Electronics Circuit Using Device-Level Behavioral Modeling](papers/2ZKZGNBR-baghdadi-2023-fpga-hardware-loop-hil.md) | 10.3390/designs7050115 |
+| 2023 | `F2HU8FFA` | [From Graph Theory to Graph Neural Networks (GNNs): The Opportunities of GNNs in Power Electronics](papers/F2HU8FFA-li-2023-gnn-opportunities-power-electronics.md) | 10.1109/ACCESS.2023.3345795 |
 | 2023 | `IH3ZEJ96` | [Harmonic State-Space Modeling and Closed-Loop Control of Single-Stage High-Frequency Isolated DC–AC Converter](papers/IH3ZEJ96-wang-2023-harmonic-state-space-modeling-closed-loop-control-single.md) | 10.1109/TIE.2023.3281682 |
 | 2023 | `6JSNDWH8` | [HGBO-DSE: Hierarchical GNN and Bayesian Optimization based HLS Design Space Exploration](papers/6JSNDWH8-hgbo-dse-hls.md) | 10.1109/icfpt59805.2023.00017 |
 | 2023 | `KMA5XUKW` | [Impedance Reshaping Method of DFIG System Based on Compensating Rotor Current Dynamic to Eliminate PLL Influence](papers/KMA5XUKW-xiong-2023-impedance-reshaping-method-dfig-system-compensating-rotor-current.md) | 10.1109/TPEL.2023.3346042 |
@@ -376,7 +377,6 @@
 | 2023 | `5EF8STIQ` | [Universal Equivalent Model for Real-Time CPU/FPGA Co-Simulation of Hybrid Cascaded Multilevel Converters](papers/5EF8STIQ-bieber-2023.md) | 10.1109/ACCESS.2023.3235272 |
 | 2023 | `3E2NUM8I` | [Using Dynamic Phasors To Model and Analyze Selective Harmonic Compensated Single-Phase Grid-Forming Inverter Connected to Nonlinear and Resistive Loads](papers/3E2NUM8I-nwaneto-2023-using-dynamic-phasors-to-model-and-analyze-selective-harmonic-compensated.md) | 10.1109/tia.2023.3282925 |
 | 2023 | `K35MHEVT` | [VSC Converter Real-time Simulation Modeling Method Research and FPGA Implementation](papers/K35MHEVT-fan-2023-vsc-converter-real-time.md) | 10.1109/pandafpe57779.2023.10140437 |
-| 2023 | `F2HU8FFA` | [从图论到图神经网络：GNN 在电力电子中的机会](papers/F2HU8FFA-li-2023-gnn-opportunities-power-electronics.md) | 10.1109/ACCESS.2023.3345795 |
 | 2023 | `3PWIK7BV` | [基于 FPGA 的电力电子系统电磁暂态实时仿真通用解算器](papers/3PWIK7BV-zhou-bin-ji-yu-fpgade-dian-li-dian-zi-xi-tong-dian-ci-zan-tai-shi-shi-fang-zhen-tong-yong-jie-suan-qi2023.md) | 10.19595/j.cnki.1000-6753.tces.220918 |
 | 2023 | `EIT34EP6` | [面向多FPGA实时仿真器的资源优化配置方法](papers/EIT34EP6-fu-2023-multi-fpga-resource-optimization.md) | 10.7500/AEPS20221031016 |
 | 2022 | `CTE2V4RE` | [A Deep Learning-Based Modeling of a 270 V-to-28 V DC-DC Converter Used in More Electric Aircrafts](papers/CTE2V4RE-duenas-2022-a-deep-learning-based-modeling-of-a-270-v-to-28-v-dc-dc-converter-used-in.md) | 10.1109/TPEL.2021.3098468 |
