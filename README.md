@@ -275,7 +275,7 @@
 | 2024 | `MV8DDCNF` | [An Impulse Equivalent VSC Model for Large Power Grids Containing Multiple Converters](papers/MV8DDCNF-impulse-equivalent-vsc.md) | 10.1088/1742-6596/2774/1/012037 |
 | 2024 | `WJ2XGA3M` | [Analysis of Transfer Learning for Output Impedance Estimation of Power Electronics Converters](papers/WJ2XGA3M-zilio-2024-transfer-learning-output-impedance.md) | 10.1109/ecce55643.2024.10861445 |
 | 2024 | `XRBQDSWV` | [Automatically optimized component model computation for power system simulation on GPU](papers/XRBQDSWV-mittenbuehler-2024-auto-opt-gpu-sim.md) | 10.1016/j.epsr.2024.110740 |
-| 2024 | `IF3NEUQM` | [Cascade: An Application Pipelining Toolkit for Coarse-Grained Reconfigurable Arrays](papers/IF3NEUQM-melchert-2024-cascade-cgra-pipelining.md) | — |
+| 2024 | `IF3NEUQM` | [Cascade: An Application Pipelining Toolkit for Coarse-Grained Reconfigurable Arrays](papers/IF3NEUQM-melchert-2024-cascade-cgra-pipelining.md) | 10.1109/tcad.2024.3390542 |
 | 2024 | `64FITWZB` | [Circuit Dynamics Prediction via Graph Neural Network & Graph Framework Integration: Three Phase Inverter Case Study](papers/64FITWZB-khamis-agamy-2024-gnn-three-phase-inverter.md) | 10.1109/ojpel.2024.3416195 |
 | 2024 | `K7VW84V3` | [Circuit topology aware GNN-based multi-variable model for DC-DC converters dynamics prediction in CCM and DCM](papers/K7VW84V3-khamis-agamy-2024-topology-aware-gnn-converter-dynamics.md) | 10.1007/s00521-024-10293-0 |
 | 2024 | `UXWRM3U7` | [Comparative Modeling and Analysis of EMT and Phasor RMS Grid-Forming Converters Under Different Power System Dynamics](papers/UXWRM3U7-favuzza-comparative-modeling-analysis2023.md) | 10.1109/tia.2023.3339108 |
