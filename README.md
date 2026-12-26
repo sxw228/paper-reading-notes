@@ -556,7 +556,6 @@
 | 2015 | `8TURMRQG` | [Adam: A Method for Stochastic Optimization](papers/8TURMRQG-kingma-2014-adam-stochastic-optimization.md) | 10.48550/arxiv.1412.6980 |
 | 2015 | `G7MWPVIS` | [FPGA-Based Detailed Real-Time Simulation of Power Converters and Electric Machines for EV HIL Applications](papers/G7MWPVIS-herrera-fpgabased-detailed2015.md) | 10.1109/TIA.2014.2350074 |
 | 2015 | `3EZ2PA2B` | [Multivariable Droop Control of Synchronous Current Converters in Weak Grids/Microgrids With Decoupled dq-Axes Currents](papers/3EZ2PA2B-ashabani-2015-multivariable-droop-control-synchronous.md) | 10.1109/tsg.2015.2392373 |
-| 2015 | `XFCSIJAJ` | [Parallel Scheduling of Task Trees with Limited Memory](papers/XFCSIJAJ-eyraud-dubois-2015-task-trees-limited-memory.md) | — |
 | 2015 | `CTQUEIHA` | [Real-Time Simulation of MMCs Using CPU and FPGA](papers/CTQUEIHA-saad-real-time-simulation-mmcs2013a.md) | 10.1109/TPEL.2013.2282600 |
 | 2015 | `Z36387C2` | [Real-Time Simulation Technologies for Power Systems Design, Testing, and Analysis](papers/Z36387C2-omarfaruque-real-time-simulation-technologies2015.md) | 10.1109/jpets.2015.2427370 |
 | 2015 | `HQ36QJRB` | [The Limitations of Digital Simulation and the Advantages of PHIL Testing in Studying Distributed Generation Provision of Ancillary Services](papers/HQ36QJRB-kotsampopoulos-limitations-digital-simulation2015a.md) | 10.1109/TIE.2015.2414899 |
@@ -566,6 +565,7 @@
 | 2014 | `2TKT64RA` | [Hardware Emulation Building Blocks for Real-Time Simulation of Large-Scale Power Grids](papers/2TKT64RA-chen-hardware-emulation-building2013a.md) | 10.1109/TII.2013.2243742 |
 | 2014 | `LEC7ZLHR` | [Latency-Based Approach to the Simulation of Large Power Electronics Systems](papers/LEC7ZLHR-benigni-2014-latency-simulation-large-power.md) | 10.1109/tpel.2013.2274175 |
 | 2014 | `7AIG3J5M` | [On the Use of Real-Time Simulation Technology in Smart Grid Research and Development](papers/7AIG3J5M-dufour-use-real-time-simulation2014a.md) | 10.1109/tia.2014.2315507 |
+| 2014 | `XFCSIJAJ` | [Parallel scheduling of task trees with limited memory](papers/XFCSIJAJ-eyraud-dubois-2015-task-trees-limited-memory.md) | 10.1145/2779052 |
 | 2014 | `BHV5NM47` | [基于 FPGA 的配电网暂态实时仿真研究(一)：功能模块实现](papers/BHV5NM47-wang-cheng-shan-ji-yu-fpgade-pei-dian-wang-zan-tai-shi-shi-fang-zhen-yan-jiu-yi-gong-neng-mo-kuai-shi-xian2014.md) | 10.13334/j.0258-8013.pcsee.2014.01.019 |
 | 2014 | `7CPE3YEM` | [基于FPGA 的配电网暂态实时仿真研究(二)：系统架构与算例验证](papers/7CPE3YEM-wang-cheng-shan-ji-yu-fpgade-pei-dian-wang-zan-tai-shi-shi-fang-zhen-yan-jiu-er-xi-tong-jia-gou-yu-suan-li-yan-zheng2014.md) | 10.13334/j.0258-8013.pcsee.2014.04.015 |
 | 2014 | `V3IYP9LS` | [基于传输线分网的并行多速率电磁暂态仿真算法](papers/V3IYP9LS-mu-qing-ji-yu-chuan-shu-xian-fen-wang-de-bing-xing-duo-su-lu-dian-ci-zan-tai-fang-zhen-suan-fa2014.md) | 10.7500/AEPS20130221001 |
