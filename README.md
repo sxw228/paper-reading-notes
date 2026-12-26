@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（594）
+## 全部精读卡（595）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -555,6 +555,7 @@
 | 2012 | `2DGZK4WE` | [Power System Simulation Algorithms for Parallel Computer Architectures](papers/2DGZK4WE-dufour-2012-power-system-simulation-algorithms.md) | 10.1109/pesgm.2012.6344986 |
 | 2011 | `PHUPVIVA` | [A Combined State-Space Nodal Method for the Simulation of Power System Transients](papers/PHUPVIVA-dufour-2011-state-space-nodal.md) | 10.1109/TPWRD.2010.2090364 |
 | 2011 | `IQ3FF3TB` | [Massively Parallel Implementation of AC Machine Models for FPGA-Based Real-Time Simulation of Electromagnetic Transients](papers/IQ3FF3TB-matar-massively-parallel-implementation2010.md) | 10.1109/TPWRD.2010.2086499 |
+| 2011 | `GQ23B3MR` | [Sparse low-order interaction network underlies a highly correlated and learnable neural population code](papers/GQ23B3MR-ganmor-2011-sparse-low-order-interaction.md) | 10.1073/pnas.1019641108 |
 | 2011 | `HDU7A3A9` | [Ultralow-Latency Hardware-in-the-Loop Platform for Rapid Validation of Power Electronics Designs](papers/HDU7A3A9-majstorovic-ultralow-latency-hardwareinthe-loop-platform2011.md) | 10.1109/TIE.2011.2112318 |
 | 2010 | `P37EV2TG` | [A Megawatt-Scale Power Hardware-in-the-Loop Simulation Setup for Motor Drives](papers/P37EV2TG-steurer-megawatt-scale-power-hardwareinthe-loop2009.md) | 10.1109/TIE.2009.2036639 |
 | 2010 | `NK7GZT2W` | [Efficient Modeling of Modular Multilevel HVDC Converters (MMC) on Electromagnetic Transient Simulation Programs](papers/NK7GZT2W-gnanarathna-efficient-modeling-modular2010.md) | — |
