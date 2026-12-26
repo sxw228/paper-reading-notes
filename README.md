@@ -246,6 +246,7 @@
 | 2025 | `4QDDM3K2` | [The electromagnetic transient simulation acceleration algorithm based on delay mitigation of dynamic critical paths](papers/4QDDM3K2-guo-2025-electromagnetic-transient-simulation-acceleration.md) | 10.1186/s42162-025-00516-6 |
 | 2025 | `Z67CZFGI` | [Towards hydrogen-powered electric aircraft: Physics-informed machine learning based multi-domain modeling and real-time digital twin emulation on FPGA](papers/Z67CZFGI-zhang-2025-towards-hydrogen-powered-electric.md) | 10.1016/j.energy.2025.135451 |
 | 2025 | `MTD6NVL4` | [Transfer Learnable Physics-Informed Neural Network Surrogating Grid-Tied Inverters for Renewable Power System Simulation](papers/MTD6NVL4-yuan-2025-transfer-learnable-pinn.md) | 10.1109/TIE.2025.3613652 |
+| 2025 | `2QGPH7ZW` | [Transient Stability Analysis of Renewable Power Generations via VSC-HVDC](papers/2QGPH7ZW-zhou-2024-transient-stability-analysis-renewable-power-generations-via-vsc.md) | 10.1109/tie.2024.3476958 |
 | 2025 | `2ZWWBPPS` | [VeriOpt: PPA-Aware High-Quality Verilog Generation via Multi-Role LLMs](papers/2ZWWBPPS-tasnia-2025-veriopt-ppa-verilog.md) | 10.1109/ICCAD66269.2025.11240771 |
 | 2025 | `VMA4QLDG` | [wa-hls4ml: A Benchmark and Surrogate Models for hls4ml Resource and Latency Estimation](papers/VMA4QLDG-hawks-2025-wa-hls4ml.md) | 10.48550/arxiv.2511.05615 |
 | 2025 | `5CT7KTF3` | [万兆以太网高带宽低延迟接口的 FPGA 轻量化设计](papers/5CT7KTF3-song-2025-10gbe-fpga-interface.md) | 10.20193/j.ices2097-4191.2025.0020 |
@@ -309,7 +310,6 @@
 | 2024 | `P93T3JQ8` | [Splitting State-Space Method for Converter-Integrated Power Systems EMT Simulations](papers/P93T3JQ8-fu-2025-splitting-state-space-method-converter-integrated.md) | 10.1109/tpwrd.2024.3514294 |
 | 2024 | `43HISH3I` | [Temporal Modeling for Power Converters With Physics-in-Architecture Recurrent Neural Network](papers/43HISH3I-li-2024-temporal-modeling-power-converters-physics-architecture-recurrent-neural.md) | 10.1109/TIE.2024.3352119 |
 | 2024 | `AS5V4T4Z` | [Topology-Aware Matrix Partitioning Method for FPGA Real-Time Simulation of Power Electronics Systems](papers/AS5V4T4Z-xu-2024-topology-aware-matrix-partitioning-method-fpga-real-time.md) | 10.1109/TIE.2023.3308137 |
-| 2024 | `2QGPH7ZW` | [Transient Stability Analysis of Renewable Power Generations via VSC-HVDC](papers/2QGPH7ZW-zhou-2024-transient-stability-analysis-renewable-power-generations-via-vsc.md) | 10.1109/TIE.2024.3476958 |
 | 2024 | `EKMVSPPZ` | [基于FPGA的新能源低压直流配电系统暂态实时仿真研究](papers/EKMVSPPZ-2024-fpga-lvdc-distribution-realtime-sim.md) | 10.19595/j.cnki.1000-6753.tces.231035 |
 | 2024 | `VNMA2TC9` | [电力电子换流器无延时解耦并行仿真模型](papers/VNMA2TC9-xu-ming-wang-dian-li-dian-zi-huan-liu-qi-wu-yan-shi-jie-ou-bing-xing-fang-zhen-mo-xing2024.md) | 10.3969/j.issn.1001-0505.2024.05.028 |
 | 2023 | `B5UM632K` | [A Dual-Active Bridge Converter With a Wide Output Voltage Range (200–1000 V) for Ultrafast DC-Connected EV Charging Stations](papers/B5UM632K-zayed-2023-dual-active-bridge-converter-wide-output-voltage-range.md) | — |
