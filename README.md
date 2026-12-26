@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（580）
+## 全部精读卡（581）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -406,6 +406,7 @@
 | 2021 | `ZZ7QBXK3` | [Current-Source Solid-State DC Transformer Integrating LVDC Microgrid, Energy Storage, and Renewable Energy Into MVDC Grid](papers/ZZ7QBXK3-zheng-2021-current-source-solid-state-dc-transformer-integrating-lvdc-microgrid-energy.md) | 10.1109/TPEL.2021.3101482 |
 | 2021 | `G4HJD7JE` | [Determination of Optimal Shift Frequency for Shifted Frequency-Based Simulation](papers/G4HJD7JE-gao-2021-determination-of-optimal-shift-frequency-for-shifted-frequency-based.md) | 10.1109/TPWRS.2021.3076829 |
 | 2021 | `9B3XAXXH` | [Discrete State Event-Driven Simulation Approach With a State-Variable-Interfaced Decoupling Strategy for Large-Scale Power Electronics Systems](papers/9B3XAXXH-shi-2020-discrete-state-event-driven.md) | 10.1109/tie.2020.3044804 |
+| 2021 | `3VUS54M4` | [Dynamic equivalent modeling for power converter based on LSTM neural network in wide operating range](papers/3VUS54M4-li-2021-dynamic-equivalent-modeling-power.md) | 10.1016/j.egyr.2021.01.041 |
 | 2021 | `Z2ZQDR9T` | [Embedding an Electrical System Real-Time Simulator with Floating-Point Arithmetic in a Field Programmable Gate Array](papers/Z2ZQDR9T-queiroz-2021.md) | — |
 | 2021 | `9I789BDQ` | [Equality Saturation for Tensor Graph Superoptimization](papers/9I789BDQ-tensat-tensor-graph-superoptimization.md) | — |
 | 2021 | `2JDC4NQ2` | [FPGA-Based Submicrosecond-Level Real-Time Simulation of Solid-State Transformer With a Switching Frequency of 50 kHz](papers/2JDC4NQ2-xu-fpgabased-submicrosecond-level-real-time2020b.md) | 10.1109/JESTPE.2020.3037233 |
