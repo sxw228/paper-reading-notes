@@ -479,7 +479,7 @@
 | 2020 | `EHD7DPIP` | [Modeling Power Electronic Converters Using A Method Based on Long-Short Term Memory (LSTM) Networks](papers/EHD7DPIP-qashqai-2020-modeling-power-electronic-converters.md) | 10.1109/iecon43393.2020.9255375 |
 | 2020 | `ML85K3RJ` | [Multi-FPGA Communication Interface for Electric Circuit Co-Simulation](papers/ML85K3RJ-lemaire-2020-multi-fpga-communication-interface.md) | 10.1109/EPEC48502.2020.9319909 |
 | 2020 | `WSWEB4XQ` | [Multi-Rate Real-Time Simulation Method Based on the Norton Equivalent](papers/WSWEB4XQ-zhu-multi-rate-real-time-simulation2020b.md) | 10.3390/en13174562 |
-| 2020 | `GFMQBWWJ` | [Parallel-in-Time Object-Oriented Electromagnetic Transient Simulation of Power Systems](papers/GFMQBWWJ-cheng-parallelin-time-object-oriented-electromagnetic2020.md) | 10.1109/OAJPE.2020.3012636 |
+| 2020 | `GFMQBWWJ` | [Parallel-in-Time Object-Oriented Electromagnetic Transient Simulation of Power Systems](papers/GFMQBWWJ-cheng-parallelin-time-object-oriented-electromagnetic2020.md) | 10.1109/oajpe.2020.3012636 |
 | 2020 | `4FG4XQ9E` | [Power Electronic Converter Based Flexible Transmission Line Emulation](papers/4FG4XQ9E-dutta-power-electronic-converter2020.md) | 10.1109/TIE.2019.2922940 |
 | 2020 | `9C62Z4RV` | [Real-Time Hardware-in-the-Loop Emulation of High-Speed Rail Power System With SiC-Based Energy Conversion](papers/9C62Z4RV-liang-real-time-hardwareinthe-loop-emulation2020.md) | 10.1109/access.2020.3006904 |
 | 2020 | `YRXGNX4M` | [Real-Time Simulation of Power Electronic Systems Based on Predictive Behavior](papers/YRXGNX4M-liu-real-time-simulation-power2020.md) | 10.1109/TIE.2019.2941135 |
