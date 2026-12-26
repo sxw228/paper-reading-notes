@@ -308,6 +308,7 @@
 | 2024 | `MRR5H86Z` | [PI-Controlled Variable Time-Step Power System Simulation Using an Adaptive Order Differential Transformation Method](papers/MRR5H86Z-huang-2024-pi-controlled-variable-time-step-power-system-simulation.md) | 10.1109/tpwrs.2024.3361442 |
 | 2024 | `BW52PZPI` | [PRBS-Based Impedance Measurement Tool for Stability Analysis of Black-Box EMT Models in PSCAD](papers/BW52PZPI-mohammed-2024-prbs-impedance-measurement-tool.md) | 10.1109/esmarta62850.2024.10638870 |
 | 2024 | `ED383DFP` | [Resource Dependency-Aware Scheduling for High-Level Synthesis with GNN and SDC](papers/ED383DFP-resource-dependency-hls-scheduling.md) | 10.1109/ICFPT64416.2024.11113459 |
+| 2024 | `6GGQ3HNF` | [Revisiting Power Systems Time-Domain Simulation Methods and Models](papers/6GGQ3HNF-lara-2023-revisiting-power-systems-time-domain-simulation-methods-and-models.md) | 10.1109/tpwrs.2023.3303291 |
 | 2024 | `ARHCXPXV` | [Scaling Program Synthesis Based Technology Mapping with Equality Saturation](papers/ARHCXPXV-scaling-technology-mapping-equality-saturation.md) | — |
 | 2024 | `SX8S4SN6` | [Shifted frequency analysis based, faster-than-real-time simulation of power systems on graphics processing unit](papers/SX8S4SN6-zhang-2024-sfa-gpu-faster-realtime.md) | 10.1016/j.ijepes.2024.110014 |
 | 2024 | `P93T3JQ8` | [Splitting State-Space Method for Converter-Integrated Power Systems EMT Simulations](papers/P93T3JQ8-fu-2025-splitting-state-space-method-converter-integrated.md) | 10.1109/tpwrd.2024.3514294 |
@@ -363,7 +364,6 @@
 | 2023 | `CKMGIXXY` | [Real-Time HIL Emulation of DRM With Machine Learning Accelerated WBG Device Models](papers/CKMGIXXY-zhang-real-time-hilemulation2023.md) | 10.1109/OJPEL.2023.3297449 |
 | 2023 | `V3WCSDRH` | [Recurrent Equilibrium Networks: Flexible Dynamic Models with Guaranteed Stability and Robustness](papers/V3WCSDRH-revay-2024-recurrent-equilibrium-networks.md) | 10.1109/TAC.2023.3294101 |
 | 2023 | `V6Z6HNCB` | [Recursive Multi-Channel Prony for PMU](papers/V6Z6HNCB-khodaparast-2023-recursive-multi-channel-prony-pmu.md) | 10.1109/TPWRD.2023.3335999 |
-| 2023 | `6GGQ3HNF` | [Revisiting Power Systems Time-Domain Simulation Methods and Models](papers/6GGQ3HNF-lara-2023-revisiting-power-systems-time-domain-simulation-methods-and-models.md) | 10.1109/TPWRS.2023.3303291 |
 | 2023 | `NIXIUIRE` | [SEER: Super-Optimization Explorer for HLS using E-graph Rewriting with MLIR](papers/NIXIUIRE-seer-egraph-hls.md) | 10.1145/3620665.3640392 |
 | 2023 | `8RWZG7SG` | [Sinusoidal Phase Shift Modulation for V2H Operational Mode in Current-Fed Bidirectional Onboard Charger](papers/8RWZG7SG-kumar-2023-sinusoidal-phase-shift-modulation-for-v2h-operational-mode-in-current-fed.md) | 10.1109/TTE.2023.3298819 |
 | 2023 | `II8SW5CP` | [Sparse solver application for parallel real-time electromagnetic transient simulations](papers/II8SW5CP-bruned-2023-sparse-solver-application-parallel.md) | 10.1016/j.epsr.2023.109585 |
