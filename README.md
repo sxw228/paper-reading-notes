@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（584）
+## 全部精读卡（585）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -410,6 +410,7 @@
 | 2021 | `3VUS54M4` | [Dynamic equivalent modeling for power converter based on LSTM neural network in wide operating range](papers/3VUS54M4-li-2021-dynamic-equivalent-modeling-power.md) | 10.1016/j.egyr.2021.01.041 |
 | 2021 | `Z2ZQDR9T` | [Embedding an Electrical System Real-Time Simulator with Floating-Point Arithmetic in a Field Programmable Gate Array](papers/Z2ZQDR9T-queiroz-2021.md) | — |
 | 2021 | `9I789BDQ` | [Equality Saturation for Tensor Graph Superoptimization](papers/9I789BDQ-tensat-tensor-graph-superoptimization.md) | — |
+| 2021 | `NHGHWWCH` | [Feasibility of Black-Box Time Domain Modeling of Single-Phase Photovoltaic Inverters Using Artificial Neural Networks](papers/NHGHWWCH-kaufhold-2021-feasibility-black-box-time.md) | 10.3390/en14082118 |
 | 2021 | `2JDC4NQ2` | [FPGA-Based Submicrosecond-Level Real-Time Simulation of Solid-State Transformer With a Switching Frequency of 50 kHz](papers/2JDC4NQ2-xu-fpgabased-submicrosecond-level-real-time2020b.md) | 10.1109/JESTPE.2020.3037233 |
 | 2021 | `4YX5P2LG` | [GRU and LSTM Comparison for Black-Box Modeling of Power Electronic Converters](papers/4YX5P2LG-qashqai-2021-gru-lstm-comparison-black.md) | 10.1109/IECON48115.2021.9589609 |
 | 2021 | `N9E5UDFK` | [Hardware-in-the-Loop and Digital Control Techniques Applied to Single-Phase PFC Converters](papers/N9E5UDFK-lamo-2021.md) | 10.3390/electronics10131563 |
