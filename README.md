@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（634）
+## 全部精读卡（635）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -402,6 +402,7 @@
 | 2022 | `93K77JMM` | [Feasibility Study of Neural ODE and DAE Modules for Power System Dynamic Component Modeling](papers/93K77JMM-xiao-2022-feasibility-study-of-neural-ode-and-dae-modules-for-power-system-dynamic.md) | 10.1109/tpwrs.2022.3194570 |
 | 2022 | `QFHAXC9H` | [From C/C++ Code to High-Performance Dataflow Circuits](papers/QFHAXC9H-dynamic-dataflow-hls.md) | 10.1109/TCAD.2021.3105574 |
 | 2022 | `CV2X2APN` | [Graph Neural Networks for High-Level Synthesis Design Space Exploration](papers/CV2X2APN-gnn-hls-dse.md) | 10.1145/3570925 |
+| 2022 | `NC5SKSIT` | [Hardware-In-the-Loop Simulation of a High Frequency Interleaved Converter based on a Low-Cost FPGA Platform](papers/NC5SKSIT-robert-2022-hardware-loop-simulation-high.md) | 10.1109/iecon49645.2022.9968950 |
 | 2022 | `4D3SE52Z` | [Hardware-in-the-Loop Simulations: A Historical Overview of Engineering Challenges](papers/4D3SE52Z-mihalic-hardwareinthe-loop-simulations-historical2022a.md) | 10.3390/electronics11152462 |
 | 2022 | `DTKJJEP8` | [HDagg: Hybrid Aggregation of Loop-carried Dependence Iterations in Sparse Matrix Computations](papers/DTKJJEP8-hdagg-sparse-dag-aggregation.md) | 10.1109/IPDPS53621.2022.00121 |
 | 2022 | `HR69NSK4` | [Hybrid Parallel-in-Time-and-Space Transient Stability Simulation of Large-Scale AC/DC Grids](papers/HR69NSK4-cheng-2022-hybrid-parallel-in-time-and-space-transient-stability-simulation-of-large.md) | 10.1109/tpwrs.2022.3153450 |
