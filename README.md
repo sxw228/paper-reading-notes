@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（624）
+## 全部精读卡（625）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -163,6 +163,7 @@
 | 2025 | `6PJE7G7J` | [Digital Twin-Based Online Health Monitoring of Power Electronics Systems With Self-Evolving Compensators and Improved Parameter Identification Capability](papers/6PJE7G7J-liu-2025-digital-twin-online-health.md) | 10.1109/jestpe.2024.3495017 |
 | 2025 | `ZT7XG5D8` | [Discretized Impedance-Based Modeling of Converter-Interfaced Energy Resources for State-Variable-Based Real-Time EMT Simulators](papers/ZT7XG5D8-vahabzadeh-2025-discretized-impedance-modeling-converter.md) | 10.1109/OJPEL.2024.3525019 |
 | 2025 | `K4ZDH8U5` | [Dropout Kolmogorov–Arnold Networks: A Novel Data-Driven Impedance Modeling Approach for Voltage-Source Converters](papers/K4ZDH8U5-ali-2025-dropout-kolmogorovarnold-networks-data.md) | 10.1109/ojpel.2025.3556430 |
+| 2025 | `MKQTET6P` | [Dynamic State Estimation in Power Electronics-Dominated Grids Using a Digital Twin Approach](papers/MKQTET6P-idrisov-2025-dynamic-state-estimation-power.md) | 10.1109/access.2025.3554258 |
 | 2025 | `B9CEUDKD` | [Electromagnetic Oscillation Stabilizer for Large-Scale Power Electronics-Dominated Power Systems in LTP Framework - Part I: Functional Derivative-Based Measures of Modal Controllability and Observability](papers/B9CEUDKD-du-2025-electromagnetic-oscillation-stabilizer-large-scale-power.md) | — |
 | 2025 | `472N844P` | [Electromagnetic Oscillation Stabilizer for Large-Scale Power Electronics-Dominated Power Systems in LTP Framework–Part II: Generalized Periodic Stabilization Control and Design](papers/472N844P-du-2025-electromagnetic-oscillation-stabilizer-large-scale-power.md) | 10.1109/TPEL.2025.3588607 |
 | 2025 | `UT6F8MTW` | [Electromagnetic Transient Simulation of Large-Scale Inverter-Based Resources With High-Granularity](papers/UT6F8MTW-choi-2025-high-granularity-ibr-emt-simulation.md) | 10.1109/OAJPE.2025.3615786 |
