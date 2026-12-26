@@ -43,7 +43,7 @@
 | 2026 | `GD4BIV7G` | [Agentic Chip Design: A Survey of Architectures, Design Methodologies, and Evaluation](papers/GD4BIV7G-xing-2026-agentic-chip-design-survey.md) | — |
 | 2026 | `RFDSJ7GH` | [Agentic HiL: A Multi-Agent LLM Framework for Autonomous Generation of FPGA-based Real-Time Power Electronics Simulators](papers/RFDSJ7GH-sui-2026-agentic-hil-fpga-simulators.md) | — |
 | 2026 | `HKPGGK9D` | [AI-Enhanced and Data-Driven Reduced-Order Modeling for the EMT Simulation of IBR-based Networks](papers/HKPGGK9D-dango-2026-ai-rom-emt-ibr-networks.md) | 10.1109/CCECE68150.2026.11609996 |
-| 2026 | `XWQDCAZE` | [AnalogAgent: Self-Improving Analog Circuit Design Automation with LLM Agents](papers/XWQDCAZE-bao-2026-analogagent-self-improving-design.md) | — |
+| 2026 | `XWQDCAZE` | [AnalogAgent: Self-Improving Analog Circuit Design Automation with LLM Agents](papers/XWQDCAZE-bao-2026-analogagent-self-improving-design.md) | 10.1145/3770855.3818993 |
 | 2026 | `WZB7TMTK` | [AutoSizer: Automatic Sizing of Analog and Mixed-Signal Circuits via Large Language Model (LLM) Agents](papers/WZB7TMTK-yu-2026-autosizer-circuit-sizing-agents.md) | 10.48550/arxiv.2602.02849 |
 | 2026 | `VP6VKQWK` | [Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis](papers/VP6VKQWK-yan-2026-credibility-llm-hls-dse.md) | 10.1145/3871844 |
 | 2026 | `KUVBSRAP` | [Co-simulation and compensation method for parallel simulation of electromagnetic transients](papers/KUVBSRAP-bruned-2026-co-simulation-compensation.md) | 10.1016/j.epsr.2025.112312 |
