@@ -552,6 +552,7 @@
 | 2016 | `THZ43DMB` | [Temporal Convolutional Networks: A Unified Approach to Action Segmentation](papers/THZ43DMB-lea-2016-temporal-convolutional-networks-unified.md) | 10.1007/978-3-319-49409-8_7 |
 | 2015 | `BNFRNR38` | [A General Framework for FPGA-Based Real-Time Emulation of Electrical Machines for HIL Applications](papers/BNFRNR38-tavana-general-framework-fpgabased2014a.md) | 10.1109/tie.2014.2361314 |
 | 2015 | `GAMCUNPR` | [A Network Tearing Technique for FPGA-Based Real-Time Simulation of Power Converters](papers/GAMCUNPR-ould-bachir-network-tearing-technique2015.md) | 10.1109/TIE.2014.2365752 |
+| 2015 | `K7FGD3VE` | [A Parallel Approach to Real-Time Simulation of Power Electronics Systems](papers/K7FGD3VE-benigni-parallel-approach-real-time2014.md) | 10.1109/tpel.2014.2361868 |
 | 2015 | `8TURMRQG` | [Adam: A Method for Stochastic Optimization](papers/8TURMRQG-kingma-2014-adam-stochastic-optimization.md) | 10.48550/arxiv.1412.6980 |
 | 2015 | `G7MWPVIS` | [FPGA-Based Detailed Real-Time Simulation of Power Converters and Electric Machines for EV HIL Applications](papers/G7MWPVIS-herrera-fpgabased-detailed2015.md) | 10.1109/TIA.2014.2350074 |
 | 2015 | `3EZ2PA2B` | [Multivariable Droop Control of Synchronous Current Converters in Weak Grids/Microgrids With Decoupled dq-Axes Currents](papers/3EZ2PA2B-ashabani-2015-multivariable-droop-control-synchronous.md) | 10.1109/tsg.2015.2392373 |
@@ -559,7 +560,6 @@
 | 2015 | `CTQUEIHA` | [Real-Time Simulation of MMCs Using CPU and FPGA](papers/CTQUEIHA-saad-real-time-simulation-mmcs2013a.md) | 10.1109/TPEL.2013.2282600 |
 | 2015 | `Z36387C2` | [Real-Time Simulation Technologies for Power Systems Design, Testing, and Analysis](papers/Z36387C2-omarfaruque-real-time-simulation-technologies2015.md) | 10.1109/jpets.2015.2427370 |
 | 2015 | `HQ36QJRB` | [The Limitations of Digital Simulation and the Advantages of PHIL Testing in Studying Distributed Generation Provision of Ancillary Services](papers/HQ36QJRB-kotsampopoulos-limitations-digital-simulation2015a.md) | 10.1109/TIE.2015.2414899 |
-| 2014 | `K7FGD3VE` | [A Parallel Approach to Real-Time Simulation of Power Electronics Systems](papers/K7FGD3VE-benigni-parallel-approach-real-time2014.md) | 10.1109/TPEL.2014.2361868 |
 | 2014 | `H3W376GN` | [Direct Interfacing of Dynamic Average Models of Line-Commutated Rectifier Circuits in Nodal Analysis EMTP-Type Solution](papers/H3W376GN-chiniforoosh-direct-interfacing-dynamic2014.md) | 10.1109/tcsi.2013.2290830 |
 | 2014 | `FH7UMV8X` | [Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling](papers/FH7UMV8X-chung-2014-empirical-evaluation-gated-recurrent.md) | 10.48550/arxiv.1412.3555 |
 | 2014 | `25FW7XW4` | [FPGA-Based Real-Time Simulation of a DC/DC Converter](papers/25FW7XW4-deter-2014-fpga-real-time-dcdc-converter.md) | 10.1365/s38314-014-0236-8 |
