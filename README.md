@@ -80,7 +80,7 @@
 | 2026 | `Z2I58IU8` | [Integrating Multi-Neural DAE Experts Into Power System Dynamic Component Modeling for EMTP-Type Simulation](papers/Z2I58IU8-zhou-2026-multi-neural-dae-emtp.md) | 10.1109/TPWRS.2026.3685924 |
 | 2026 | `6BPQ9TJX` | [Interpolation-Free Hybrid Bergeron–π Line Model with Accurate Zero-Sequence Impedance](papers/6BPQ9TJX-zou-2026-hybrid-bergeron-pi-zim.md) | 10.3390/en19051164 |
 | 2026 | `EJ8F4TY7` | [LLMs and Agentic AI Systems for Smart Grids: A Tutorial on Architectures and Applications](papers/EJ8F4TY7-rojas-2026-agentic-ai-smart-grids-tutorial.md) | 10.48550/arxiv.2607.18147 |
-| 2026 | `R4F8A86N` | [Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks](papers/R4F8A86N-zhang-2026-long-horizon-analog-design-bench.md) | — |
+| 2026 | `R4F8A86N` | [Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks](papers/R4F8A86N-zhang-2026-long-horizon-analog-design-bench.md) | 10.48550/arxiv.2609.33356 |
 | 2026 | `HQQHEMP5` | [Lotus: A Multi-FPGA Task Dataflow Architecture to Accelerate Cycle-Level Simulation](papers/HQQHEMP5-lotus-multi-fpga-task-dataflow.md) | 10.1109/ISCA66397.2026.00129 |
 | 2026 | `EY822HYI` | [Matrix Low-dimensional Qubit Casting Based Quantum Electromagnetic Transient Network Simulation Program](papers/EY822HYI-lou-2026-matrix-low-dimensional-qubit-casting-quantum.md) | 10.1109/TQE.2026.3712782 |
 | 2026 | `BUZUVJV4` | [ModSolAgent: Automated Finite Element Code Generation for Abaqus via LLM-Based Agent](papers/BUZUVJV4-li-2026-modsolagent-abaqus.md) | 10.1109/TII.2026.3669495 |
