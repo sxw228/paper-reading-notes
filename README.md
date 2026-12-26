@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（677）
+## 全部精读卡（678）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -665,6 +665,7 @@
 | 2004 | `MZ722MSS` | [Node-splitting Approach Used for Network Partition and Parallel Processing in Electromagnetic Transient Simulation](papers/MZ722MSS-yu-2005-node-splitting-used-network.md) | 10.1109/icpst.2004.1460032 |
 | 2003 | `77RFV9T6` | [Real Time Network Simulation With PC-Cluster](papers/77RFV9T6-hollman-real-time-network2003.md) | 10.1109/TPWRS.2002.804917 |
 | 2002 | `42A52SIU` | [Real-Time PC-Based Simulator of Electric Systems and Drives](papers/42A52SIU-abourida-2003-real-time-pc-simulator.md) | 10.1109/apec.2002.989281 |
+| 2002 | `6KHK2GNK` | [Simulation of FACTS controllers using the MATLAB Power System Blockset and Hypersim real-time simulator](papers/6KHK2GNK-sybille-2003-simulation-facts-controllers-matlab.md) | 10.1109/pesw.2002.985048 |
 | 2001 | `SNNPM3J4` | [Latency Insertion Method (LIM) for the Fast Transient Simulation of Large Networks](papers/SNNPM3J4-schuttaine-2001-latency-insertion-lim-fast.md) | 10.1109/81.903190 |
 | 2000 | `ZKE3JAMD` | [Efficient and Accurate Representation of Asynchronous Network Structure Changing Phenomena in Digital Real Time Simulators](papers/ZKE3JAMD-strunz-efficient-accurate-representation2000.md) | 10.1109/59.867145 |
 | 2000 | `72JIPCV3` | [让线性递推算得更快：拆开共享依赖，再重组时间](papers/72JIPCV3-potkonjak-2000-fast-linear-feedback-computations.md) | — |
