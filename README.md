@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（637）
+## 全部精读卡（638）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -435,6 +435,7 @@
 | 2021 | `UU5787M5` | [A Multiport DC Solid-State Transformer for MVDC Integration Interface of Multiple Distributed Energy Sources and DC Loads in Distribution Network](papers/UU5787M5-zhuang-2021-a-multi-port-dc-solid-state-transformer-for-mvdc-integration-interface-of.md) | 10.1109/TPEL.2021.3105528 |
 | 2021 | `8ZJNQ5IW` | [A Novel Decoupling Control Approach for Improving Dynamic Performance and Stability of Multiple Grid-Connected Converters](papers/8ZJNQ5IW-zhang-2021-a-novel-decoupling-control-approach-for-improving-dynamic-performance-and.md) | 10.1109/TIE.2021.3116556 |
 | 2021 | `FPWIN5VD` | [A Review of Solid-State Circuit Breakers](papers/FPWIN5VD-2021-a-review-of-solid-state-circuit-breakers.md) | 10.1109/TPEL.2020.3003358 |
+| 2021 | `TN8II5N7` | [A Review on the Device-Level Real-Time Simulation of Power Electronic Converters: Motivations for Improving Performance](papers/TN8II5N7-bai-2021-review-device-level-real.md) | 10.1109/mie.2020.2989834 |
 | 2021 | `AMTY4M96` | [Accurate and Stable Hardware-in-the-Loop (HIL) Real-Time Simulation of Integrated Power Electronics and Power Systems](papers/AMTY4M96-lauss-accurate-stable-hardwareinthe-loop2021.md) | 10.1109/tpel.2020.3040071 |
 | 2021 | `XU9MUVXF` | [An Automated Semi–symbolic State Equation Generation Method for Simulation of Power Electronic Systems](papers/XU9MUVXF-yu-2021-an-automated-semi-symbolic-state-equation-generation-method-for-simulation-of.md) | 10.1109/TPEL.2020.3025785 |
 | 2021 | `48BGU93J` | [An Inverter Model Simulating Accurate Harmonics With Low Computational Burden for Electromagnetic Transient Simulations](papers/48BGU93J-horiuchi-inverter-model-simulating2020.md) | 10.1109/tpel.2020.3026721 |
