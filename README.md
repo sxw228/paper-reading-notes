@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（598）
+## 全部精读卡（599）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -47,6 +47,7 @@
 | 2026 | `WZB7TMTK` | [AutoSizer: Automatic Sizing of Analog and Mixed-Signal Circuits via Large Language Model (LLM) Agents](papers/WZB7TMTK-yu-2026-autosizer-circuit-sizing-agents.md) | — |
 | 2026 | `VP6VKQWK` | [Beyond Surrogate Accuracy: Credibility-Aware LLM-Guided Design Space Exploration for High-Level Synthesis](papers/VP6VKQWK-yan-2026-credibility-llm-hls-dse.md) | 10.1145/3871844 |
 | 2026 | `KUVBSRAP` | [Co-simulation and compensation method for parallel simulation of electromagnetic transients](papers/KUVBSRAP-bruned-2026-co-simulation-compensation.md) | 10.1016/j.epsr.2025.112312 |
+| 2026 | `SIQSFPQJ` | [Data-Oriented Parallel-in-Time Electromagnetic Transient Simulation of AC–DC Grid](papers/SIQSFPQJ-li-2026-data-oriented-parallel-time.md) | 10.1109/oajpe.2026.3684873 |
 | 2026 | `6DIE4586` | [Deadline-Deterministic Sparse Matrix Updates with Versioned Factor Banks for Real-Time Distribution Network EMT Simulation](papers/6DIE4586-zou-2026-versioned-factor-banks.md) | 10.3390/electronics15173934 |
 | 2026 | `ZCTMZQ9T` | [Decoupled Detailed Equivalent Model for Parallel and Multi-Rate EMT-Type Simulation of Modular Multilevel Converter With Battery Energy Storage](papers/ZCTMZQ9T-hatahet-2026-multirate-mmc-bess.md) | 10.1109/TPWRD.2025.3648650 |
 | 2026 | `D8DMBDGG` | [Deep Learning based Equivalent Electromagnetic Transient Model for Distribution Feeders with High Penetration of Distributed Energy Resources](papers/D8DMBDGG-cheng-2026-dl-equivalent-emt-der-feeders.md) | 10.1109/PESGM58988.2026.11693161 |
