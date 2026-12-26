@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（571）
+## 全部精读卡（572）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -244,6 +244,7 @@
 | 2024 | `TP3QHWN9` | [Constant-Parameter Average-Value Model of Power-Electronic Voltage-Source Converters With Direct Interface in Electromagnetic Transient Simulators](papers/TP3QHWN9-ebrahimi-2024-constant-parameter-average-value.md) | 10.1109/OJPEL.2024.3456729 |
 | 2024 | `NJZS88UA` | [Data-Driven Modeling of DC–DC Power Converters](papers/NJZS88UA-vera-2024-data-driven-modeling-dcdc.md) | 10.3390/electronics13193890 |
 | 2024 | `CS6KJKT3` | [Data-Light Physics-Informed Modeling for the Modulation Optimization of a Dual-Active-Bridge Converter](papers/CS6KJKT3-li-2024-data-light-physics-informed-modeling-modulation-optimization-dual.md) | — |
+| 2024 | `VF8VU72M` | [Deep Learning-Based Dynamic Modeling of Three-Phase Voltage Source Inverters](papers/VF8VU72M-subedi-2024-deep-learning-dynamic-modeling.md) | 10.1109/ecce55643.2024.10861015 |
 | 2024 | `T6QUXW9V` | [Deep Learning-Based Equivalent Modelling of Hybrid RES Plant for Efficient, Repetitive Power System Transient Stability Studies](papers/T6QUXW9V-radovanovic-2023-deep-learning-equivalent-modelling-hybrid-res-plant-efficient.md) | 10.1109/tpwrs.2023.3281498 |
 | 2024 | `TU5BENUB` | [Detailed Multi-Domain Modeling and Faster-Than-Real-Time Hardware Emulation of Small Modular Reactor for EMT Studies](papers/TU5BENUB-chen-2024-detailed-multi-domain-modeling-faster-than-real-time.md) | 10.1109/TEC.2024.3375256 |
 | 2024 | `BCAW29EC` | [Detailed Nonlinear Modeling and High-Fidelity Parallel Simulation of MMC With Embedded Energy Storage for Wind Farm Grid Integration](papers/BCAW29EC-shang-2024-gpu-mmc-ees-wind-farm.md) | 10.1109/oajpe.2024.3392246 |
