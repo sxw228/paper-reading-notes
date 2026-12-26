@@ -587,12 +587,12 @@
 | 2010 | `4WXTWIBC` | [Hardware-in-the-Loop Simulation of Power Electronic Systems Using Adaptive Discretization](papers/4WXTWIBC-faruque-hardwareinthe-loop-simulation-power2009.md) | 10.1109/TIE.2009.2036647 |
 | 2010 | `2H38QFKG` | [MATE Network Tearing Techniques for Multiprocessor Solution of Large Power System Networks](papers/2H38QFKG-tomim-2010-mate-network-tearing.md) | 10.1109/pes.2010.5590110 |
 | 2009 | `NNQJ9I74` | [Block Latency Insertion Method (Block-LIM) for Fast Transient Simulation of Tightly Coupled Transmission Lines](papers/NNQJ9I74-sekine-2009-block-latency-insertion-block.md) | 10.1109/isemc.2009.5284611 |
+| 2009 | `HZWN86RV` | [FPGA-Based Real-Time EMTP](papers/HZWN86RV-yuan-fpgabased-real-time-emtp2008.md) | 10.1109/tpwrd.2008.923392 |
 | 2009 | `SGWQSPGM` | [Multirate Analysis Method for a Power Electronic System by Circuit Partitioning](papers/SGWQSPGM-kato-2009-multirate-power-electronic-system.md) | 10.1109/tpel.2009.2030959 |
 | 2009 | `B5F7FGPC` | [Numerical Integration by the 2-Stage Diagonally Implicit Runge-Kutta Method for Electromagnetic Transient Simulations](papers/B5F7FGPC-noda-numerical-integration2-stage2008.md) | 10.1109/tpwrd.2008.923397 |
 | 2009 | `XZ4K553B` | [Parallel solution of large power system networks using the Multi-Area Thévenin Equivalents (MATE) algorithm](papers/XZ4K553B-tomim-2009-mate-parallel-solution.md) | 10.1016/J.IJEPES.2009.02.002 |
 | 2009 | `KZFHKZP7` | [Protection of Low-Voltage DC Microgrids](papers/KZFHKZP7-2009-protection-of-low-voltage-dc-microgrids.md) | 10.1109/TPWRD.2009.2016622 |
 | 2009 | `Z4RFE9X6` | [Simulation Tools for Electromagnetic Transients in Power Systems: Overview and Challenges](papers/Z4RFE9X6-mahseredjian-simulation-tools-electromagnetic2009a.md) | 10.1109/tpwrd.2008.2008480 |
-| 2008 | `HZWN86RV` | [FPGA-Based Real-Time EMTP](papers/HZWN86RV-yuan-fpgabased-real-time-emtp2008.md) | 10.1109/TPWRD.2008.923392 |
 | 2007 | `DSATQRHR` | [A Low-Cost Real-Time Hardware-in-the-Loop Testing Approach of Power Electronics Controls](papers/DSATQRHR-lu-low-cost-real-time-hardwareinthe-loop2007.md) | 10.1109/TIE.2007.892253 |
 | 2007 | `I4ZM9CCW` | [An Optimization-Enabled Electromagnetic Transient Simulation-Based Methodology for HVDC Controller Design](papers/I4ZM9CCW-filizadeh-optimization-enabled-electromagnetic-transient2007.md) | — |
 | 2007 | `939WIU94` | [Compatibility Path Based Binding Algorithm for Interconnect Reduction in High Level Synthesis](papers/939WIU94-kim-2007-compatibility-path-binding.md) | — |
