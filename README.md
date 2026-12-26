@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（599）
+## 全部精读卡（600）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -122,6 +122,7 @@
 | 2025 | `9Y7KA9KJ` | [A General Interface-Free Delayed Real-Time Simulation Method with A-Stability for Power Electronic Converters](papers/9Y7KA9KJ-xu-2025-interface-free-delayed-rt-sim.md) | 10.1109/TIE.2025.3563675 |
 | 2025 | `RI6H4AE3` | [A Generic Modeling Approach for Dual-Active-Bridge Converter Family via Topology Transferrable Networks](papers/RI6H4AE3-li-2025-generic-modeling-dab-family.md) | 10.1109/TIE.2024.3406858 |
 | 2025 | `6AXZCAXB` | [A Hierarchical Multiarea Hybrid Equivalent for Efficient Simulation of Scalable Power Electronics Systems](papers/6AXZCAXB-jin-2025-hierarchical-multiarea-hybrid-equivalent-efficient-simulation.md) | 10.1109/TPEL.2025.3586035 |
+| 2025 | `22EUBEF5` | [A Hybrid Method of Delay-Free Decoupling for Electromagnetic Transient Simulation of Wind Farms with DC-DC Collection System](papers/22EUBEF5-wang-2025-hybrid-delay-free-decoupling.md) | 10.1109/acfpe67232.2025.11450960 |
 | 2025 | `5GC6TK97` | [A Large Language Model-Based Framework for Generating Simulation Models of Power Systems](papers/5GC6TK97-llm-power-system-model-generation.md) | 10.1109/gtdasia60461.2025.11313242 |
 | 2025 | `MM68TRX5` | [A Lightweight Transformer-Based Approach for Real-Time Simulation of MOSFET Switching Transients](papers/MM68TRX5-chen-2025-lightweight-transformer-real-time.md) | 10.23919/icems66262.2025.11317353 |
 | 2025 | `NZTZ9UFK` | [A Network Partitioning Method for Real-Time Simulation of Power System Based on State-Space and Branch Cutting](papers/NZTZ9UFK-2025-network-partitioning-state-space-branch-cutting.md) | 10.1002/cta.4434 |
