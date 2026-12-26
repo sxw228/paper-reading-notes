@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（661）
+## 全部精读卡（662）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -609,6 +609,7 @@
 | 2014 | `XFCSIJAJ` | [Parallel scheduling of task trees with limited memory](papers/XFCSIJAJ-eyraud-dubois-2015-task-trees-limited-memory.md) | 10.1145/2779052 |
 | 2014 | `8XZHBRJ7` | [Research and Application of Small Time-step Simulation for MMC VSC-HVDC in RTDS](papers/8XZHBRJ7-ou-2014-research-application-small-time.md) | 10.1109/powercon.2014.6993901 |
 | 2014 | `AEC2R2EN` | [Single-Event Characterization of the 28 nm Xilinx Kintex-7 Field-Programmable Gate Array under Heavy Ion Irradiation](papers/AEC2R2EN-lee-2014-single-event-characterization-28.md) | 10.1109/redw.2014.7004595 |
+| 2014 | `ETU6VPA5` | [Soft error rate estimations of the Kintex-7 FPGA within the ATLAS Liquid Argon (LAr) Calorimeter](papers/ETU6VPA5-wirthlin-2014-soft-error-rate-estimations.md) | 10.1088/1748-0221/9/01/c01025 |
 | 2014 | `BHV5NM47` | [基于 FPGA 的配电网暂态实时仿真研究(一)：功能模块实现](papers/BHV5NM47-wang-cheng-shan-ji-yu-fpgade-pei-dian-wang-zan-tai-shi-shi-fang-zhen-yan-jiu-yi-gong-neng-mo-kuai-shi-xian2014.md) | 10.13334/j.0258-8013.pcsee.2014.01.019 |
 | 2014 | `7CPE3YEM` | [基于FPGA 的配电网暂态实时仿真研究(二)：系统架构与算例验证](papers/7CPE3YEM-wang-cheng-shan-ji-yu-fpgade-pei-dian-wang-zan-tai-shi-shi-fang-zhen-yan-jiu-er-xi-tong-jia-gou-yu-suan-li-yan-zheng2014.md) | 10.13334/j.0258-8013.pcsee.2014.04.015 |
 | 2014 | `V3IYP9LS` | [基于传输线分网的并行多速率电磁暂态仿真算法](papers/V3IYP9LS-mu-qing-ji-yu-chuan-shu-xian-fen-wang-de-bing-xing-duo-su-lu-dian-ci-zan-tai-fang-zhen-suan-fa2014.md) | 10.7500/AEPS20130221001 |
