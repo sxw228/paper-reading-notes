@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（663）
+## 全部精读卡（664）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -614,6 +614,7 @@
 | 2014 | `7CPE3YEM` | [基于FPGA 的配电网暂态实时仿真研究(二)：系统架构与算例验证](papers/7CPE3YEM-wang-cheng-shan-ji-yu-fpgade-pei-dian-wang-zan-tai-shi-shi-fang-zhen-yan-jiu-er-xi-tong-jia-gou-yu-suan-li-yan-zheng2014.md) | 10.13334/j.0258-8013.pcsee.2014.04.015 |
 | 2014 | `V3IYP9LS` | [基于传输线分网的并行多速率电磁暂态仿真算法](papers/V3IYP9LS-mu-qing-ji-yu-chuan-shu-xian-fen-wang-de-bing-xing-duo-su-lu-dian-ci-zan-tai-fang-zhen-suan-fa2014.md) | 10.7500/AEPS20130221001 |
 | 2013 | `Z4B8AE88` | [A fully automated reconfigurable calculation engine dedicated to the real-time simulation of high switching frequency power electronic circuits](papers/Z4B8AE88-ouldbachir-fully-automated-reconfigurable2013.md) | 10.1016/j.matcom.2012.07.021 |
+| 2013 | `MGQQRJNU` | [A General Purpose FPGA-based Real-Time Simulator for Power Systems Applications](papers/MGQQRJNU-razzaghi-2013-general-purpose-fpga-real.md) | 10.1109/isgteurope.2013.6695318 |
 | 2013 | `ENI8NE24` | [Comprehensive Real-Time Simulation of the Smart Grid](papers/ENI8NE24-guo-comprehensive-real-time-simulation2013a.md) | 10.1109/tia.2013.2240642 |
 | 2013 | `KTMEQFWG` | [Fault Detection and Isolation in Low-Voltage DC-Bus Microgrid System](papers/KTMEQFWG-2013-fault-detection-and-isolation-in-low-voltage-dc-bus-microgrid-system.md) | 10.1109/TPWRD.2013.2243478 |
 | 2013 | `PDBMVXQ8` | [FPGA model of a High-frequency Power Electronic Converter in an RTDS Power System Co-simulation](papers/PDBMVXQ8-meka-2013-fpga-model-high-frequency.md) | 10.1109/ests.2013.6523714 |
