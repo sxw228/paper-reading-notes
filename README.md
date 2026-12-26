@@ -416,7 +416,7 @@
 | 2020 | `WNRAZ79Z` | [FPGA-Based Sub-Microsecond-Level Real-Time Simulation for Microgrids With a Network-Decoupled Algorithm](papers/WNRAZ79Z-xu-fpgabased-sub-microsecond-level-real-time2020.md) | — |
 | 2020 | `SEL785N6` | [GPU-based power converter transient simulation with matrix exponential integration and memory management](papers/SEL785N6-wu-2020-gpu-converter-matrix-exp-mem.md) | 10.1016/j.ijepes.2020.106186 |
 | 2020 | `W45NEA75` | [Interfacing of Parametric Average-Value Models of LCR Systems in Fixed-Time-Step Real-Time EMT Simulations](papers/W45NEA75-ebrahimi-interfacing-parametric-average-value2020.md) | — |
-| 2020 | `J6Z2HH73` | [Machine Learning Building Blocks for Real-Time Emulation of Advanced Transport Power Systems](papers/J6Z2HH73-zhang-machine-learning-building2020.md) | — |
+| 2020 | `J6Z2HH73` | [Machine Learning Building Blocks for Real-Time Emulation of Advanced Transport Power Systems](papers/J6Z2HH73-zhang-machine-learning-building2020.md) | 10.1109/ojpel.2020.3039117 |
 | 2020 | `ML85K3RJ` | [Multi-FPGA Communication Interface for Electric Circuit Co-Simulation](papers/ML85K3RJ-lemaire-2020-multi-fpga-communication-interface.md) | 10.1109/EPEC48502.2020.9319909 |
 | 2020 | `WSWEB4XQ` | [Multi-Rate Real-Time Simulation Method Based on the Norton Equivalent](papers/WSWEB4XQ-zhu-multi-rate-real-time-simulation2020b.md) | 10.3390/en13174562 |
 | 2020 | `GFMQBWWJ` | [Parallel-in-Time Object-Oriented Electromagnetic Transient Simulation of Power Systems](papers/GFMQBWWJ-cheng-parallelin-time-object-oriented-electromagnetic2020.md) | 10.1109/OAJPE.2020.3012636 |
