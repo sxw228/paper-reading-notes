@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（591）
+## 全部精读卡（592）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -525,6 +525,7 @@
 | 2016 | `B7JA245N` | [Multirate generalized additive Runge Kutta methods](papers/B7JA245N-gunther-2016-multirate-gark.md) | 10.1007/s00211-015-0756-z |
 | 2016 | `TWTFXPGE` | [Real-Time Simulation-Based Multisolver Decoupling Technique for Complex Power-Electronics Circuits](papers/TWTFXPGE-gregoire-2016-multisolver-decoupling.md) | 10.1109/TPWRD.2016.2565512 |
 | 2016 | `WFT6K3AE` | [Static and Dynamic Power System Load Emulation in a Converter-Based Reconfigurable Power Grid Emulator](papers/WFT6K3AE-wang-static-dynamic-power2016.md) | 10.1109/TPEL.2015.2448548 |
+| 2016 | `THZ43DMB` | [Temporal Convolutional Networks: A Unified Approach to Action Segmentation](papers/THZ43DMB-lea-2016-temporal-convolutional-networks-unified.md) | 10.1007/978-3-319-49409-8_7 |
 | 2015 | `GAMCUNPR` | [A Network Tearing Technique for FPGA-Based Real-Time Simulation of Power Converters](papers/GAMCUNPR-ould-bachir-network-tearing-technique2015.md) | 10.1109/TIE.2014.2365752 |
 | 2015 | `G7MWPVIS` | [FPGA-Based Detailed Real-Time Simulation of Power Converters and Electric Machines for EV HIL Applications](papers/G7MWPVIS-herrera-fpgabased-detailed2015.md) | 10.1109/TIA.2014.2350074 |
 | 2015 | `3EZ2PA2B` | [Multivariable Droop Control of Synchronous Current Converters in Weak Grids/Microgrids With Decoupled dq-Axes Currents](papers/3EZ2PA2B-ashabani-2015-multivariable-droop-control-synchronous.md) | 10.1109/tsg.2015.2392373 |
