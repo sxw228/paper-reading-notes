@@ -616,7 +616,7 @@
 | 1995 | `2PA879GG` | [Comparison of the ATP Version of the EMTP and the NETOMAC Program for Simulation of HVDC Systems](papers/2PA879GG-lehn-comparison-atpversion1995a.md) | 10.1109/61.473344 |
 | 1994 | `C4WRUI2U` | [Decoupled Simulation of DC-Linked Power Electronic Systems Using Transmission-Line Links](papers/C4WRUI2U-hui-1994-decoupled-simulation-dc-linked.md) | 10.1109/63.285497 |
 | 1993 | `63CW5JDI` | [用双步长或多步长计算电磁暂态：让线路的物理衰减支撑局部精细积分](papers/63CW5JDI-1993-computation-of-electromagnetic-transients-using-dual-or-multiple-time-steps.md) | 10.1109/59.260867 |
-| 1992 | `DTXXBU2G` | [A real time digital simulator for testing relays](papers/DTXXBU2G-mclaren-real-time-digital1992.md) | 10.1109/61.108909 |
+| 1992 | `DTXXBU2G` | [A REAL TIME DIGITAL SIMULATOR FOR TESTING RELAYS](papers/DTXXBU2G-mclaren-real-time-digital1992.md) | 10.1109/61.108909 |
 | 1992 | `TUDTMNXF` | [Highly Parallel Sparse Cholesky Factorization](papers/TUDTMNXF-gilbert-schreiber-1992-highly-parallel-sparse-cholesky.md) | — |
 | 1992 | `HQTCN65V` | [Maximally Fast and Arbitrarily Fast Implementation of Linear Computations](papers/HQTCN65V-potkonjak-1992-fast-linear-computations.md) | — |
 | 1992 | `X39IQQMX` | [Real-time digital simulator for power system analysis on a hypercube computer](papers/X39IQQMX-taoka-realtime-digital-simulator1992a.md) | 10.1109/59.141680 |
