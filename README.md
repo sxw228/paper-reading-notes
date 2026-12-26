@@ -328,7 +328,7 @@
 | 2023 | `NE5PGQA4` | [An FPGA-Based Hierarchical Parallel Real-Time Simulation Method for Cascaded Solid-State Transformer](papers/NE5PGQA4-li-fpgabased-hierarchical-parallel2023a.md) | 10.1109/TIE.2022.3181408 |
 | 2023 | `C5DJZKNP` | [ANN-Aided Data-Driven IGBT Switching Transient Modeling Approach for FPGA-Based Real-Time Simulation of Power Converters](papers/C5DJZKNP-zotero-item-1086.md) | 10.1109/tte.2022.3201656 |
 | 2023 | `BUPEE4PJ` | [Applications of Physics-Informed Neural Networks in Power Systems - A Review](papers/BUPEE4PJ-huang-2022-applications-of-physics-informed-neural-networks-in-power-systems-a-review.md) | 10.1109/tpwrs.2022.3162473 |
-| 2023 | `RJSP392X` | [Asynchronous multi-rate method of real-time simulation for active distribution networks](papers/RJSP392X-fu-2022-asynchronous-multirate-adn.md) | — |
+| 2023 | `RJSP392X` | [Asynchronous multi-rate method of real-time simulation for active distribution networks](papers/RJSP392X-fu-2022-asynchronous-multirate-adn.md) | 10.1049/rpg2.12500 |
 | 2023 | `D4DP8F8J` | [Automated Data–Driven Model Extraction and Validation of Inverter Dynamics with Grid Support Function](papers/D4DP8F8J-subedi-2023-automated-datadriven-model-extraction.md) | 10.1016/j.prime.2023.100365 |
 | 2023 | `APUJJSHA` | [Average-Value Model for Voltage-Source Converters With Direct Interfacing in EMTP-Type Solution](papers/APUJJSHA-ebrahimi-average-value-model-voltage-source2022a.md) | 10.1109/tec.2022.3220085 |
 | 2023 | `IIP2G4XE` | [Basics of Electromagnetic Transients](papers/IIP2G4XE-ma-basics-electromagnetic-transients2023.md) | 10.1109/mele.2023.3320485 |
