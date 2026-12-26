@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（684）
+## 全部精读卡（685）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -573,6 +573,7 @@
 | 2018 | `2REETHNT` | [Real-Time FPGA-RTDS Co-Simulator for Power Systems](papers/2REETHNT-yang-2018.md) | 10.1109/ACCESS.2018.2862893 |
 | 2018 | `BHAH8H6B` | [电力系统高效电磁暂态仿真技术综述](papers/BHAH8H6B-dong-yi-feng-dian-li-xi-tong-gao-xiao-dian-ci-zan-tai-fang-zhen-ji-shu-zong-shu2018.md) | 10.13334/j.0258-8013.pcsee.171055 |
 | 2017 | `VDDG32T6` | [A Novel Approach for Handling Discontinuities in Non-iterative Co-simulation](papers/VDDG32T6-dejaco-2017-discontinuities-noniterative-cosimulation.md) | 10.5220/0006440402880295 |
+| 2017 | `B8XCPCWT` | [A Novel FPGA-Based Real-Time Simulator for Micro-Grids](papers/B8XCPCWT-zhang-2017-fpga-real-time-simulator.md) | 10.3390/en10081239 |
 | 2017 | `9CF9ZMWV` | [An Efficient FPGA-Based Direct Linear Solver](papers/9CF9ZMWV-jiang-2017-efficient-fpga-direct-linear.md) | 10.1109/naecon.2017.8268762 |
 | 2017 | `VJM8SKS5` | [Behavioral Device-Level Modeling of Modular Multilevel Converters in Real Time for Variable-Speed Drive Applications](papers/VJM8SKS5-lin-behavioral-device-level-modeling2017.md) | 10.1109/jestpe.2017.2673818 |
 | 2017 | `27W8T9ID` | [CPU/FPGA-Based Real-Time Simulation of a Two-Terminal MMC-HVDC System](papers/27W8T9ID-ould-bachir-2015-cpu-fpga-mmc-hvdc.md) | 10.1109/TPWRD.2015.2508381 |
