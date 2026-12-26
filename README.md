@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（618）
+## 全部精读卡（619）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -174,6 +174,7 @@
 | 2025 | `3HJ3S9GJ` | [Flexible, Scalable FPGA-based Real-Time Simulation Model for Solid-State Transformer Studies](papers/3HJ3S9GJ-2025-flexible-scalable-fpga-based-real-time-simulation-model-for-solid-state-transformer-studies.md) | 10.1109/ECCE58356.2025.11260145 |
 | 2025 | `UXCRX7BC` | [FPGA Accelerated Large-Scale State-Space Equations for Multi-Converter Systems](papers/UXCRX7BC-fpga-accelerated-large-scale-state-space-equations.md) | 10.3390/electronics14193966 |
 | 2025 | `AAD83HX3` | [FPGA Implementation of Nonlinear Model Predictive Control for a Boost Converter with a Partially Saturating Inductor](papers/AAD83HX3-ravera-2025-fpga-implementation-nonlinear-model.md) | 10.3390/electronics14050941 |
+| 2025 | `2DIG4MQW` | [FPGA-Based modelling and embedded real-time simulation of low-voltage DC distribution system with multiple DESs](papers/2DIG4MQW-wang-2025-fpga-modelling-embedded-real.md) | 10.1016/j.epsr.2025.111621 |
 | 2025 | `VU6WQA4S` | [FPGA-Based Real-Time X-in-the-Loop Simulation Testbench for Dynamic Wireless Power Transfer System With Stochastic and Nonlinear Inductance](papers/VU6WQA4S-zheng-2025-fpga-real-time-x-loop-simulation.md) | 10.1109/tte.2024.3410683 |
 | 2025 | `H3BRQ8XX` | [From Static to Quasi-Dynamic: Reconsidering Scheduling and Memory in SDF Compilers](papers/H3BRQ8XX-quasi-dynamic-sdf-scheduling.md) | 10.1109/SBAC-PADW69789.2025.00012 |
 | 2025 | `WKJURDUK` | [Hardware-in-the-Loop Real-Time Transient Emulation of Large-Scale Renewable Energy Installations Based on Hybrid Machine Learning Modeling](papers/WKJURDUK-chen-2025-hil-hybrid-ml-large-scale-renewables.md) | 10.1109/JESTIE.2024.3434364 |
