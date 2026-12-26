@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（586）
+## 全部精读卡（587）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -395,6 +395,7 @@
 | 2021 | `FPWIN5VD` | [A Review of Solid-State Circuit Breakers](papers/FPWIN5VD-2021-a-review-of-solid-state-circuit-breakers.md) | 10.1109/TPEL.2020.3003358 |
 | 2021 | `AMTY4M96` | [Accurate and Stable Hardware-in-the-Loop (HIL) Real-Time Simulation of Integrated Power Electronics and Power Systems](papers/AMTY4M96-lauss-accurate-stable-hardwareinthe-loop2021.md) | — |
 | 2021 | `XU9MUVXF` | [An Automated Semi–symbolic State Equation Generation Method for Simulation of Power Electronic Systems](papers/XU9MUVXF-yu-2021-an-automated-semi-symbolic-state-equation-generation-method-for-simulation-of.md) | 10.1109/TPEL.2020.3025785 |
+| 2021 | `6PIINQUZ` | [An Overview of Artificial Intelligence Applications for Power Electronics](papers/6PIINQUZ-zhao-2020-overview-artificial-intelligence-applications.md) | 10.1109/tpel.2020.3024914 |
 | 2021 | `MGDS4WD8` | [Average-Value Modeling of Direct-Driven PMSG-Based Wind Energy Conversion Systems](papers/MGDS4WD8-zhang-2021-average-value-modeling-of-direct-driven-pmsg-based-wind-energy-conversion.md) | 10.1109/TEC.2021.3095486 |
 | 2021 | `NZ9RU5KW` | [Average-Value Modeling of Line-Commutated AC–DC Converters With Unbalanced AC Network](papers/NZ9RU5KW-ebrahimi-2021-average-value-modeling-of-line-commutated-ac-dc-converters-with.md) | 10.1109/TEC.2021.3084124 |
 | 2021 | `7DQGB3MP` | [Black-Box Modeling of DC-DC Converters based on Wavelet Convolutional Neural Networks](papers/7DQGB3MP-rojas-duenas-2021-black-box-modeling-of-dc-dc-converters-based-on-wavelet.md) | 10.1109/tim.2021.3098377 |
