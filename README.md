@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（669）
+## 全部精读卡（670）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -630,6 +630,7 @@
 | 2012 | `PJ477QFM` | [Real Time Simulation: Recent Progress & Challenges](papers/PJ477QFM-menghal-2012-real-time-simulation-recent.md) | 10.1109/epscicon.2012.6175278 |
 | 2011 | `PHUPVIVA` | [A Combined State-Space Nodal Method for the Simulation of Power System Transients](papers/PHUPVIVA-dufour-2011-state-space-nodal.md) | 10.1109/TPWRD.2010.2090364 |
 | 2011 | `NK7GZT2W` | [Efficient Modeling of Modular Multilevel HVDC Converters (MMC) on Electromagnetic Transient Simulation Programs](papers/NK7GZT2W-gnanarathna-efficient-modeling-modular2010.md) | 10.1109/tpwrd.2010.2060737 |
+| 2011 | `3SZKXGI7` | [FPGA-Based Real-Time Emulation of Power Electronic Systems With Detailed Representation of Device Characteristics](papers/3SZKXGI7-myaing-2011-fpga-real-time-emulation.md) | 10.1109/pes.2011.6039125 |
 | 2011 | `IQ3FF3TB` | [Massively Parallel Implementation of AC Machine Models for FPGA-Based Real-Time Simulation of Electromagnetic Transients](papers/IQ3FF3TB-matar-massively-parallel-implementation2010.md) | 10.1109/TPWRD.2010.2086499 |
 | 2011 | `GQ23B3MR` | [Sparse low-order interaction network underlies a highly correlated and learnable neural population code](papers/GQ23B3MR-ganmor-2011-sparse-low-order-interaction.md) | 10.1073/pnas.1019641108 |
 | 2011 | `HDU7A3A9` | [Ultralow-Latency Hardware-in-the-Loop Platform for Rapid Validation of Power Electronics Designs](papers/HDU7A3A9-majstorovic-ultralow-latency-hardwareinthe-loop-platform2011.md) | 10.1109/TIE.2011.2112318 |
