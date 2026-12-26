@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（560）
+## 全部精读卡（561）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -200,6 +200,7 @@
 | 2025 | `UP2RVZ23` | [Research on Acceleration Methods for Electromagnetic Transient Simulation of Large-scale Photovoltaic Power Plants](papers/UP2RVZ23-large-scale-pv-emt-acceleration.md) | 10.1109/ACFPE67232.2025.11451161 |
 | 2025 | `S3ZJ4442` | [Resilient Control of Networked Microgrids Using Vertical Federated Reinforcement Learning: Designs and Real-Time Test-Bed Validations](papers/S3ZJ4442-mukherjee-2025-resilient-control-networked-microgrids-vertical-federated.md) | — |
 | 2025 | `SUV9VFSH` | [Resource and Phase Awareness for Dynamically Scheduled High-Level Synthesis](papers/SUV9VFSH-resource-phase-aware-hls.md) | 10.1145/3728179.3728194 |
+| 2025 | `HKEFMNJS` | [Review and Outlook on Power Converters Exploiting Artificial Neural Networks: Recent Advances and Perspectives](papers/HKEFMNJS-boscaino-2025-review-outlook-power-converters.md) | 10.1109/access.2025.3635893 |
 | 2025 | `5HJ735FV` | [Robust Data-Light Parameter Estimation for DAB Converters with Physics-Informed Neural Network](papers/5HJ735FV-xie-2025-robust-data-light-parameter.md) | 10.1109/ecce58356.2025.11260291 |
 | 2025 | `3PGU2V7G` | [RTLCoder: Fully Open-Source and Efficient LLM-Assisted RTL Code Generation Technique](papers/3PGU2V7G-liu-2025-rtlcoder.md) | 10.1109/TCAD.2024.3483089 |
 | 2025 | `AD4UYL5V` | [Scalable and Real-Time Power System Simulation Based on Heterogeneous CPU-FPGA Co-operation](papers/AD4UYL5V-yang-scalable-real-time-power2025.md) | 10.1109/ISCAS56072.2025.11043656 |
