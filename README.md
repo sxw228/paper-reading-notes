@@ -263,6 +263,7 @@
 | 2024 | `IF3NEUQM` | [Cascade: An Application Pipelining Toolkit for Coarse-Grained Reconfigurable Arrays](papers/IF3NEUQM-melchert-2024-cascade-cgra-pipelining.md) | — |
 | 2024 | `64FITWZB` | [Circuit Dynamics Prediction via Graph Neural Network & Graph Framework Integration: Three Phase Inverter Case Study](papers/64FITWZB-khamis-agamy-2024-gnn-three-phase-inverter.md) | — |
 | 2024 | `K7VW84V3` | [Circuit topology aware GNN-based multi-variable model for DC-DC converters dynamics prediction in CCM and DCM](papers/K7VW84V3-khamis-agamy-2024-topology-aware-gnn-converter-dynamics.md) | 10.1007/s00521-024-10293-0 |
+| 2024 | `UXWRM3U7` | [Comparative Modeling and Analysis of EMT and Phasor RMS Grid-Forming Converters Under Different Power System Dynamics](papers/UXWRM3U7-favuzza-comparative-modeling-analysis2023.md) | 10.1109/tia.2023.3339108 |
 | 2024 | `TP3QHWN9` | [Constant-Parameter Average-Value Model of Power-Electronic Voltage-Source Converters With Direct Interface in Electromagnetic Transient Simulators](papers/TP3QHWN9-ebrahimi-2024-constant-parameter-average-value.md) | 10.1109/OJPEL.2024.3456729 |
 | 2024 | `NJZS88UA` | [Data-Driven Modeling of DC–DC Power Converters](papers/NJZS88UA-vera-2024-data-driven-modeling-dcdc.md) | 10.3390/electronics13193890 |
 | 2024 | `CS6KJKT3` | [Data-Light Physics-Informed Modeling for the Modulation Optimization of a Dual-Active-Bridge Converter](papers/CS6KJKT3-li-2024-data-light-physics-informed-modeling-modulation-optimization-dual.md) | 10.1109/tpel.2024.3378184 |
@@ -309,7 +310,6 @@
 | 2023 | `D4DP8F8J` | [Automated Data–Driven Model Extraction and Validation of Inverter Dynamics with Grid Support Function](papers/D4DP8F8J-subedi-2023-automated-datadriven-model-extraction.md) | 10.1016/j.prime.2023.100365 |
 | 2023 | `IIP2G4XE` | [Basics of Electromagnetic Transients](papers/IIP2G4XE-ma-basics-electromagnetic-transients2023.md) | 10.1109/mele.2023.3320485 |
 | 2023 | `ECLDNFNT` | [Compact Real-time Simulator with Spatial-temporal Parallel Design for Large-scale Wind Farms](papers/ECLDNFNT-fu-2023-compact-real-time-simulator-spatial-temporal-parallel-large-scale-wind-farms.md) | 10.17775/CSEEJPES.2021.00200 |
-| 2023 | `UXWRM3U7` | [Comparative Modeling and Analysis of EMT and Phasor RMS Grid-Forming Converters Under Different Power System Dynamics](papers/UXWRM3U7-favuzza-comparative-modeling-analysis2023.md) | — |
 | 2023 | `I7PMA3DJ` | [Compensation Method for Parallel and Iterative Real-Time Simulation of Electromagnetic Transients](papers/I7PMA3DJ-bruned-2023-compensation-method-parallel-iterative-real-time-simulation-electromagnetic.md) | 10.1109/TPWRD.2023.3238422 |
 | 2023 | `SWBQS25Q` | [Comprehensive Mapping of Continuous/Switching Circuits in CCM and DCM to Machine Learning Domain Using Homogeneous Graph Neural Networks](papers/SWBQS25Q-khamis-agamy-2023-homogeneous-gnn-circuits.md) | — |
 | 2023 | `FDV3X6A2` | [DAE-PINN: a physics-informed neural network model for simulating differential algebraic equations with application to power networks](papers/FDV3X6A2-moya-2022-dae-pinn-physics-informed.md) | 10.1007/s00521-022-07886-y |
