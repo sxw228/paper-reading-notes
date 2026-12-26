@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（650）
+## 全部精读卡（651）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -567,6 +567,7 @@
 | 2017 | `VUCVVSC7` | [Linear time complexity sorting algorithms for electromagnetic transient simulation of MMC-HVdc system](papers/VUCVVSC7-xu-2017-linear-sorting-mmc-hvdc.md) | 10.1049/iet-gtd.2017.0397 |
 | 2017 | `IUNFWK5C` | [Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations](papers/IUNFWK5C-raissi-2018-physics-informed-neural-networks.md) | 10.1016/j.jcp.2018.10.045 |
 | 2017 | `B3IRT2JM` | [Prototyping of Nonlinear Time-Stepped Finite Element Simulation for Linear Induction Machines on Parallel Reconfigurable Hardware](papers/B3IRT2JM-jandaghi-2017-prototyping-nonlinear-time-stepped.md) | 10.1109/tie.2017.2698402 |
+| 2017 | `CKBM45QD` | [Real-Time Simulation of an Asymmetrical Phase-Domain Synchronous Machine on FPGA](papers/CKBM45QD-gregoire-2017-real-time-simulation-asymmetrical.md) | 10.1109/peds.2017.8289228 |
 | 2017 | `2PHB9G4M` | [Synchronisation mechanism and interfaces design of multi-FPGA-based real-time simulator for microgrids](papers/2PHB9G4M-li-2017-synchronisation-multi-fpga-microgrids.md) | 10.1049/iet-gtd.2016.1552 |
 | 2017 | `9XA9SPEV` | [Systematic Separation of Electrical Power Systems for Hardware-in-the-Loop Simulation](papers/9XA9SPEV-kiffe-2017-systematic-separation-electrical-power.md) | 10.23919/epe17ecceeurope.2017.8098995 |
 | 2017 | `UH7E95KD` | [Three-Phase Power Converter-Based Real-Time Synchronous Generator Emulation](papers/UH7E95KD-yang-three-phase-power-converter-based2017.md) | 10.1109/tpel.2016.2553168 |
