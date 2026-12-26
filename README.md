@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（680）
+## 全部精读卡（681）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -676,6 +676,7 @@
 | 1997 | `J2DWNXG9` | [Creating an Electromagnetic Transients Program in MATLAB: MatEMTP](papers/J2DWNXG9-mahseredjian-creating-electromagnetic-transients1997.md) | 10.1109/61.568262 |
 | 1996 | `RUVP93QN` | [Design, Implementation and Validation of a Real-Time Digital Simulator for Protection Relay Testing](papers/RUVP93QN-kezunovic-design-implementation-validation1996a.md) | 10.1109/61.484012 |
 | 1995 | `2PA879GG` | [Comparison of the ATP Version of the EMTP and the NETOMAC Program for Simulation of HVDC Systems](papers/2PA879GG-lehn-comparison-atpversion1995a.md) | 10.1109/61.473344 |
+| 1994 | `GVSSVPF4` | [A Method for Fast Time-Domain Simulation of Networks with Switches](papers/GVSSVPF4-pejovic-1994-fast-time-domain-simulation.md) | 10.1109/63.318904 |
 | 1994 | `C4WRUI2U` | [Decoupled Simulation of DC-Linked Power Electronic Systems Using Transmission-Line Links](papers/C4WRUI2U-hui-1994-decoupled-simulation-dc-linked.md) | 10.1109/63.285497 |
 | 1993 | `63CW5JDI` | [用双步长或多步长计算电磁暂态：让线路的物理衰减支撑局部精细积分](papers/63CW5JDI-1993-computation-of-electromagnetic-transients-using-dual-or-multiple-time-steps.md) | 10.1109/59.260867 |
 | 1992 | `DTXXBU2G` | [A REAL TIME DIGITAL SIMULATOR FOR TESTING RELAYS](papers/DTXXBU2G-mclaren-real-time-digital1992.md) | 10.1109/61.108909 |
