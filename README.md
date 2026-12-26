@@ -612,7 +612,7 @@
 | 1999 | `WWHIPX7V` | [Hypergraph-Partitioning-Based Decomposition for Parallel Sparse-Matrix Vector Multiplication](papers/WWHIPX7V-catalyurek-1999-hypergraph-spmv.md) | 10.1109/71.780863 |
 | 1999 | `SU58NJKX` | [Real Time Digital Power System Simulator Design Considerations and Relay Performance Evaluation](papers/SU58NJKX-jakominich-real-time-digital1999.md) | 10.1109/61.772314 |
 | 1997 | `J2DWNXG9` | [Creating an Electromagnetic Transients Program in MATLAB: MatEMTP](papers/J2DWNXG9-mahseredjian-creating-electromagnetic-transients1997.md) | 10.1109/61.568262 |
-| 1996 | `RUVP93QN` | [Design, implementation and validation of a real-time digital simulator for protection relay testing](papers/RUVP93QN-kezunovic-design-implementation-validation1996a.md) | 10.1109/61.484012 |
+| 1996 | `RUVP93QN` | [Design, Implementation and Validation of a Real-Time Digital Simulator for Protection Relay Testing](papers/RUVP93QN-kezunovic-design-implementation-validation1996a.md) | 10.1109/61.484012 |
 | 1995 | `2PA879GG` | [Comparison of the ATP version of the EMTP and the NETOMAC program for simulation of HVDC systems](papers/2PA879GG-lehn-comparison-atpversion1995a.md) | 10.1109/61.473344 |
 | 1994 | `C4WRUI2U` | [Decoupled Simulation of DC-Linked Power Electronic Systems Using Transmission-Line Links](papers/C4WRUI2U-hui-1994-decoupled-simulation-dc-linked.md) | 10.1109/63.285497 |
 | 1993 | `63CW5JDI` | [用双步长或多步长计算电磁暂态：让线路的物理衰减支撑局部精细积分](papers/63CW5JDI-1993-computation-of-electromagnetic-transients-using-dual-or-multiple-time-steps.md) | 10.1109/59.260867 |
