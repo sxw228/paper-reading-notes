@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（575）
+## 全部精读卡（576）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -302,6 +302,7 @@
 | 2023 | `Q5W4UKM2` | [Improved Interpolation Algorithm Accounting for Multiple Switching Actions and Reinitialization](papers/Q5W4UKM2-cao-improved-interpolation-algorithm2023.md) | — |
 | 2023 | `ZFMDNBXF` | [Manticore：用 Static Bulk-Synchronous Parallelism 加速 RTL 仿真](papers/ZFMDNBXF-emami-2023-manticore-static-bsp.md) | — |
 | 2023 | `P7CRNXAX` | [Massively Parallel Modeling of Battery Energy Storage Systems for AC/DC Grid High-Performance Transient Simulation](papers/P7CRNXAX-lin-2022-massively-parallel-modeling-of-battery-energy-storage-systems-for-ac-dc-grid.md) | 10.1109/tpwrs.2022.3196286 |
+| 2023 | `VJ32BAX6` | [Modeling Methodology Based on Fast and Refined Neural Networks for Non-Isolated DC–DC Converters With Configurable Parameter Settings](papers/VJ32BAX6-ge-2023-modeling-methodology-fast-refined.md) | 10.1109/jetcas.2023.3251692 |
 | 2023 | `TSXICTYN` | [MSDF-SGD：面向任意精度训练的最高有效位优先随机梯度下降](papers/TSXICTYN-song-msdfsgdmost-significant-digit-first2023.md) | — |
 | 2023 | `PTBC8Z25` | [Multi-rate State-Variable-Interfaced Decoupling Simulation Strategy for Large-Scale Power Electronics Systems](papers/PTBC8Z25-xu-2023-multi-rate-state-variable.md) | 10.1109/ecce53617.2023.10362779 |
 | 2023 | `IIZI5QDP` | [On Model Order Reduction and Exponential Integrator for Transient Circuit Simulation](papers/IIZI5QDP-wang-2023-model-order-reduction-exponential-integrator-transient-circuit-simulation.md) | — |
