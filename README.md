@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（688）
+## 全部精读卡（689）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -506,6 +506,7 @@
 | 2020 | `UWA8JZ42` | [Design of a Hardware in the Loop scheme in DC-DC converters using LabVIEW FPGA](papers/UWA8JZ42-cervantes-2020-design-hardware-loop-scheme.md) | 10.1109/ropec50909.2020.9258691 |
 | 2020 | `XTMQVVBV` | [egg: Fast and Extensible Equality Saturation](papers/XTMQVVBV-egg-equality-saturation.md) | 10.1145/3434304 |
 | 2020 | `77AIWIPB` | [Electrothermal Transient Behavioral Modeling of Thyristor-Based Ultrafast Mechatronic Circuit Breaker for Real-Time DC Grid Emulation](papers/77AIWIPB-lin-electrothermal-transient-behavioral2020a.md) | 10.1109/tie.2019.2905824 |
+| 2020 | `VDQXERUF` | [FPGA Accelerator for Real-Time Emulation of Power Electronic Systems Using Multiport Decomposition](papers/VDQXERUF-namboothiripad-2020-fpga-accelerator-real-time.md) | 10.1109/tia.2020.3024347 |
 | 2020 | `WEGH54HG` | [FPGA-based hardware-in-the-loop real-time simulation implementation for high-speed train electrical traction system](papers/WEGH54HG-guo-2020-fpga-hil-real-time-simulation-high-speed-train-traction.md) | 10.1049/iet-epa.2019.0655 |
 | 2020 | `QWGMUZH5` | [FPGA-based real-time simulation for EV station with multiple high-frequency chargers based on C-EMTP algorithm](papers/QWGMUZH5-li-fpgabased-realtime-simulation2020a.md) | 10.1186/s41601-020-00171-x |
 | 2020 | `82D4M8TI` | [FPGA-Based Real-Time Simulation for Multiple Energy Storage Systems](papers/82D4M8TI-tang-2020-multiple-energy-storage-systems.md) | 10.1088/1742-6596/1659/1/012047 |
