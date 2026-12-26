@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（606）
+## 全部精读卡（607）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -172,6 +172,7 @@
 | 2025 | `WKJURDUK` | [Hardware-in-the-Loop Real-Time Transient Emulation of Large-Scale Renewable Energy Installations Based on Hybrid Machine Learning Modeling](papers/WKJURDUK-chen-2025-hil-hybrid-ml-large-scale-renewables.md) | 10.1109/JESTIE.2024.3434364 |
 | 2025 | `S6VU8IS7` | [Hardware-in-the-Loop Simulation of ANPC Based on Modified Predictor–Corrector Method](papers/S6VU8IS7-hardware-in-the-loop-simulation-of-anpc.md) | 10.3390/sym17122121 |
 | 2025 | `BF67SD5X` | [Hierarchical Control of DC Coupled Fast EV Charging Station](papers/BF67SD5X-sharida-2025-hierarchical-control-dc-coupled-fast-ev.md) | — |
+| 2025 | `8CTZT7K8` | [High-Order Exponential Integrator Algorithm for Real-Time Simulation of Power Electronic Systems](papers/8CTZT7K8-paull-2025-high-order-exponential-integrator.md) | 10.1109/jestie.2025.3555499 |
 | 2025 | `CCUFEVWP` | [High-Order Exponential Integrator with Network Decoupling for Numerically Efficient Simulation of Large-Scale Power Electronic Systems](papers/CCUFEVWP-paull-2025-high-order-exponential-integrator.md) | 10.1109/pedg62294.2025.11060303 |
 | 2025 | `QK8IUSV2` | [High-Order Generalized Averaging Method for Power Electronics Modeling From DC to Above Half the Switching Frequency](papers/QK8IUSV2-li-2024-high-order-generalized-averaging-method-power-electronics-modeling.md) | 10.1109/TPEL.2024.3450712 |
 | 2025 | `6GJIM4B2` | [High-Performance Computing Based EMT Simulation: Power Grid with IBRs](papers/6GJIM4B2-marthi-2025-high-performance-computing-emt.md) | 10.1109/sustech63138.2025.11025731 |
