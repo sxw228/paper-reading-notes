@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（603）
+## 全部精读卡（604）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -197,6 +197,7 @@
 | 2025 | `S4QT4BDU` | [PE-GPT: A New Paradigm for Power Electronics Design](papers/S4QT4BDU-lin-2025-pe-gpt-power-electronics-design.md) | 10.1109/TIE.2024.3454408 |
 | 2025 | `AF87BKAC` | [Physics Informed Neural Network—Estimated Circuit Parameter Adaptive Modulation of DAB](papers/AF87BKAC-dey-2025-physics-informed-neural-network-estimated-circuit.md) | 10.1109/tpel.2025.3574873 |
 | 2025 | `WKMTRQDG` | [Physics-Informed Learning of Proprietary Inverter Models for Grid Dynamic Studies](papers/WKMTRQDG-kwon-2025-physics-informed-learning-proprietary.md) | 10.48550/arxiv.2507.15259 |
+| 2025 | `4TTREEHR` | [Physics-Informed Neural Network Model Description for an SIMO Bidirectional Resonant Converter for Wide-Load Applications](papers/4TTREEHR-cobaleda-2025-physics-informed-neural-network.md) | 10.1109/jestpe.2025.3557529 |
 | 2025 | `C383FE7J` | [Physics-Informed Neural Networks in Grid-Connected Inverters: A Review](papers/C383FE7J-mahdouri-2025-physics-informed-neural-networks.md) | 10.3390/en18205441 |
 | 2025 | `C7ZKPZ5S` | [Physics-Integrated Hybrid Modelling of GaN HEMTs Using PFNN and RLC-Based Circuit Co-Simulation for Accurate Switching Dynamics](papers/C7ZKPZ5S-saxena-2025-physics-integrated-hybrid-modelling.md) | 10.1109/giest66547.2025.11387288 |
 | 2025 | `VW2EPBB4` | [PoCo: Extending Task-Parallel HLS Programming with Shared Multi-Producer Multi-Consumer Buffer Support](papers/VW2EPBB4-poco-shared-mpmc-buffer.md) | 10.1145/3771938 |
