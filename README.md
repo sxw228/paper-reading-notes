@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（679）
+## 全部精读卡（680）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -672,6 +672,7 @@
 | 2000 | `72JIPCV3` | [让线性递推算得更快：拆开共享依赖，再重组时间](papers/72JIPCV3-potkonjak-2000-fast-linear-feedback-computations.md) | — |
 | 1999 | `WWHIPX7V` | [Hypergraph-Partitioning-Based Decomposition for Parallel Sparse-Matrix Vector Multiplication](papers/WWHIPX7V-catalyurek-1999-hypergraph-spmv.md) | 10.1109/71.780863 |
 | 1999 | `SU58NJKX` | [Real Time Digital Power System Simulator Design Considerations and Relay Performance Evaluation](papers/SU58NJKX-jakominich-real-time-digital1999.md) | 10.1109/61.772314 |
+| 1998 | `6IXP65TV` | [An Advanced and Powerful Real-Time Digital Transient Network Analyser](papers/6IXP65TV-devaux-1998-advanced-powerful-real-time.md) | 10.1109/61.660909 |
 | 1997 | `J2DWNXG9` | [Creating an Electromagnetic Transients Program in MATLAB: MatEMTP](papers/J2DWNXG9-mahseredjian-creating-electromagnetic-transients1997.md) | 10.1109/61.568262 |
 | 1996 | `RUVP93QN` | [Design, Implementation and Validation of a Real-Time Digital Simulator for Protection Relay Testing](papers/RUVP93QN-kezunovic-design-implementation-validation1996a.md) | 10.1109/61.484012 |
 | 1995 | `2PA879GG` | [Comparison of the ATP Version of the EMTP and the NETOMAC Program for Simulation of HVDC Systems](papers/2PA879GG-lehn-comparison-atpversion1995a.md) | 10.1109/61.473344 |
