@@ -674,11 +674,11 @@
 | 2007 | `DSATQRHR` | [A Low-Cost Real-Time Hardware-in-the-Loop Testing Approach of Power Electronics Controls](papers/DSATQRHR-lu-low-cost-real-time-hardwareinthe-loop2007.md) | 10.1109/TIE.2007.892253 |
 | 2007 | `I4ZM9CCW` | [An Optimization-Enabled Electromagnetic Transient Simulation-Based Methodology for HVDC Controller Design](papers/I4ZM9CCW-filizadeh-optimization-enabled-electromagnetic-transient2007.md) | 10.1109/tpwrd.2007.905856 |
 | 2007 | `939WIU94` | [Compatibility Path Based Binding Algorithm for Interconnect Reduction in High Level Synthesis](papers/939WIU94-kim-2007-compatibility-path-binding.md) | 10.1109/iccad.2007.4397304 |
+| 2007 | `F2TETKHI` | [Improve the Stability and the Accuracy of Power Hardware-in-the-Loop Simulation by Selecting Appropriate Interface Algorithms](papers/F2TETKHI-2007-improve-the-stability-and-the-accuracy-of-power-hardware-in-the-loop-simulation-by-selecting-ap.md) | 10.1109/icps.2007.4292112 |
 | 2007 | `8P5UUSES` | [Nested Fast and Simultaneous Solution for Time-Domain Simulation of Integrative Power-Electric and Electronic Systems](papers/8P5UUSES-strunz-2007-nested-fast-simultaneous-solution.md) | 10.1109/TPWRD.2006.876657 |
 | 2007 | `X42DCC9J` | [Real-Time Digital Hardware Simulation of Power Electronics and Drives](papers/X42DCC9J-parma-real-time-digital-hardware2007.md) | 10.1109/tpwrd.2007.893620 |
 | 2007 | `INPDBG8T` | [Study of Power Loss of Small Time-Step VSC Model in RTDS](papers/INPDBG8T-qi-2007-power-loss-small-time.md) | 10.1109/pes.2007.386240 |
 | 2007 | `396SQHZB` | [Utility applications of a RTDS® Simulator](papers/396SQHZB-forsyth-2007-utility-applications-rtds-simulator.md) | — |
-| 2007 | `F2TETKHI` | [为什么原电路稳定，功率硬件在环却会振荡：五种PHIL接口精读](papers/F2TETKHI-2007-improve-the-stability-and-the-accuracy-of-power-hardware-in-the-loop-simulation-by-selecting-ap.md) | 10.1109/ICPS.2007.4292112 |
 | 2006 | `6KBUIWBJ` | [A Versatile Cluster-Based Real-Time Digital Simulator for Power Engineering Research](papers/6KBUIWBJ-pak-versatile-cluster-based-real-time2006.md) | 10.1109/tpwrs.2006.873414 |
 | 2006 | `WMSCF7WU` | [A Voltage-Behind-Reactance Synchronous Machine Model for the EMTP-Type Solution](papers/WMSCF7WU-wang-voltage-behind-reactance-synchronous-machine2006.md) | 10.1109/tpwrs.2006.883670 |
 | 2006 | `M73ERFX2` | [InfiniBand-Based Real-Time Simulation of HVDC, STATCOM, and SVC Devices with Commercial-Off-The-Shelf PCs and FPGAs](papers/M73ERFX2-dufour-2006-infiniband-real-time-simulation.md) | 10.1109/iecon.2006.347675 |
