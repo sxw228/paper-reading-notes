@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（668）
+## 全部精读卡（669）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -623,6 +623,7 @@
 | 2013 | `HKDKQIIF` | [Inclusion of Rational Models in an Electromagnetic Transients Program: Y-Parameters, Z-Parameters, S-Parameters, Transfer Functions](papers/HKDKQIIF-gustavsen-inclusion-rational-models2013a.md) | 10.1109/tpwrd.2013.2247067 |
 | 2013 | `QHCBGXCQ` | [Kron Reduction of Graphs With Applications to Electrical Networks](papers/QHCBGXCQ-dorfler-2013-kron-reduction.md) | 10.1109/TCSI.2012.2215780 |
 | 2013 | `JCK2ZZKM` | [Multi-FPGA digital hardware design for detailed large-scale real-time electromagnetic transient simulation of power systems](papers/JCK2ZZKM-chen-multi-fpgadigital-hardware2013.md) | 10.1049/iet-gtd.2012.0374 |
+| 2012 | `XFP6PSKI` | [A New Versatile Hardware Platform for Digital Real-Time Simulation: Verification and Evaluation](papers/XFP6PSKI-adler-2012-versatile-hardware-platform-digital.md) | 10.1109/compel.2012.6251742 |
 | 2012 | `337A3QNL` | [A State-Space Modeling Approach for the FPGA-Based Real-Time Simulation of High Switching Frequency Power Converters](papers/337A3QNL-blanchette-2012-state-space-modeling-fpga.md) | 10.1109/tie.2011.2182021 |
 | 2012 | `7ZSMC7L4` | [General-Purpose Reconfigurable Low-Latency Electric Circuit and Motor Drive Solver on FPGA](papers/7ZSMC7L4-dufour-2012-general-purpose-reconfigurable-low.md) | 10.1109/iecon.2012.6389407 |
 | 2012 | `2DGZK4WE` | [Power System Simulation Algorithms for Parallel Computer Architectures](papers/2DGZK4WE-dufour-2012-power-system-simulation-algorithms.md) | 10.1109/pesgm.2012.6344986 |
