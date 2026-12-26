@@ -23,7 +23,7 @@
 - Asta 当前不可用，不属于以上任一模式。
 - AnySearch 与 ai4scholar 只负责外部候选发现；外部结果仍需逐篇经过本地精读卡与 Zotero 身份门。
 
-## 全部精读卡（683）
+## 全部精读卡（684）
 
 | 年份 | Zotero key | 论文 | DOI |
 |---:|---|---|---|
@@ -521,6 +521,7 @@
 | 2019 | `N35N4HZE` | [An FPGA-Based IGBT Behavioral Model With High Transient Resolution for Real-Time Simulation of Power Electronic Circuits](papers/N35N4HZE-bai-fpgabased-igbtbehavioral2019.md) | 10.1109/tie.2018.2870354 |
 | 2019 | `RLV9PXZN` | [Device-level modelling and FPGA-based real-time simulation of the power electronic system in fuel cell electric vehicle](papers/RLV9PXZN-bai-devicelevel-modelling-fpgabased2019.md) | 10.1049/iet-pel.2019.0101 |
 | 2019 | `BMLVFF5E` | [Exact Nonlinear Micromodeling for Fine-Grained Parallel EMT Simulation of MTDC Grid Interaction With Wind Farm](papers/BMLVFF5E-lin-exact-nonlinear-micromodeling2019a.md) | 10.1109/tie.2018.2860566 |
+| 2019 | `BUMZIV9H` | [Field Programmable Gate Array Applications—A Scientometric Review](papers/BUMZIV9H-rosero-2019-field-programmable-gate-array.md) | 10.3390/computation7040063 |
 | 2019 | `Y9DDITL4` | [FPGA-Based Device-Level Electro-Thermal Modeling of Floating Interleaved Boost Converter for Fuel Cell Hardware-in-the-Loop Applications](papers/Y9DDITL4-bai-fpgabased-device-level-electro-thermal2019.md) | 10.1109/tia.2019.2918048 |
 | 2019 | `MZ9JHCQ7` | [FPGA-Based Real-Time Simulation of High-Power Electronic System With Nonlinear IGBT Characteristics](papers/MZ9JHCQ7-liu-fpgabased-real-time-simulation2019.md) | 10.1109/jestpe.2018.2873157 |
 | 2019 | `ZVAE8WSI` | [Functional Mock-Up Interface Based Parallel Multistep Approach With Signal Correction for Electromagnetic Transients Simulations](papers/ZVAE8WSI-cai-2019-functional-mock-up-interface.md) | 10.1109/tpwrs.2019.2902740 |
