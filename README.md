@@ -673,7 +673,7 @@
 | 2009 | `Z4RFE9X6` | [Simulation Tools for Electromagnetic Transients in Power Systems: Overview and Challenges](papers/Z4RFE9X6-mahseredjian-simulation-tools-electromagnetic2009a.md) | 10.1109/tpwrd.2008.2008480 |
 | 2007 | `DSATQRHR` | [A Low-Cost Real-Time Hardware-in-the-Loop Testing Approach of Power Electronics Controls](papers/DSATQRHR-lu-low-cost-real-time-hardwareinthe-loop2007.md) | 10.1109/TIE.2007.892253 |
 | 2007 | `I4ZM9CCW` | [An Optimization-Enabled Electromagnetic Transient Simulation-Based Methodology for HVDC Controller Design](papers/I4ZM9CCW-filizadeh-optimization-enabled-electromagnetic-transient2007.md) | 10.1109/tpwrd.2007.905856 |
-| 2007 | `939WIU94` | [Compatibility Path Based Binding Algorithm for Interconnect Reduction in High Level Synthesis](papers/939WIU94-kim-2007-compatibility-path-binding.md) | — |
+| 2007 | `939WIU94` | [Compatibility Path Based Binding Algorithm for Interconnect Reduction in High Level Synthesis](papers/939WIU94-kim-2007-compatibility-path-binding.md) | 10.1109/iccad.2007.4397304 |
 | 2007 | `8P5UUSES` | [Nested Fast and Simultaneous Solution for Time-Domain Simulation of Integrative Power-Electric and Electronic Systems](papers/8P5UUSES-strunz-2007-nested-fast-simultaneous-solution.md) | 10.1109/TPWRD.2006.876657 |
 | 2007 | `X42DCC9J` | [Real-Time Digital Hardware Simulation of Power Electronics and Drives](papers/X42DCC9J-parma-real-time-digital-hardware2007.md) | 10.1109/tpwrd.2007.893620 |
 | 2007 | `INPDBG8T` | [Study of Power Loss of Small Time-Step VSC Model in RTDS](papers/INPDBG8T-qi-2007-power-loss-small-time.md) | 10.1109/pes.2007.386240 |
