@@ -277,7 +277,7 @@
 | 2024 | `9E2J63DH` | [FireAxe：面向大规模 RTL 设计的分区式 FPGA 加速仿真](papers/9E2J63DH-whangbo-2024-fireaxe-partitioned-fpga.md) | 10.1109/ISCA59077.2024.00044 |
 | 2024 | `6SS8DG4H` | [FOSS: A Self-Learned Doctor for Query Optimizer](papers/6SS8DG4H-foss-query-optimizer.md) | 10.1109/ICDE60146.2024.00330 |
 | 2024 | `7BZSU9CP` | [FPGA-Based Implicit–Explicit Real-Time Simulation Solver for Railway Wireless Power Transfer With Nonlinear Magnetic Coupling Components](papers/7BZSU9CP-xu-2024-fpga-implicit-explicit-real-time-simulation-solver-railway.md) | 10.1109/TTE.2023.3332583 |
-| 2024 | `NGZA9TJT` | [FPGA-Based Real-Time Simulation of Five-Phase PMSM System for Fault Tolerant Controller-HIL Applications](papers/NGZA9TJT-bai-2024-fpga-real-time-simulation-five-phase-pmsm-system.md) | 10.1109/TIA.2024.3439490 |
+| 2024 | `NGZA9TJT` | [FPGA-Based Real-Time Simulation of Five-Phase PMSM System for Fault Tolerant Controller-HIL Applications](papers/NGZA9TJT-bai-2024-fpga-real-time-simulation-five-phase-pmsm-system.md) | 10.1109/tia.2024.3439490 |
 | 2024 | `SEBQTF7G` | [General Linearized Model of Voltage Source Converter With Fixed Nodal Admittance Matrix](papers/SEBQTF7G-zhang-2024-fixed-nodal-admittance.md) | 10.1109/TPEL.2024.3409537 |
 | 2024 | `TWHDM94J` | [Generalized Envelope-Based Modeling of Single-Phase Grid-Connected Power Converters](papers/TWHDM94J-azcondo-2024-generalized-envelope-modeling-single-phase-grid-connected-power.md) | 10.1109/TIE.2024.3379631 |
 | 2024 | `58HTEDAV` | [LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits](papers/58HTEDAV-chang-2024-lamagic-topology-generation.md) | — |
